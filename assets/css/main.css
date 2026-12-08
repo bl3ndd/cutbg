@@ -1,0 +1,299 @@
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('/fonts/plex-sans-cyrillic.woff2') format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('/fonts/plex-sans-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('/fonts/plex-sans-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('/fonts/plex-mono-cyrillic.woff2') format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('/fonts/plex-mono-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* Дизайн-токены cutbg — «Верстак».
+   Земля страницы — небелёная бумага, а не чистый белый: у утилиты, куда приходят
+   с одним файлом, экран должен читаться как стол, а не как лендинг.
+   Цвет-акцент ровно один и означает только «сюда можно нажать». */
+:root {
+  --bg: #f2efe8;
+  --surface: #fbfaf7;
+  --surface-2: #eeebe3;
+  --border: #e0dbd0;
+  --text: #191a17;
+  --muted: #67645b;
+  --muted-2: #6c6861; /* AA 4.6:1 на bg/surface/surface-2 */
+  --accent: #b31763;
+  --accent-hover: #971352;
+  --accent-on: #ffffff;
+  /* Клетка прозрачности — фирменный материал: живёт только там, где появится
+     картинка пользователя, и работает как знак «это холст на вашей машине». */
+  --check: rgba(25, 26, 23, 0.042);
+  --shadow: 0 1px 2px rgba(25, 26, 23, 0.05);
+  --ok: #3f6b2a;
+  --danger: #b1382b;
+  --warn: #8a5a0a;
+  --link: var(--accent); /* ссылки в статьях и гайдах */
+}
+
+:root[data-theme='dark'] {
+  --bg: #17161a;
+  --surface: #201e23;
+  --surface-2: #26242a;
+  --border: #34313a;
+  --text: #ece9e4;
+  --muted: #a09b93;
+  --muted-2: #908d86;
+  --accent: #ff5c9d;
+  --accent-hover: #ff7cb0;
+  --accent-on: #1a1017;
+  --check: rgba(255, 255, 255, 0.038);
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --ok: #9cc06a;
+  --danger: #ff8f7e;
+  --warn: #e0a948;
+  --link: var(--accent);
+}
+
+/* Цвет кодирует категорию инструмента, а не украшает карточку: пять приглушённых
+   красок вместо двадцати пяти случайных оттенков. */
+:root {
+  --cat-background: #3f3f39;
+  --cat-crop: #0d6274;
+  --cat-convert: #4a3a86;
+  --cat-pdf: #8a5f11;
+  --cat-utilities: #4b672d;
+}
+:root[data-theme='dark'] {
+  --cat-background: #b9b5aa;
+  --cat-crop: #5cb6cd;
+  --cat-convert: #a394ea;
+  --cat-pdf: #d6a445;
+  --cat-utilities: #9cc06a;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: 'IBM Plex Sans', ui-sans-serif, system-ui, 'Segoe UI', Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  font-feature-settings: 'ss02' 1;
+}
+
+/* Служебный регистр: форматы, размеры, размерности, надзаголовки. На сайте, где
+   половина текста — это «2570×4570 px» и «PNG → JPG», данные заслуживают
+   собственного шрифта. */
+.mono {
+  font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-weight: 500;
+}
+.eyebrow {
+  font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-weight: 500;
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted-2);
+}
+
+h1,
+h2,
+h3 {
+  letter-spacing: -0.02em;
+}
+
+/* Клетка холста. */
+.canvas-grid {
+  background-color: var(--surface);
+  background-image: linear-gradient(45deg, var(--check) 25%, transparent 25%),
+    linear-gradient(-45deg, var(--check) 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, var(--check) 75%),
+    linear-gradient(-45deg, transparent 75%, var(--check) 75%);
+  background-size: 14px 14px;
+  background-position: 0 0, 0 7px, 7px -7px, -7px 0;
+}
+
+/* Сообщение об ошибке. Класс семантический, а не «красный»: на него завязаны
+   e2e-тесты, и цвет теперь может меняться независимо от них. */
+.error {
+  color: var(--danger);
+}
+/* Предупреждение (часть файлов пропущена, заметка к результату). */
+.warn {
+  color: var(--warn);
+}
+
+/* Панель управления под холстом. Слот объявлен почти на всех тулах, но до загрузки
+   файла часто пуст — без этого под холстом висела бы пустая полоса с разделителем. */
+.slot-band:not(:has(> *)) {
+  display: none;
+}
+
+/* Знак в шапке — та же клетка, но заметная: на 32px тихий вариант читается пятном. */
+
+/* Основное действие. Без градиента и без свечения — плоская краска. */
+.btn-accent {
+  background: var(--accent);
+  color: var(--accent-on);
+  transition: background-color 0.15s ease;
+}
+.btn-accent:hover {
+  background: var(--accent-hover);
+}
+
+.link-accent:hover {
+  color: var(--accent);
+}
+
+/* Системные контролы тоже красим: браузерный синий у ползунков и радиокнопок —
+   первое, что выдаёт неоформленный интерфейс. */
+input,
+select,
+progress {
+  accent-color: var(--accent);
+}
+
+/* Видимый фокус — обязателен, клавиатурой сюда ходят. */
+:where(a, button, input, select, [tabindex]):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Бегущий индетерминированный лоадер (вырезка фона, где нет гранулярного %) */
+@keyframes bg-loader {
+  0% {
+    transform: translateX(-120%);
+  }
+  100% {
+    transform: translateX(360%);
+  }
+}
+.bg-loader {
+  animation: bg-loader 1.15s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .bg-loader {
+    animation: none;
+    width: 100%;
+  }
+}
+
+/* Статья блога (markdown → html) */
+.article {
+  color: var(--muted);
+  line-height: 1.75;
+}
+.article h2 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: var(--text);
+  margin: 2rem 0 0.75rem;
+}
+.article h3 {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--text);
+  margin: 1.5rem 0 0.5rem;
+}
+.article p {
+  margin: 0.9rem 0;
+}
+.article a {
+  color: var(--link);
+  font-weight: 500;
+}
+.article a:hover {
+  text-decoration: underline;
+}
+.article ul,
+.article ol {
+  margin: 0.9rem 0;
+  padding-left: 1.4rem;
+}
+.article ul {
+  list-style: disc;
+}
+.article ol {
+  list-style: decimal;
+}
+.article li {
+  margin: 0.35rem 0;
+}
+.article strong {
+  color: var(--text);
+  font-weight: 600;
+}
+/* Таблицы в гайдах/статьях: на телефоне скроллятся сами, страница — нет. */
+.article table {
+  display: block;
+  overflow-x: auto;
+  margin: 1.25rem 0;
+  border-collapse: collapse;
+  font-size: 0.925rem;
+}
+.article th,
+.article td {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--border);
+  text-align: left;
+  vertical-align: top;
+}
+.article th {
+  font-weight: 600;
+  color: var(--text);
+  background: var(--surface-2);
+}
+.article code {
+  font-size: 0.875em;
+  color: var(--text);
+  padding: 0.1em 0.35em;
+  border-radius: 0.3em;
+  background: var(--surface-2);
+}
+
+/* Старое имя основной кнопки — на случай разметки, написанной до «Верстака». */
+.btn-brand {
+  background: var(--accent);
+  color: var(--accent-on);
+}
+.btn-brand:hover {
+  background: var(--accent-hover);
+}
+
+/* remove.bg: в HTML оба текста, лишний прячем по <html data-rbg-closed> (ставит скрипт в <head>). */
+html[data-rbg-closed] .rbg-open,
+html:not([data-rbg-closed]) .rbg-closed {
+  display: none;
+}

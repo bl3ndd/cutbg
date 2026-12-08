@@ -1,0 +1,1626 @@
+{
+  "categories": {
+    "background": "Arka plan ve gizlilik",
+    "crop": "Kırp ve yeniden boyutlandır",
+    "convert": "Dönüştür ve sıkıştır",
+    "pdf": "PDF araçları",
+    "utilities": "Yardımcı araçlar"
+  },
+  "nav": {
+    "removeBg": "Arka Plan Sil",
+    "compress": "Sıkıştır",
+    "heic": "HEIC→JPG"
+  },
+  "hero": {
+    "titleA": "Fotoğraf ve PDF'leri",
+    "titleB": "her yükleme formuna uydur",
+    "subtitle": "Tam bir boyuta sıkıştır, pasaport veya kimlik için boyutlandır, iPhone HEIC'i JPG'ye çevir, PDF birleştir veya imzala. Her şey kendi cihazında çalışır — hiçbir şey yüklenmez.",
+    "cta": "Boyuta göre sıkıştır",
+    "ctaPassport": "Vesikalık fotoğraf",
+    "ctaBg": "Bir arka plan sil"
+  },
+  "trust": {
+    "noUpload": "Yükleme yok",
+    "inBrowser": "Tarayıcında",
+    "free": "Sonsuza dek ücretsiz",
+    "noWatermark": "Filigran yok",
+    "offline": "Kendiniz deneyin: uçak modunu açın, sonra fotoğrafınızı ekleyin. Yine de çalışır."
+  },
+  "home": {
+    "popularTitle": "Popüler boyutlar",
+    "metaTitle": "cutbg — Ücretsiz Tarayıcı İçi Görsel Araçları (Yükleme Yok)",
+    "metaDesc": "Tamamen tarayıcında çalışan ücretsiz görsel araçları: arka plan sil, sıkıştır, HEIC dönüştür, boyutlandır ve daha fazlası. Yükleme yok, kayıt yok, gizli.",
+    "whyTitle": "Neden tarayıcı içi görsel araçları?",
+    "whyBody": "Çoğu çevrimiçi görsel aracı, fotoğraflarını işlemek için bir sunucuya yükler. cutbg tam tersini yapar: her araç modern tarayıcı API'lerini kullanarak tamamen kendi cihazında çalışır, böylece görsellerin asla bilgisayarından ya da telefonundan çıkmaz. Bu, gerçek gizlilik, dosya boyutu kuyruklarına takılmadan ve saniyeler içinde sonuç demek.",
+    "freeTitle": "Ücretsiz, sonsuza dek, hilesiz",
+    "freeBody": "Kayıt yok, filigran yok, ödeme duvarı yok. Ağır iş tarayıcında yapıldığı için karşılanacak bir sunucu faturası da yok — yani araçlar gerçekten ücretsiz kalabiliyor. Kullandıklarını yer imlerine ekle, bir kez yüklendikten sonra çevrimdışı da çalışırlar."
+  },
+  "related": "İlgili araçlar",
+  "faqHeading": "Sıkça sorulan sorular",
+  "footer": {
+    "allTools": "Tüm araçlar",
+    "tagline": "Ücretsiz, tarayıcı içi görsel araçları. Dosyaların asla cihazından çıkmaz — her şey yerel olarak çalışır."
+  },
+  "dropzone": {
+    "orDrag": "ya da sürükleyip bırak",
+    "orPaste": "ya da yapıştır ({key})"
+  },
+  "common": {
+    "loading": "Araç yükleniyor…",
+    "changeImage": "Görseli değiştir",
+    "downloadZip": "Tümünü .zip olarak indir"
+  },
+  "tools": {
+    "delete-pdf-pages": {
+      "title": "PDF Sayfalarını Sil",
+      "desc": "Bir PDF'ten sayfaları çıkar ve geri kalanını koru — doğrudan tarayıcında, yükleme yok.",
+      "metaTitle": "PDF'ten Sayfa Sil — Ücretsiz ve Gizli",
+      "metaDesc": "Bir PDF'ten sayfaları ücretsiz sil, doğrudan tarayıcında. Silinecek sayfaları yaz, geri kalanını koru. Yükleme yok, kayıt yok, filigran yok.",
+      "sub": "İhtiyacın olmayan sayfaları çıkar ve geri kalanını koru — tarayıcında, hiçbir şey yüklenmez.",
+      "howH2": "Bir PDF'ten sayfalar nasıl silinir",
+      "howP": "Bir PDF bırak ve 2,5-7 gibi çıkarılacak sayfaları veya aralıkları yaz. cutbg diğer tüm sayfaları korur ve PDF'i onlar olmadan cihazında yeniden oluşturur. Ücretsiz indir, yükleme yok, kayıt yok.",
+      "privH2": "PDF'lerim yükleniyor mu?",
+      "privP": "Hayır — sayfalar tarayıcında pdf-lib ile çıkarılır; dosya asla cihazından çıkmaz."
+    },
+    "add-page-numbers": {
+      "title": "PDF'e Sayfa Numarası Ekle",
+      "desc": "Bir PDF'e sayfa numaraları bas — konumu seç, tarayıcında.",
+      "metaTitle": "PDF'e Sayfa Numarası Ekle — Ücretsiz ve Gizli",
+      "metaDesc": "Bir PDF'e sayfa numaralarını ücretsiz ekle, doğrudan tarayıcında. Konumu, başlangıç numarasını ve 1 / N biçimini seç. Yükleme yok, kayıt yok.",
+      "sub": "Bir PDF'e sayfa numaraları ekle — konumu ve biçimi seç, hepsi tarayıcında.",
+      "howH2": "Bir PDF'e sayfa numaraları nasıl eklenir",
+      "howP": "Bir PDF bırak, numaraların nereye geleceğini, hangi numaradan başlayacağını ve 1 / 12 gibi bir toplam gösterip göstermeyeceğini seç. cutbg numaraları cihazında her sayfaya çizer. Ücretsiz indir, yükleme yok, kayıt yok.",
+      "privH2": "PDF'lerim yükleniyor mu?",
+      "privP": "Hayır — numaralandırma tarayıcında pdf-lib ile çalışır; dosya asla cihazından çıkmaz."
+    },
+    "remove-background": {
+      "title": "Görsel Arka Planı Sil",
+      "desc": "Herhangi bir fotoğrafın arka planını kes — ücretsiz, sınırsız, doğrudan tarayıcında.",
+      "metaTitle": "Görsel Arka Planı Sil — Ücretsiz ve Gizli",
+      "metaDesc": "Herhangi bir görselin arka planını ücretsiz sil. Tamamen tarayıcında çalışır — yükleme yok, kayıt yok, filigran yok. Şeffaf bir PNG indir.",
+      "sub": "Ücretsiz ve sınırsız. Tarayıcında çalışır — fotoğrafın asla cihazından çıkmaz.",
+      "cta": "Bir görsel seç",
+      "busy": "Çalışıyor…",
+      "download": "PNG indir",
+      "howH2": "Ücretsiz nasıl arka plan silinir",
+      "howP": "Bir fotoğraf yükle, cutbg özneyi algılayıp arka planı otomatik olarak keser — kenarlarda tıklamayla uğraşmadan. Sonuç, herhangi bir rengin ya da tasarımın üzerine koyabileceğin şeffaf bir PNG.",
+      "privH2": "Gerçekten gizli mi?",
+      "privP": "Evet. Her şey tarayıcının içinde bir sinir ağı olarak çalışır. Görselin asla bir sunucuya yüklenmez, yani gizlikten ödün vermek ya da yükleme beklemek yok.",
+      "loadingEngine": "Motor yükleniyor (yalnızca bir kez)…",
+      "removing": "Arka plan kaldırılıyor…",
+      "hint": "JPG, PNG, WebP, HEIC ve daha fazlası · ilk kullanımda ~56 MB’lık bir motor bir kez yüklenir",
+      "original": "Orijinal",
+      "result": "Arka plan kaldırıldı",
+      "bgLabel": "Arka plan:",
+      "bgTransparent": "Şeffaf",
+      "bgWhite": "Beyaz",
+      "bgBlack": "Siyah",
+      "bgCustom": "Özel renk",
+      "transparentNote": "PNG şeffaftır. Bazı uygulamalar (Telegram, bazı telefon galerileri) şeffaflığı siyah gösterir — dosya yine de şeffaftır. Düz bir arka plan istiyorsanız yukarıdan Beyaz’ı seçin.",
+      "errGeneric": "Bir şeyler ters gitti. Daha küçük bir görsel deneyin.",
+      "errEngine": "Arka plan kaldırma motoru yüklenemedi. Bağlantınızı kontrol edip tekrar deneyin.",
+      "errDownload": "Arka plan kaldırma modeli (yaklaşık 56 MB) indirilemedi. Bağlantınızı, VPN’inizi veya içerik engelleyicinizi kontrol edip tekrar deneyin.",
+      "errFormat": "Bu dosya görsel olarak okunamadı. JPG, PNG veya WebP deneyin.",
+      "errPdf": "Bu bir PDF, görsel değil. Önce sayfalarını JPG'ye dönüştürün, sonra arka planı kaldırın.",
+      "pdfToJpg": "PDF'yi JPG'ye dönüştür",
+      "retry": "Tekrar dene",
+      "samples": "Elinde fotoğraf yok mu? Bunlardan birini dene:",
+      "sample_person": "Örnek dene: portre",
+      "sample_dog": "Örnek dene: köpek",
+      "sample_cat": "Örnek dene: kedi",
+      "stalled": "Model indirmesi takılmış görünüyor: 15 saniyedir veri gelmiyor. Bağlantını kontrol et, sonra yeniden başlat."
+    },
+    "compress-image": {
+      "title": "Görsel Sıkıştır",
+      "desc": "JPG, PNG ve WebP dosya boyutunu gözle görülür kalite kaybı olmadan küçült.",
+      "metaTitle": "Görsel Sıkıştır — Ücretsiz ve Gizli",
+      "metaDesc": "JPG, PNG ve WebP görselleri tarayıcında gözle görülür kalite kaybı olmadan sıkıştır. Toplu destek, yükleme yok, kayıt yok, ücretsiz.",
+      "sub": "JPG, PNG ve WebP dosyalarını tarayıcında küçült — bir tane ya da tüm bir grup. Hiçbir şey yüklenmez.",
+      "cta": "Görselleri seç",
+      "busy": "Sıkıştırılıyor…",
+      "download": "Sıkıştırılmışı indir",
+      "howH2": "Ücretsiz nasıl görsel sıkıştırılır",
+      "howP": "Bir ya da birkaç fotoğraf seç, kalite kaydırıcısını çek, cutbg onları anında daha küçük dosyalara yeniden kodlasın — canlı öncesi/sonrası boyutuyla. Tüm bir grubu bırak ve hepsini bir zip olarak indir.",
+      "privH2": "Görselim yükleniyor mu?",
+      "privP": "Hayır. Sıkıştırma bir web worker kullanılarak tamamen tarayıcında çalışır, böylece dosyalar asla cihazından çıkmaz ve yükleme beklemesi olmaz."
+    },
+    "heic-to-jpg": {
+      "title": "HEIC'ten JPG'ye Dönüştürücü",
+      "desc": "iPhone HEIC fotoğraflarını JPG ya da PNG'ye dönüştür — hiçbir şey yüklenmez.",
+      "metaTitle": "HEIC'ten JPG'ye Dönüştürücü — Ücretsiz ve Gizli",
+      "metaDesc": "iPhone HEIC fotoğraflarını tarayıcında JPG ya da PNG'ye dönüştür. Toplu destek, hiçbir şey yüklenmez, ücretsiz.",
+      "sub": "iPhone HEIC fotoğraflarını JPG ya da PNG'ye çevir — bir tane ya da tüm bir grup. Tarayıcında çalışır, hiçbir şey yüklenmez.",
+      "cta": "HEIC dosyalarını seç",
+      "busy": "Dönüştürülüyor…",
+      "download": ".{ext} indir",
+      "howH2": "HEIC'im neden açılmıyor?",
+      "howP": "HEIC, Apple'ın varsayılan fotoğraf biçimidir, ama birçok uygulama ve Windows onu desteklemez. JPG'ye dönüştürmek fotoğrafın her yerde çalışmasını sağlar. Tüm bir kamera rulosunu bırak ve hepsini bir zip olarak geri al.",
+      "privH2": "Fotoğraflarım yükleniyor mu?",
+      "privP": "Hayır — çözme ve dönüştürme tarayıcında olur; dosyalar asla cihazından çıkmaz."
+    },
+    "convert-image": {
+      "title": "Görsel Dönüştürücü",
+      "desc": "PNG, JPG, WebP ve daha fazlası arasında dönüştür, hepsi kendi cihazında.",
+      "metaTitle": "Görsel Dönüştürücü — PNG, JPG, WebP, AVIF",
+      "metaDesc": "Görselleri tarayıcında PNG, JPG, WebP ve AVIF arasında dönüştür. Toplu destek, hiçbir şey yüklenmez, ücretsiz.",
+      "sub": "PNG, JPG, WebP ve AVIF arasında tarayıcında dönüştür — bir tane ya da tüm bir grup. Hiçbir şey yüklenmez.",
+      "cta": "Görselleri seç",
+      "busy": "Dönüştürülüyor…",
+      "download": ".{ext} indir",
+      "howH2": "Bir görsel nasıl dönüştürülür",
+      "howP": "Bir ya da birçok resim yükle, çıktı biçimini seç, cutbg onları anında yeniden kodlasın. WebP ve AVIF en küçük dosyaları verir, JPG her yerde desteklenir, PNG şeffaflığı korur. Gruplar tek bir zip olarak iner.",
+      "privH2": "Gizli mi?",
+      "privP": "Evet — dönüştürme tarayıcında olur, dosyalar asla cihazından çıkmaz."
+    },
+    "resize-image": {
+      "title": "Görseli Boyutlandır",
+      "desc": "Fotoğrafları tam boyutlara getir, hızlı ve ücretsiz.",
+      "metaTitle": "Görseli Boyutlandır — Ücretsiz ve Gizli",
+      "metaDesc": "Görselleri tarayıcında tam boyutlara getir. Yükleme yok, kayıt yok, ücretsiz.",
+      "sub": "Tarayıcında tam piksele boyutlandır. Hiçbir şey yüklenmez.",
+      "cta": "Bir görsel seç",
+      "busy": "Boyutlandırılıyor…",
+      "download": "Boyutlandırılmışı indir",
+      "howH2": "Bir görsel nasıl boyutlandırılır",
+      "howP": "Bir fotoğraf yükle, genişliği ya da yüksekliği yaz (bozulmayı önlemek için \"oranı kilitle\"yi açık tut), Boyutlandır'a bas ve indir. Profil fotoğrafları, küçük resimler ve yükleme sınırları için harika.",
+      "privH2": "Varsayılan olarak gizli",
+      "privP": "Boyutlandırma tarayıcında çalışır — görsel asla cihazından çıkmaz."
+    },
+    "remove-metadata": {
+      "title": "Görsel Meta Verisini Sil",
+      "desc": "Paylaşmadan önce fotoğraflardan EXIF ve konum verisini temizle.",
+      "metaTitle": "Görsel Meta Verisini Sil (EXIF / GPS) — Ücretsiz",
+      "metaDesc": "Paylaşmadan önce fotoğraflardan EXIF, GPS konumu ve diğer meta verileri temizle. Dosyada tam olarak ne olduğunu gör. Tarayıcında çalışır — yükleme yok.",
+      "sub": "Fotoğrafında tam olarak hangi EXIF, GPS ve kamera verisi olduğunu gör — ve temizle. Tarayıcında çalışır.",
+      "cta": "Bir görsel seç",
+      "busy": "Temizleniyor…",
+      "download": "Temiz görseli indir",
+      "howH2": "Fotoğraf meta verisi neden silinmeli?",
+      "howP": "Telefon fotoğrafları çoğu zaman GPS koordinatlarını, tam saati ve cihaz ayrıntılarını içine gömer. Bir resmi herkese açık paylaşmadan önce bu meta veriyi temizlemek konumunu ve gizliliğini korur. Bu araç, silmeden önce dosyada tam olarak neyin gizli olduğunu sana gösterir.",
+      "privH2": "Dosya cihazımdan çıkıyor mu?",
+      "privP": "Hayır. Görsel tarayıcında yerel olarak okunur ve yeniden kodlanır — hiçbir şey yüklenmez, bir gizlilik aracının yapması gereken tam olarak budur."
+    },
+    "favicon-generator": {
+      "title": "Favicon Oluşturucu",
+      "desc": "Herhangi bir görseli her favicon boyutuna ve bir web manifestine dönüştür.",
+      "metaTitle": "Favicon Oluşturucu — Tüm Boyutlar + Manifest",
+      "metaDesc": "Herhangi bir görseli her favicon boyutuna ve bir web manifesti ile HTML etiketlerine dönüştür. Tarayıcında çalışır, ücretsiz.",
+      "sub": "Bir görsel → her favicon boyutu, bir web manifesti ve HTML parçacığı. Tarayıcında.",
+      "cta": "Bir görsel seç",
+      "busy": "Oluşturuluyor…",
+      "download": "favicons.zip indir",
+      "howH2": "Nasıl favicon yapılır",
+      "howP": "Logonu yükle, cutbg onu tarayıcıların ve telefonların ihtiyaç duyduğu her boyutta oluştursun — 16 ile 512px arası, artı Apple touch simgesi — hazır bir web manifesti ve yapıştırılacak tam HTML etiketleriyle bir zip'te paketlenmiş olarak.",
+      "privH2": "Varsayılan olarak gizli",
+      "privP": "Her şey tarayıcında yerel olarak oluşturulur; görselin asla yüklenmez."
+    },
+    "cartoonize": {
+      "title": "Fotoğraftan Çizgi Filme",
+      "desc": "Bir fotoğrafı çizgi film tarzı bir görsele dönüştür, tarayıcında işlenir.",
+      "metaTitle": "Fotoğraftan Çizgi Filme — Ücretsiz ve Gizli",
+      "metaDesc": "Bir fotoğrafı tarayıcında çizgi film tarzı bir görsele dönüştür. Ücretsiz, yükleme yok, kayıt yok.",
+      "sub": "Bir fotoğrafa düz, çizgi film tarzı bir görünüm ver. Tarayıcında çalışır — hiçbir şey yüklenmez.",
+      "cta": "Bir fotoğraf seç",
+      "busy": "Çizgi filme çevriliyor…",
+      "download": "Çizgi filmi indir",
+      "howH2": "Çizgi film efekti nasıl çalışır",
+      "howP": "cutbg önce fotoğrafı kenar koruyan bir filtreyle yumuşatır, böylece renkler temiz bölgelere düzleşir, doygunluğu artırır, sonra gerçek kenarları yumuşak koyu konturlarla çizer — klasik çizgi film görünümü. Kaç ton tutulacağı için Renkler'i, kaç çizgi çizileceği için Kontur'u kullan.",
+      "privH2": "Fotoğrafım yükleniyor mu?",
+      "privP": "Hayır — efekt tamamen tarayıcında bir canvas üzerinde çalışır; dosya asla cihazından çıkmaz."
+    },
+    "image-to-pdf": {
+      "title": "Görselden PDF'e",
+      "desc": "JPG ya da PNG görselleri tek bir PDF'te birleştir — tarayıcında, yükleme yok.",
+      "metaTitle": "Görselden PDF'e — Ücretsiz ve Gizli",
+      "metaDesc": "JPG ve PNG görselleri doğrudan tarayıcında tek bir PDF'te birleştir. Görsel başına bir sayfa. Yükleme yok, kayıt yok, gizli.",
+      "sub": "JPG ve PNG görselleri tek bir PDF'te birleştir — görsel başına bir sayfa. Tarayıcında çalışır, hiçbir şey yüklenmez.",
+      "cta": "Görselleri seç",
+      "busy": "PDF oluşturuluyor…",
+      "download": "PDF indir",
+      "howH2": "Görseller nasıl PDF'e dönüştürülür",
+      "howP": "Bir ya da birçok fotoğraf veya taramayı bırak, cutbg her birini kendi sayfasına yerleştirsin, sonra hepsini indirebileceğin tek bir PDF'te toplasın — makbuzlar, belgeler ve portföyler için mükemmel.",
+      "privH2": "Görsellerim yükleniyor mu?",
+      "privP": "Hayır — PDF tamamen tarayıcında oluşturulur; görseller asla cihazından çıkmaz."
+    },
+    "crop-image": {
+      "title": "Görseli Kırp",
+      "desc": "Herhangi bir boyuta ya da en-boy oranına kırp — seçmek için sürükle, doğrudan tarayıcında.",
+      "metaTitle": "Görseli Kırp — Ücretsiz ve Gizli",
+      "metaDesc": "Görselleri doğrudan tarayıcında herhangi bir boyuta ya da en-boy oranına kırp. Seçmek için sürükle, bir hazır ayar seç, indir. Yükleme yok, ücretsiz.",
+      "sub": "Seçmek için kutuyu sürükle, bir en-boy oranı seç ve kırp — doğrudan tarayıcında.",
+      "cta": "Bir görsel seç",
+      "busy": "Kırpılıyor…",
+      "download": "Kırpılmışı indir",
+      "howH2": "Bir görsel nasıl kırpılır",
+      "howP": "Bir fotoğraf yükle, istediğin bölümü çerçevelemek için yeşil kutuyu sürükle ve avatarlar için 1:1 ya da küçük resimler için 16:9 gibi bir oran seç. Kırp'a bas ve indir — hesap yok, filigran yok.",
+      "privH2": "Varsayılan olarak gizli",
+      "privP": "Kırpma tarayıcında bir canvas üzerinde çalışır — görsel asla cihazından çıkmaz."
+    },
+    "rotate-image": {
+      "title": "Görseli Döndür ve Çevir",
+      "desc": "Bir görseli 90° döndür ya da yatay ya da dikey çevir — tarayıcında.",
+      "metaTitle": "Görseli Döndür ve Çevir — Ücretsiz ve Gizli",
+      "metaDesc": "Bir görseli tarayıcında 90°, 180° ya da 270° döndür ve yatay ya da dikey çevir. Yükleme yok, kayıt yok, ücretsiz.",
+      "sub": "90° döndür ya da yatay ve dikey çevir — anında, tarayıcında.",
+      "cta": "Bir görsel seç",
+      "busy": "Çalışıyor…",
+      "download": "İndir",
+      "howH2": "Bir görsel nasıl döndürülür ya da çevrilir",
+      "howP": "Bir fotoğraf yükle ve 90°'lik adımlarla döndürmek için Sola ya da Sağa dokun, ya da aynalamak için Yatay Çevir / Dikey Çevir. Önizleme anında güncellenir ve sonucu indirirsin — hesap yok, filigran yok.",
+      "privH2": "Varsayılan olarak gizli",
+      "privP": "Her şey tarayıcında bir canvas üzerinde çalışır — görsel asla cihazından çıkmaz."
+    },
+    "color-picker": {
+      "title": "Görsel Renk Seçici",
+      "desc": "Herhangi bir pikselin HEX ve RGB rengini almak için tıkla — tarayıcında.",
+      "metaTitle": "Görsel Renk Seçici — Ücretsiz ve Gizli",
+      "metaDesc": "Herhangi bir görselden renk seç ve HEX ile RGB değerlerini al. Fotoğrafın herhangi bir yerine tıkla. Tarayıcında çalışır, yükleme yok.",
+      "sub": "HEX ve RGB rengini almak için görselinin herhangi bir yerine tıkla. Tarayıcında çalışır.",
+      "cta": "Bir görsel seç",
+      "busy": "Çalışıyor…",
+      "download": "İndir",
+      "howH2": "Bir görselden renk nasıl seçilir",
+      "howP": "Bir fotoğraf ya da ekran görüntüsü yükle ve herhangi bir yerine tıkla — cutbg o tam pikseli okur ve tasarım aracına ya da CSS'e kopyalamaya hazır HEX ve RGB değerini gösterir. Seçtiğin her renk aşağıda bir örnek olarak kaydedilir.",
+      "privH2": "Varsayılan olarak gizli",
+      "privP": "Görsel tarayıcında bir canvas üzerinde okunur — asla cihazından çıkmaz."
+    },
+    "image-to-base64": {
+      "title": "Görselden Base64'e",
+      "desc": "Herhangi bir görseli Base64 data URI'ye kodla — kopyala-yapıştır hazır, tarayıcında.",
+      "metaTitle": "Görselden Base64'e Kodlayıcı — Ücretsiz ve gizli",
+      "metaDesc": "Herhangi bir görseli çevrimiçi Base64 data URI'ye dönüştür. CSS veya HTML'e yapıştırmaya hazır. Ücretsiz, tarayıcında, yükleme yok.",
+      "sub": "Bir görseli Base64 data URI'ye kodla — CSS veya HTML'e yapıştırmaya hazır. Tarayıcında çalışır.",
+      "howH2": "Bir görsel Base64'e nasıl dönüştürülür",
+      "howP": "Bir görsel bırak, cutbg onu Base64 data URI'ye kodlar; doğrudan CSS background-image'ine, bir img src'ye ya da bir JSON'a kopyalayabilirsin — yükleme yok, hepsi cihazında.",
+      "privH2": "Görselim yükleniyor mu?",
+      "privP": "Hayır — kodlama tarayıcında olur; görsel cihazından asla çıkmaz."
+    },
+    "circle-crop": {
+      "title": "Daire Kırpma",
+      "desc": "Bir görseli şeffaf arka planlı daire olarak kırp — avatarlar ve profil fotoğrafları için.",
+      "metaTitle": "Görseli Daire Olarak Kırp — Ücretsiz ve gizli",
+      "metaDesc": "Herhangi bir görseli şeffaf arka planlı kusursuz bir daireye kırp. Avatarlar ve profil fotoğrafları için harika. Ücretsiz, tarayıcında.",
+      "sub": "Bir görseli şeffaf arka planlı daire olarak kırp — avatarlar için ideal. Tarayıcında.",
+      "howH2": "Bir görsel daire olarak nasıl kırpılır",
+      "howP": "Bir fotoğraf bırak, cutbg onu şeffaf arka plan üzerinde ortalanmış bir daireye keser; profil fotoğrafları, avatarlar ve logolar için PNG olarak hazır — ücretsiz, yükleme yok.",
+      "privH2": "Fotoğrafım yükleniyor mu?",
+      "privP": "Hayır — kırpma tarayıcındaki bir canvas üzerinde çalışır; görsel cihazından asla çıkmaz."
+    },
+    "pixelate-image": {
+      "title": "Görseli Bulanıklaştır ve Pikselleştir",
+      "desc": "Bir fotoğrafın bir kısmını bulanıklaştır veya pikselleştir — yüzleri, plakaları ve hassas bilgileri gizle.",
+      "metaTitle": "Görseli Bulanıklaştır ve Pikselleştir — Ücretsiz ve gizli",
+      "metaDesc": "Herhangi bir fotoğrafın bir kısmını bulanıklaştırarak veya pikselleştirerek yüzleri, plakaları ya da hassas bilgileri gizle. Ücretsiz, tarayıcında, yükleme yok.",
+      "sub": "Bir yüzün, plakanın veya özel bir ayrıntının üstüne bir kutu sürükle ve bulanıklaştır ya da pikselleştir — doğrudan tarayıcında.",
+      "howH2": "Bir görselin bir kısmı nasıl bulanıklaştırılır veya pikselleştirilir",
+      "howP": "Bir fotoğraf yükle, gizlemek istediğin alanın üstüne bir kutu sürükle — bir yüz, bir plaka, bir adres — ve bulanıklaştır ya da pikselleştir seç. Sansürlü görseli indir; hiçbir şey yüklenmez.",
+      "privH2": "Fotoğrafım yükleniyor mu?",
+      "privP": "Hayır — her şey tarayıcındaki bir canvas üzerinde çalışır; görsel cihazından asla çıkmaz."
+    },
+    "watermark-image": {
+      "title": "Filigran Ekle",
+      "desc": "Fotoğraflarını korumak için üzerlerine metin bas — konum, döşeme, renk ve saydamlık.",
+      "metaTitle": "Fotoğrafa Filigran Ekle — Ücretsiz ve Gizli",
+      "metaDesc": "Fotoğraflarına doğrudan tarayıcında ücretsiz metin filigranı ekle. Konum, döşeme, renk ve saydamlık — toplu destek, yükleme yok, kayıt yok.",
+      "sub": "Fotoğraflarının üstüne bir metin filigranı bas — konumu seç ya da tüm görsele döşe. Tarayıcında.",
+      "howH2": "Bir fotoğrafa nasıl filigran eklenir",
+      "howP": "Bir ya da birkaç fotoğraf bırak, filigran metnini yaz, sonra boyutunu, rengini, saydamlığını ve konumunu ayarla — ya da tüm görsele çapraz olarak döşe. Tek bir görseli ya da tüm bir grubu zip olarak indir — ücretsiz, yükleme yok.",
+      "privH2": "Fotoğraflarım yükleniyor mu?",
+      "privP": "Hayır — filigran tarayıcında bir canvas üzerine çizilir; görsellerin asla cihazından çıkmaz."
+    },
+    "merge-pdf": {
+      "title": "PDF Birleştir",
+      "desc": "Birden fazla PDF dosyasını tek bir dosyada birleştir — tarayıcında, hiçbir şey yüklenmez.",
+      "metaTitle": "PDF Birleştirme — Ücretsiz ve Yüklemesiz",
+      "metaDesc": "Birden fazla PDF'i doğrudan tarayıcında ücretsiz olarak tek bir dosyada birleştir. Yükleme yok, kayıt yok, filigran yok — dosyaların cihazında kalır.",
+      "sub": "Birden fazla PDF'i seçtiğin sırayla tek bir dosyada birleştir — doğrudan tarayıcında.",
+      "howH2": "PDF dosyaları nasıl birleştirilir",
+      "howP": "İki ya da daha fazla PDF bırak, cutbg bunları listelendikleri sırayla tek bir dosyada, tamamen cihazında birleştirsin. Birleştirilmiş PDF'i indir — ücretsiz, yükleme yok, kayıt yok.",
+      "privH2": "PDF'lerim yükleniyor mu?",
+      "privP": "Hayır — birleştirme pdf-lib ile tamamen tarayıcında çalışır; dosyaların asla cihazından çıkmaz."
+    },
+    "split-pdf": {
+      "title": "PDF Böl",
+      "desc": "Bir PDF'i tek tek sayfalara böl ya da bir sayfa aralığını çıkar — doğrudan tarayıcında.",
+      "metaTitle": "PDF Böl — Ücretsiz ve Gizli",
+      "metaDesc": "Bir PDF'i ayrı sayfalara böl ya da bir sayfa aralığını doğrudan tarayıcında ücretsiz olarak çıkar. Yükleme yok, kayıt yok — dosyan cihazında kalır.",
+      "sub": "Bir PDF'i tek tek sayfalara böl ya da yalnızca ihtiyacın olan sayfaları çıkar — tarayıcında.",
+      "howH2": "Bir PDF nasıl bölünür",
+      "howP": "Bir PDF bırak, sonra her sayfayı kendi dosyası olarak kaydet (bir zip olarak geri verilir) ya da yalnızca o sayfaları tek bir yeni PDF'e çıkarmak için 1-3,5 gibi bir aralık gir. Her şey cihazında çalışır.",
+      "privH2": "PDF'lerim yükleniyor mu?",
+      "privP": "Hayır — bölme tamamen tarayıcında çalışır; dosya asla cihazından çıkmaz."
+    },
+    "pdf-to-jpg": {
+      "title": "PDF'ten JPG'ye",
+      "desc": "Her PDF sayfasını bir JPG ya da PNG görsele dönüştür — doğrudan tarayıcında, yükleme yok.",
+      "metaTitle": "PDF'ten JPG'ye — Ücretsiz ve Gizli",
+      "metaDesc": "PDF sayfalarını ücretsiz olarak, doğrudan tarayıcında JPG ya da PNG görsellere dönüştür. Her sayfa bir görsele dönüşür, toplu olarak zip biçiminde. Yükleme yok, kayıt yok.",
+      "sub": "Bir PDF'in her sayfasını JPG ya da PNG görsele çevir — tarayıcında, hiçbir şey yüklenmez.",
+      "howH2": "Bir PDF JPG'ye nasıl dönüştürülür",
+      "howP": "Bir PDF bırak, cutbg her sayfayı cihazında bir görsele dönüştürsün — JPG ya da PNG ile bir kalite düzeyi seç. Tek bir görseli ya da tüm sayfaları birlikte zip olarak indir. Ücretsiz, yükleme yok, kayıt yok.",
+      "privH2": "PDF'lerim yükleniyor mu?",
+      "privP": "Hayır — sayfalar pdf.js ile tarayıcında bir canvas üzerinde işlenir; dosyan asla cihazından çıkmaz."
+    },
+    "pdf-to-png": {
+      "title": "PDF'ten PNG'ye",
+      "desc": "PDF sayfalarını kayıpsız PNG görsellere dönüştür — net metin, tarayıcında.",
+      "metaTitle": "PDF'ten PNG'ye — Ücretsiz ve Gizli",
+      "metaDesc": "PDF sayfalarını doğrudan tarayıcında ücretsiz olarak kayıpsız PNG görsellere dönüştür. Net metin ve diyagramlar, toplu olarak zip biçiminde. Yükleme yok, kayıt yok.",
+      "sub": "Bir PDF'in her sayfasını kayıpsız bir PNG görsele çevir — net metin, tarayıcında.",
+      "howH2": "Bir PDF PNG'ye nasıl dönüştürülür",
+      "howP": "Bir PDF bırak, cutbg her sayfayı cihazında kayıpsız bir PNG'ye işlesin — metnin net kalması gereken belgeler, diyagramlar ve ekran görüntüleri için mükemmel. Tek bir görseli ya da tüm sayfaları zip olarak indir. Ücretsiz, yükleme yok.",
+      "privH2": "PDF'lerim yükleniyor mu?",
+      "privP": "Hayır — sayfalar pdf.js ile tarayıcında bir canvas üzerinde işlenir; dosyan asla cihazından çıkmaz."
+    },
+    "jpg-to-pdf": {
+      "title": "JPG'den PDF'e",
+      "desc": "JPG ya da PNG fotoğrafları tek bir PDF'te birleştir — tarayıcında, hiçbir şey yüklenmez.",
+      "metaTitle": "JPG'den PDF'e — Ücretsiz ve Gizli",
+      "metaDesc": "JPG ya da PNG görselleri doğrudan tarayıcında ücretsiz olarak tek bir PDF'te dönüştür. Görsel başına bir sayfa, yeniden sıkıştırma yok. Yükleme yok, kayıt yok, filigran yok.",
+      "sub": "JPG ya da PNG fotoğrafları tek bir PDF'te birleştir, her biri bir sayfa — doğrudan tarayıcında.",
+      "howH2": "JPG PDF'e nasıl dönüştürülür",
+      "howP": "Bir ya da birkaç JPG ya da PNG görseli bırak, cutbg her birini eklediğin sırayla tek bir PDF'te kendi sayfasına yerleştirsin — yeniden sıkıştırma yok, cihazında. PDF'i ücretsiz indir, yükleme yok, kayıt yok.",
+      "privH2": "Görsellerim yükleniyor mu?",
+      "privP": "Hayır — PDF tarayıcında pdf-lib ile oluşturulur; görsellerin asla cihazından çıkmaz."
+    },
+    "rotate-pdf": {
+      "title": "PDF Döndür",
+      "desc": "Bir PDF'in her sayfasını döndür ve kaydet — doğrudan tarayıcında, yükleme olmadan.",
+      "metaTitle": "PDF Döndür — Ücretsiz ve Gizli",
+      "metaDesc": "Bir PDF'in sayfalarını 90, 180 veya 270 derece döndür ve kaydet, ücretsiz ve tarayıcında. Yükleme yok, kayıt yok, filigran yok.",
+      "sub": "Bir PDF'in her sayfasını döndür ve yeni yönü kaydet — tarayıcında, hiçbir şey yüklenmeden.",
+      "howH2": "PDF nasıl döndürülür",
+      "howP": "Bir PDF bırak, ne kadar döndüreceğini seç — 90° sağa, 180° veya 90° sola — ve cutbg her sayfayı döndürüp cihazındaki dosyaya geri kaydeder. Ücretsiz indir, yükleme yok, kayıt yok.",
+      "privH2": "PDF'lerim yükleniyor mu?",
+      "privP": "Hayır — döndürme işlemi tarayıcında pdf-lib ile çalışır; dosya asla cihazından çıkmaz."
+    },
+    "sign-pdf": {
+      "title": "PDF İmzala",
+      "desc": "İmzanı çiz ve bir PDF'e yerleştir — gizli bir şekilde, tarayıcında.",
+      "metaTitle": "PDF İmzala — Ücretsiz ve Gizli",
+      "metaDesc": "İmzanı çiz ve herhangi bir PDF'e ücretsiz yerleştir, doğrudan tarayıcında. Hiçbir şey yüklenmez — sözleşmeler ve anlaşmalar için ideal. Kayıt yok.",
+      "sub": "İmzanı çiz ve bir PDF'in üzerine bırak — gizli bir şekilde, tarayıcında, hiçbir şey yüklenmeden.",
+      "howH2": "PDF nasıl imzalanır",
+      "howP": "Bir PDF bırak, imzanı fare veya parmağınla kutuya çiz, ardından yerleştireceğin sayfayı ve köşeyi seç. cutbg onu cihazındaki belgeye basar. İmzalı PDF'i ücretsiz indir, yükleme yok.",
+      "privH2": "Belgem yükleniyor mu?",
+      "privP": "Hayır — imzan ve PDF tarayıcında birleştirilir; dosya asla cihazından çıkmaz, bu da sözleşmeler ve anlaşmalar için önemlidir."
+    },
+    "compress-pdf": {
+      "title": "PDF Sıkıştır",
+      "desc": "Taranmış ve görsel ağırlıklı PDF'leri küçültün — doğrudan tarayıcınızda, hiçbir şey yüklenmez.",
+      "metaTitle": "PDF Sıkıştır — Ücretsiz ve Gizli",
+      "metaDesc": "Taranmış ve görsel ağırlıklı PDF'leri ücretsiz olarak doğrudan tarayıcınızda sıkıştırın. Bir sıkıştırma seviyesi seçin; yükleme yok, kayıt yok, filigran yok.",
+      "sub": "Taranmış veya görsel ağırlıklı bir PDF'i küçültün — bir sıkıştırma seviyesi seçin, tamamı tarayıcınızda.",
+      "howH2": "Bir PDF nasıl sıkıştırılır",
+      "howP": "Bir PDF bırakın ve bir sıkıştırma seviyesi seçin. cutbg her sayfayı cihazınızda sıkıştırılmış bir görsel olarak yeniden işler; bu da taranmış ve fotoğraf ağırlıklı PDF'leri epeyce küçültür. Bir dosya zaten kompaktsa (metin tabanlıysa), cutbg onu büyütmek yerine size bunu bildirir. Ücretsiz indirin, yükleme yok.",
+      "privH2": "PDF'im yükleniyor mu?",
+      "privP": "Hayır — sıkıştırma tamamen tarayıcınızda pdf.js ve pdf-lib ile çalışır; dosya cihazınızdan asla ayrılmaz."
+    },
+    "instagram-grid": {
+      "title": "Instagram Izgara Oluşturucu",
+      "desc": "Bir fotoğrafı Instagram bulmaca akışı için 3×3 ızgaraya böl — tarayıcında.",
+      "metaTitle": "Instagram Izgara Oluşturucu — Ücretsiz ve Gizli",
+      "metaDesc": "Bir fotoğrafı Instagram bulmaca akışı için 3×3 (ya da herhangi bir boyutta) ızgaraya böl, ücretsiz ve tarayıcında. Yükleme yok, kayıt yok, filigran yok.",
+      "sub": "Bir fotoğrafı Instagram bulmaca akışı için bir ızgaraya dilimle — boyutu seç, tarayıcında.",
+      "howH2": "Instagram ızgarası nasıl yapılır",
+      "howP": "Bir fotoğraf bırak, satır ve sütunları seç (varsayılan 3×3), cutbg onu cihazında parçalara dilimlesin ve bir zip olarak geri versin. Izgaranın hizalanması için parçaları Instagram'a son parçadan ilk parçaya doğru gönder. Ücretsiz, yükleme yok.",
+      "privH2": "Fotoğrafım yükleniyor mu?",
+      "privP": "Hayır — görsel tarayıcında bir canvas üzerinde dilimlenir; asla cihazından çıkmaz."
+    },
+    "exif-viewer": {
+      "title": "EXIF Görüntüleyici",
+      "desc": "Bir fotoğrafta gizli olan kamera, tarih ve GPS verilerini gör — hiçbir şey yüklenmez.",
+      "metaTitle": "EXIF Görüntüleyici — Bir Fotoğrafın Gizli Verilerini Gör",
+      "metaDesc": "Bir fotoğraftaki EXIF meta verilerini görüntüle — kamera, lens, tarih, pozlama ve GPS konumu — ücretsiz ve tarayıcında. Hiçbir şey yüklenmez.",
+      "sub": "Bir fotoğrafın içinde gizli olan kamera, tarih, ayarlar ve GPS konumunu gör — tarayıcında.",
+      "howH2": "Bir fotoğrafın EXIF verileri nasıl görüntülenir",
+      "howP": "Bir fotoğraf bırak, cutbg onun EXIF meta verilerini cihazında okusun — kamera ve lens, çekim tarihi, pozlama, yazılım ve varsa GPS konumu, ayrıca boyutlar. Hiçbir şey yüklenmez; bu, fotoğraf konumunu içerdiğinde önemlidir.",
+      "privH2": "Fotoğrafım yükleniyor mu?",
+      "privP": "Hayır — meta veriler tarayıcında okunur; görsel asla cihazından çıkmaz."
+    },
+    "qr-code-generator": {
+      "title": "QR Kod Oluşturucu",
+      "desc": "Bağlantı, metin, Wi-Fi, kartvizit, e-posta ya da SMS için QR kod oluştur — statik, süresi hiç dolmaz.",
+      "metaTitle": "QR Kod Oluşturucu — Statik, Süresiz, Üyelik Yok",
+      "metaDesc": "Bağlantı, metin, Wi-Fi, vCard kişi, e-posta ve SMS için QR kod. Statik, süresi dolmaz. Özel renk ve logo, PNG ya da SVG. Reklam yok, üyelik yok.",
+      "sub": "Bağlantılar, metin, Wi-Fi, kartvizitler, e-posta ve SMS. Kod statiktir — süresi hiç dolmaz ve kimsenin sunucusundan geçmez.",
+      "howH2": "QR kod nasıl oluşturulur",
+      "howP": "Kodun ne yapacağını seç, alanları doldur; yazdıkça önizleme güncellenir. Renkleri, kenar boşluğunu ve hata düzeltmeyi ayarla, istersen bir logo ekle, sonra ekran için PNG ya da baskı için SVG indir.",
+      "privH2": "Verilerim bir yere gidiyor mu?",
+      "privP": "Hayır. Kod tarayıcında oluşturulur — Wi-Fi şifreleri, kişi bilgileri ve bağlantılar cihazından hiç çıkmaz, arada ne hesap ne de takip bağlantısı var."
+    }
+  },
+  "faq": {
+    "instagram-grid": [
+      { "q": "Parçaları hizalanacak şekilde nasıl gönderirim?", "a": "Bunları Instagram'a ters sırayla yükle — önce son parça (sağ alt), en son ilk parça (sol üst) — böylece ızgara akışında doğru şekilde yeniden oluşur." },
+      { "q": "Başka ızgara boyutları yapabilir miyim?", "a": "Evet — yalnızca 3×3 değil, istediğin sayıda satır ve sütun ayarla. Her parçanın aynı boyutta olması için Sığdırmak için kırp seçeneğini aç." },
+      { "q": "Fotoğrafım yükleniyor mu?", "a": "Hayır — görsel tarayıcında bir canvas üzerinde dilimlenir; asla cihazından çıkmaz." }
+    ],
+    "exif-viewer": [
+      { "q": "Ne gösterir?", "a": "Bir fotoğraftaki gizli meta verileri — kamera ve lens, çekim tarihi, pozlama ayarları, yazılım ve varsa GPS konumu, ayrıca görsel boyutları." },
+      { "q": "Bir fotoğrafın nerede çekildiğini görebilir miyim?", "a": "Fotoğraf GPS verisi içeriyorsa, evet — koordinatlar bir haritada görüntülemek için bir bağlantıyla gösterilir. Birçok fotoğraf, sen fark etmeden bu konum verisini içine gömülü taşır." },
+      { "q": "Fotoğrafım yükleniyor mu?", "a": "Hayır — meta veriler tarayıcında okunur; görsel asla cihazından çıkmaz, bu da konumunu içerebileceğinde önemlidir." }
+    ],
+    "delete-pdf-pages": [
+      { "q": "Hangi sayfaların silineceğini nasıl seçerim?", "a": "Çıkarılacak sayfa numaralarını veya aralıklarını yaz, 2,5-7 gibi. cutbg diğer tüm sayfaları korur ve PDF'i listelediklerin olmadan yeniden oluşturur." },
+      { "q": "Ortadan sayfa silebilir miyim?", "a": "Evet — listelediğin her sayfa çıkarılır ve kalan sayfalar sırayla kapanır, böylece 8. sayfa boşluk olmadan 4. sayfayı takip eder." },
+      { "q": "PDF'lerim yükleniyor mu?", "a": "Hayır — sayfalar tarayıcında pdf-lib ile çıkarılır; dosya asla cihazından çıkmaz." }
+    ],
+    "add-page-numbers": [
+      { "q": "Sayfa numaraları nereye yerleştirilir?", "a": "Seçtiğin yere — altı köşeden herhangi biri ya da üst veya alt merkez. Ayrıca herhangi bir numaradan saymaya başlayabilir ve 1 / 12 gibi bir toplam gösterebilirsin." },
+      { "q": "PDF'i paylaştığımda numaralar kalır mı?", "a": "Evet — numaralar PDF'in içine çizilir, böylece her görüntüleyicide görünür ve doğru yazdırılır." },
+      { "q": "PDF'lerim yükleniyor mu?", "a": "Hayır — numaralandırma tarayıcında pdf-lib ile çalışır; dosya asla cihazından çıkmaz." }
+    ],
+    "remove-background": [
+      {
+        "q": "Arka plan silici gerçekten ücretsiz mi?",
+        "a": "Evet — sınırsız, tam çözünürlükte, filigransız ve kayıtsız. Tarayıcında çalışır, yani ödenecek bir şey yok."
+      },
+      {
+        "q": "Fotoğrafım bir sunucuya yükleniyor mu?",
+        "a": "Hayır. Bir sinir ağı WebAssembly aracılığıyla tarayıcında yerel olarak çalışır, böylece görsel asla cihazından çıkmaz."
+      },
+      {
+        "q": "Hangi görsel biçimlerini destekliyor?",
+        "a": "Girdi olarak JPG, PNG ve WebP. Sonuç her zaman herhangi bir arka planın üzerine koyabileceğin şeffaf bir PNG'dir."
+      }
+    ],
+    "compress-image": [
+      {
+        "q": "Görselimi ne kadar küçültebilir?",
+        "a": "Genellikle gözle görülür kalite kaybı olmadan %40 ile %80 arası daha küçük. Boyut ile netliği dengelemek için kalite kaydırıcısını çek."
+      },
+      {
+        "q": "JPG, PNG ve WebP destekliyor mu?",
+        "a": "Evet, üçü de. Kalite kaydırıcısı en çok JPG ve WebP'yi etkiler; PNG çoğunlukla boyutlandırılarak küçülür."
+      },
+      {
+        "q": "Sıkıştırma gizli mi?",
+        "a": "Evet — bir web worker aracılığıyla tarayıcında çalışır, böylece dosyan asla yüklenmez."
+      }
+    ],
+    "heic-to-jpg": [
+      {
+        "q": "HEIC dosyam neden açılmıyor?",
+        "a": "HEIC, Apple'ın varsayılan fotoğraf biçimidir ve birçok uygulama ile Windows onu okuyamaz. JPG'ye dönüştürmek fotoğrafın her yerde çalışmasını sağlar."
+      },
+      {
+        "q": "HEIC'i PNG'ye de dönüştürebilir miyim?",
+        "a": "Evet — çıktı biçimi olarak JPG ya da PNG seç."
+      },
+      {
+        "q": "Fotoğraflarım bir yere yükleniyor mu?",
+        "a": "Hayır. Çözme ve dönüştürme tamamen tarayıcında olur; dosyalar asla cihazından çıkmaz."
+      }
+    ],
+    "convert-image": [
+      {
+        "q": "Hangi biçimler arasında dönüştürebilirim?",
+        "a": "PNG, JPG ve WebP. WebP en küçük dosyaları verir, PNG şeffaflığı korur ve JPG her yerde çalışır."
+      },
+      {
+        "q": "Dosya boyutu sınırı var mı?",
+        "a": "Sabit bir sınır yok — işleme yerel, yalnızca cihazının belleğiyle sınırlı."
+      },
+      {
+        "q": "Görselimi yüklüyor musunuz?",
+        "a": "Hayır — dönüştürme tarayıcında bir canvas üzerinde çalışır."
+      }
+    ],
+    "resize-image": [
+      {
+        "q": "En-boy oranını koruyabilir miyim?",
+        "a": "Evet — \"oranı kilitle\"yi açık bırak, görseli germemek için diğer boyut otomatik güncellenir."
+      },
+      {
+        "q": "Hangi biçimleri üretiyor?",
+        "a": "JPG ve PNG. Çıktı, görselinin orijinal biçimini korur."
+      },
+      {
+        "q": "Boyutlandırma sizin sunucularınızda mı yapılıyor?",
+        "a": "Hayır — tarayıcında bir canvas üzerinde çalışır, böylece görsel asla cihazından çıkmaz."
+      }
+    ],
+    "remove-metadata": [
+      {
+        "q": "Hangi meta veriler siliniyor?",
+        "a": "GPS konumu, kamera modeli ve zaman damgaları dahil EXIF verileri — telefonunun ya da kameranın gömdüğü her şey."
+      },
+      {
+        "q": "Fotoğraf meta verisi neden silinmeli?",
+        "a": "Bir fotoğrafı paylaşmadan önce konumunu ve gizliliğini korumak için; paylaşılan fotoğraflar çoğu zaman hâlâ tam GPS koordinatlarını içerir."
+      },
+      {
+        "q": "Bu araç gerçekten gizli mi?",
+        "a": "Evet — dosyanı yükleyen araçların aksine, bu görseli tarayıcında yerel olarak yeniden kodlar ve meta verileri orada siler."
+      }
+    ],
+    "favicon-generator": [
+      {
+        "q": "Hangi boyutları üretiyor?",
+        "a": "16, 32 ve 48px favicon'lar, 180px'lik bir Apple touch simgesi ve Android ile PWA'lar için 192 ve 512px simgeler."
+      },
+      {
+        "q": "Ne indiriyorum?",
+        "a": "Her boyutu PNG olarak, hazır bir site.webmanifest ve sayfanın head bölümüne yapıştırılacak tam HTML etiketlerini içeren tek bir zip."
+      },
+      {
+        "q": "Logom yükleniyor mu?",
+        "a": "Hayır — her boyut tarayıcında yerel olarak oluşturulur."
+      }
+    ],
+    "image-to-pdf": [
+      {
+        "q": "Birden fazla görseli bir PDF'te birleştirebilir miyim?",
+        "a": "Evet — birkaç JPG ya da PNG görseli bırak, cutbg her birini eklediğin sırada tek bir PDF'te kendi sayfasına koysun."
+      },
+      {
+        "q": "Hangi görsel biçimlerini destekliyor?",
+        "a": "JPG ve PNG doğrudan gömülür; diğer biçimler eklenmeden önce otomatik olarak dönüştürülür."
+      },
+      {
+        "q": "Görsellerim yükleniyor mu?",
+        "a": "Hayır — PDF tamamen tarayıcında oluşturulur; hiçbir şey cihazından çıkmaz."
+      }
+    ],
+    "crop-image": [
+      {
+        "q": "Belirli bir orana kırpabilir miyim?",
+        "a": "Evet — 1:1, 4:3, 3:2 ya da 16:9 gibi bir hazır ayar seç, ya da istediğin herhangi bir dikdörtgeni sürüklemek için Serbest'te bırak."
+      },
+      {
+        "q": "Kırpmak kaliteyi düşürür mü?",
+        "a": "Hayır — seçiminin içindeki orijinal pikselleri tam çözünürlükte korur; yalnızca kutunun dışındaki alan silinir."
+      },
+      {
+        "q": "Fotoğrafım yükleniyor mu?",
+        "a": "Hayır — kırpma tarayıcında bir canvas üzerinde çalışır; görsel asla cihazından çıkmaz."
+      }
+    ],
+    "rotate-image": [
+      {
+        "q": "Herhangi bir açıya döndürebilir miyim?",
+        "a": "90°'lik adımlarla (sola ya da sağa) döndürebilir ve yatay ya da dikey çevirebilirsin — döndürülmüş telefon fotoğrafları için en yaygın düzeltmeler."
+      },
+      {
+        "q": "Döndürmek kalite kaybettirir mi?",
+        "a": "90°'lik döndürmeler ve çevirmeler piksel kaybetmez; bir JPG'yi yeniden kaydetmek yüksek kalite kullanır, yani fark belli olmaz."
+      },
+      {
+        "q": "Fotoğrafım yükleniyor mu?",
+        "a": "Hayır — her şey tarayıcında bir canvas üzerinde çalışır; görsel asla cihazından çıkmaz."
+      }
+    ],
+    "color-picker": [
+      {
+        "q": "Hangi renk biçimlerini alıyorum?",
+        "a": "Tıkladığın her pikselin hem HEX (örneğin #3ba55d) hem de RGB değerini, CSS'e ya da bir tasarım aracına yapıştırmaya hazır."
+      },
+      {
+        "q": "Birden fazla renk seçebilir miyim?",
+        "a": "Evet — tıkladığın her renk bir örnek olarak kaydedilir, böylece bir görselden küçük bir palet oluşturabilirsin."
+      },
+      {
+        "q": "Görselim yükleniyor mu?",
+        "a": "Hayır — seçici pikselleri tarayıcında bir canvas'tan okur; görsel asla cihazından çıkmaz."
+      }
+    ],
+    "image-to-base64": [
+      {
+        "q": "Base64 data URI nedir?",
+        "a": "Görselinin metin kodlaması; doğrudan CSS veya HTML'e yapıştırırsın, böylece görsel ayrı bir dosya ya da istek olmadan yüklenir."
+      },
+      {
+        "q": "Hangi formatları kodlayabilirim?",
+        "a": "Tarayıcının okuyabildiği her görsel — PNG, JPG, WebP, GIF, SVG ve daha fazlası. Data URI orijinal formatı korur."
+      },
+      {
+        "q": "Görselim yükleniyor mu?",
+        "a": "Hayır — dosya tarayıcında yerel olarak okunup kodlanır; asla cihazından çıkmaz."
+      }
+    ],
+    "circle-crop": [
+      {
+        "q": "Dairenin şeffaf arka planı var mı?",
+        "a": "Evet — dairenin dışındaki alan tamamen şeffaftır, böylece PNG herhangi bir renge veya avatar çerçevesine temiz oturur."
+      },
+      {
+        "q": "Ne işe yarar?",
+        "a": "Profil fotoğrafları, avatarlar, yuvarlak logolar ve çıkartmalar — dairesel bir görsele ihtiyaç duyduğun her yerde."
+      },
+      {
+        "q": "Fotoğrafım yükleniyor mu?",
+        "a": "Hayır — kırpma tarayıcındaki bir canvas üzerinde çalışır; görsel cihazından asla çıkmaz."
+      }
+    ],
+    "pixelate-image": [
+      {
+        "q": "Sadece bir alanı bulanıklaştırabilir veya pikselleştirebilir miyim?",
+        "a": "Evet — gizlemek istediğin tam alanın üstüne bir kutu sürükle (bir yüz, plaka veya ayrıntı) ve yalnızca o bölge bulanıklaştırılır ya da pikselleştirilir."
+      },
+      {
+        "q": "Gizlenen kısım gerçekten yok mu oluyor?",
+        "a": "Bulanıklaştırma ve pikselleştirme, seçili alandaki pikselleri yeniden yazar; böylece orijinal ayrıntı dışa aktarılan görselden geri getirilemez."
+      },
+      {
+        "q": "Fotoğrafım yükleniyor mu?",
+        "a": "Hayır — her şey tarayıcındaki bir canvas üzerinde çalışır; görsel cihazından asla çıkmaz."
+      }
+    ],
+    "watermark-image": [
+      {
+        "q": "Birden fazla fotoğrafı aynı anda filigranlayabilir miyim?",
+        "a": "Evet — koca bir grubu bırak, filigranı bir kez ayarla, cutbg aynı metni her görsele uygulasın ve hepsini tek bir zip olarak geri versin."
+      },
+      {
+        "q": "Filigranı tüm görsele tekrarlatabilir miyim?",
+        "a": "Evet — Döşeme'yi aç, metin tüm fotoğrafa çapraz olarak basılır; bu, tek bir köşe işaretine göre kırpılarak çıkarılması çok daha zordur."
+      },
+      {
+        "q": "Fotoğrafım yükleniyor mu?",
+        "a": "Hayır — filigran tarayıcında bir canvas üzerine çizilir; görsellerin asla cihazından çıkmaz."
+      }
+    ],
+    "merge-pdf": [
+      {
+        "q": "PDF'ler hangi sırayla birleştirilir?",
+        "a": "Ekledikten sonra listelendikleri sırayla — liste, birleştirilmiş dosyanın izleyeceği yukarıdan aşağıya tam sırayı gösterir."
+      },
+      {
+        "q": "Kaç PDF birleştirebileceğime dair bir sınır var mı?",
+        "a": "Sabit bir sınır yok — istediğin kadar birleştir. Her şey tarayıcında çalıştığı için çok büyük dosyalar yalnızca cihazının belleğiyle sınırlıdır."
+      },
+      {
+        "q": "PDF'lerim yükleniyor mu?",
+        "a": "Hayır — birleştirme pdf-lib ile tamamen tarayıcında olur; dosyaların asla cihazından çıkmaz."
+      }
+    ],
+    "split-pdf": [
+      {
+        "q": "Yalnızca birkaç sayfayı çıkarabilir miyim?",
+        "a": "Evet — Sayfaları çıkar'ı seç ve tam olarak o sayfaları tek bir yeni PDF olarak almak için 1-3,5 gibi bir aralık gir."
+      },
+      {
+        "q": "Her sayfayı kendi dosyası olarak nasıl alırım?",
+        "a": "Her sayfayı ayrı ayrı'yı seç, cutbg her sayfayı kendi PDF'i olarak kaydetsin ve tek bir zip içinde birlikte geri versin."
+      },
+      {
+        "q": "PDF'lerim yükleniyor mu?",
+        "a": "Hayır — bölme tamamen tarayıcında çalışır; dosya asla cihazından çıkmaz."
+      }
+    ],
+    "pdf-to-jpg": [
+      {
+        "q": "Her sayfayı dönüştürüyor mu?",
+        "a": "Evet — PDF'in her sayfası kendi görseline dönüşür. Tek sayfa sana tek bir dosya verir; birden fazla sayfa birlikte bir zip içinde geri gelir."
+      },
+      {
+        "q": "JPG mi PNG mi, ve hangi kalite?",
+        "a": "İki biçimden birini ve bir kalite düzeyini seç. JPG daha küçüktür ve taramalar ile fotoğraflar için idealdir; PNG kayıpsızdır ve metni net tutar. Daha yüksek kalite her sayfayı daha büyük bir boyutta işler."
+      },
+      {
+        "q": "PDF'lerim yükleniyor mu?",
+        "a": "Hayır — sayfalar pdf.js ile tarayıcında bir canvas üzerinde işlenir; dosya asla cihazından çıkmaz."
+      }
+    ],
+    "pdf-to-png": [
+      {
+        "q": "Neden JPG yerine PNG seçmeli?",
+        "a": "PNG kayıpsızdır, böylece metin ve keskin çizgiler sıkıştırma bozulmaları olmadan net kalır — belgeler, diyagramlar ve ekran görüntüleri için ideal. JPG daha küçüktür ama daha yumuşaktır, fotoğraf ağırlıklı taramalar için daha iyidir."
+      },
+      {
+        "q": "Her sayfa ayrı bir PNG mi oluyor?",
+        "a": "Evet — her sayfa kendi PNG'sine işlenir. Tek sayfa doğrudan iner; birden fazla sayfa birlikte bir zip içinde geri gelir."
+      },
+      {
+        "q": "PDF'lerim yükleniyor mu?",
+        "a": "Hayır — sayfalar pdf.js ile tarayıcında bir canvas üzerinde işlenir; dosya asla cihazından çıkmaz."
+      }
+    ],
+    "jpg-to-pdf": [
+      {
+        "q": "Birkaç JPG'yi tek bir PDF'te birleştirebilir miyim?",
+        "a": "Evet — birden fazla JPG ya da PNG görseli bırak, cutbg her birini eklediğin sırayla tek bir PDF'te kendi sayfasına koysun."
+      },
+      {
+        "q": "Görsel kalitesini düşürür mü?",
+        "a": "Hayır — JPG'ler PDF'e olduğu gibi gömülür, yeniden sıkıştırma yok, böylece sayfalar tam olarak orijinalleri gibi görünür."
+      },
+      {
+        "q": "Görsellerim yükleniyor mu?",
+        "a": "Hayır — PDF tarayıcında pdf-lib ile oluşturulur; görsellerin asla cihazından çıkmaz."
+      }
+    ],
+    "rotate-pdf": [
+      {
+        "q": "Her sayfayı döndürür mü?",
+        "a": "Evet — seçilen döndürme, mevcut döndürmelerinin üzerine, tüm sayfalara aynı anda uygulanır ve PDF'e geri kaydedilir."
+      },
+      {
+        "q": "Dosyayı yeniden açtığımda döndürme kalıcı olur mu?",
+        "a": "Evet — yeni yön PDF'in kendisine yazılır, böylece her görüntüleyicide döndürülmüş kalır."
+      },
+      {
+        "q": "PDF'lerim yükleniyor mu?",
+        "a": "Hayır — döndürme işlemi tarayıcında pdf-lib ile çalışır; dosya asla cihazından çıkmaz."
+      }
+    ],
+    "sign-pdf": [
+      {
+        "q": "İmzamı nasıl eklerim?",
+        "a": "İmza kutusuna fare veya parmağınla çiz, ardından yerleştireceğin sayfayı ve köşeyi seç. cutbg onu senin için PDF'e basar."
+      },
+      {
+        "q": "Bu yasal olarak bağlayıcı bir e-imza mı?",
+        "a": "Görünür bir çizilmiş imza yerleştirir, ki bu çoğu günlük belge için yeterlidir. Kriptografik bir dijital sertifika eklemez, bu yüzden yasal olarak düzenlenmiş imzalama için sertifika tabanlı bir hizmet kullan."
+      },
+      {
+        "q": "Belgem yükleniyor mu?",
+        "a": "Hayır — imzan ve PDF tarayıcında birleştirilir; dosya asla cihazından çıkmaz, bu da sözleşmeler ve anlaşmalar için önemlidir."
+      }
+    ],
+    "compress-pdf": [
+      {
+        "q": "Bu araç en iyi hangi PDF türlerini küçültür?",
+        "a": "Sayfaların esasen resim olduğu taranmış belgeler ve görsel ağırlıklı PDF'ler. Her sayfayı sıkıştırılmış bir görsel olarak yeniden işler, bu yüzden bu dosyaların boyutu ciddi ölçüde düşebilir."
+      },
+      {
+        "q": "Yalnızca metin içeren bir PDF'i küçültür mü?",
+        "a": "Genellikle hayır — metin PDF'leri zaten kompakttır. Sıkıştırmak dosyayı küçültmeyecekse, cutbg size daha büyük bir dosya vermek yerine bunu bildirir. Görsel PDF'lerde daha fazla tasarruf için daha güçlü bir seviye seçin."
+      },
+      {
+        "q": "PDF'im yükleniyor mu?",
+        "a": "Hayır — sıkıştırma tamamen tarayıcınızda pdf.js ve pdf-lib ile çalışır; dosya cihazınızdan asla ayrılmaz."
+      }
+    ],
+    "qr-code-generator": [
+      {
+        "q": "Bu QR kodların süresi doluyor mu?",
+        "a": "Hayır. Statikler: bağlantı ya da metin, birinin sunucusundaki kısa bir bağlantıya değil, kodun kendisine yazılır. Kod, gösterdiği şey çalıştığı sürece çalışır."
+      },
+      {
+        "q": "Bastıktan sonra kodun gittiği yeri değiştirebilir miyim?",
+        "a": "Hayır — bunun için dinamik bir kod gerekir, o da bağımlı olduğun bir servis üzerinden yönlendirir. Statik kodda bağlantı değişirse yeni bir kod oluşturursun, bu yüzden çok sayıda basmadan önce test et."
+      },
+      {
+        "q": "Logo kodun okunmasını engeller mi?",
+        "a": "Logo eklenince hata düzeltme H olur; bu seviye kodun yaklaşık %30'u kapansa bile dayanır. Logo kod genişliğinin %20'sini kaplar. Renkleri açık üzerinde koyu tut ve önce bir deneme baskısını tara."
+      }
+    ]
+  },
+  "presetCompress": {
+    "metaTitle": "Fotoğraf/JPG Küçültme {size} — Ücretsiz, Yüklemesiz",
+    "metaDesc": "JPG, PNG veya WebP'yi {size} ya da altına küçült — {use}. Ücretsiz, tarayıcında: yükleme yok, filigran yok.",
+    "h1": "Görseli {size} boyutuna küçült",
+    "sub": "Herhangi bir JPG ya da PNG dosyasını yaklaşık {size} boyutuna küçült — anında, tarayıcında. Hiçbir şey yüklenmez.",
+    "howH2": "Bir görsel {size} boyutuna nasıl sıkıştırılır",
+    "howP": "Bir ya da birkaç görsel bırak, cutbg her birini cihazında {size} boyutuna yaklaşana kadar mümkün olduğunca çok kaliteyi koruyarak yeniden sıkıştırsın. Ücretsiz indir — filigran yok, kayıt yok.",
+    "privH2": "Dosyalarım yükleniyor mu?",
+    "privP": "Hayır — sıkıştırma tamamen tarayıcında çalışır; görsellerin cihazından asla çıkmaz.",
+    "faq1q": "{size} boyutuna sıkıştırmak ücretsiz mi?",
+    "faq1a": "Evet — sınırsız, filigran yok ve kayıt yok. Tarayıcında çalışır, yani ödenecek bir şey yok.",
+    "faq2q": "Görsel tam olarak {size} olacak mı?",
+    "faq2a": "cutbg, kaliteyi bozmadan {size} boyutuna olabildiğince yaklaşır. Son dosya hedefin üstüne ya da hemen altına iner.",
+    "faq3q": "Görsellerimi yüklüyor musunuz?",
+    "faq3a": "Hayır. Her şey cihazında olur; dosyaların asla bir sunucuya gönderilmez.",
+    "related": "Diğer hedef boyutlar",
+    "target": "Hedef boyut",
+    "result": "Şuna sıkıştırıldı",
+    "unitKB": "KB",
+    "unitMB": "MB"
+  },
+  "presetResize": {
+    "metaTitle": "Görseli {dims} boyutuna getir ({name}) — Ücretsiz ve gizli",
+    "metaDesc": "Herhangi bir fotoğrafı {name} için tam {dims} px yap: doldur (kırpar) ya da sığdır (kırpmaz). Ücretsiz, tarayıcında, yükleme yok.",
+    "h1": "Görseli {dims} boyutuna getir ({name})",
+    "sub": "Herhangi bir fotoğrafı {name} için {dims} px boyutuna getir — anında, tarayıcında. Hiçbir şey yüklenmez.",
+    "howH2": "Bir görsel {dims} boyutuna nasıl getirilir",
+    "howP": "Bir görsel bırak, cutbg onu cihazında {dims} px boyutuna ölçeklendirsin. Tam boyuta kırpmak için Doldur'u, tüm görseli dolgu ekleyerek korumak için Sığdır'ı seç. Ücretsiz indir — filigran yok.",
+    "privH2": "Dosyalarım yükleniyor mu?",
+    "privP": "Hayır — boyutlandırma tamamen tarayıcında bir canvas üzerinde çalışır; görsellerin cihazından asla çıkmaz.",
+    "faq1q": "{dims} boyutuna getirmek ücretsiz mi?",
+    "faq1a": "Evet — sınırsız, filigran yok ve kayıt yok. Tarayıcında çalışır.",
+    "faq2q": "Doldur mu Sığdır mı — fark nedir?",
+    "faq2a": "Doldur, tam olarak {dims} px boyutuna ölçeklendirip ortadan kırpar. Sığdır, tüm görseli {dims} px içine sığacak şekilde ölçeklendirir ve kalanına dolgu ekler, böylece hiçbir şey kesilmez.",
+    "faq3q": "Görsellerimi yüklüyor musunuz?",
+    "faq3a": "Hayır. Her şey cihazında olur; dosyaların asla bir sunucuya gönderilmez.",
+    "related": "Diğer boyutlar",
+    "fill": "Doldur (kırp)",
+    "fit": "Sığdır (kırpma yok)",
+    "photoMetaTitle": "Vesikalık Foto {phys} ({dims} px) — Ücretsiz",
+    "photoMetaDesc": "Kimlik, vize ve başvuru formları için 300 DPI'da {phys} ({dims} px) fotoğraf hazırla. Ücretsiz, tarayıcında: yükleme yok, filigran yok.",
+    "photoName": "{phys} fotoğraf",
+    "unitCm": "cm",
+    "unitMm": "mm",
+    "underLimit": "{size} altında JPEG — formun sınırına uyar"
+  },
+  "blog": {
+    "title": "Blog",
+    "sub": "Görselleri tarayıcında düzenlemek için rehberler ve ipuçları — ücretsiz ve gizli.",
+    "metaTitle": "Blog — Ücretsiz Görsel İpuçları ve Nasıl Yapılır Rehberleri",
+    "metaDesc": "Arka planı kaldırma, sıkıştırma, dönüştürme ve görsel düzenleme üzerine rehberler ve ipuçları — ücretsiz, gizli, doğrudan tarayıcında.",
+    "ctaSub": "Tarayıcında çalışır: ücretsiz, yükleme yok, filigran yok.",
+    "ctaButton": "Aracı aç"
+  },
+  "presetNotes": {
+    "10kb": "10 KB tüy kadar hafiftir — her kilobaytın önemli olduğu e-posta imzaları, favicon'lar ve forum avatarları için ideal. cutbg dosyayı bu kadar küçültürken biçimin izin verdiği ölçüde net tutar.",
+    "20kb": "20 KB, küçücük kalması gereken minik küçük resimler, simgeler ve e-posta altbilgileri için uygundur. Anında yüklenecek kadar küçük ama basit grafikler için hâlâ yeterli.",
+    "100kb": "100 KB, forumlarda, eski web postalarında ve birçok resmi ya da iş başvurusu portalında sık görülen bir yükleme sınırıdır. Sınıra takılmadan iyi kalitede bir fotoğrafa yer bırakır.",
+    "250kb": "250 KB, görünür ayrıntıyı korurken çoğu içerik yönetim ve pazar yeri yükleme kuralına uyar.",
+    "1mb": "1 MB tipik bir ek ya da form yükleme sınırıdır ve ayrıntı için bolca yer bırakır, böylece kalite kaybı en aza iner.",
+    "2mb": "2 MB; form yüklemeleri, başvurular ve belge portalları için sık görülen bir üst sınırdır, yüksek çözünürlüklü fotoğrafları rahatça barındırır.",
+    "5mb": "5 MB çoğu e-posta eki sınırını ve yüksek çözünürlüklü fotoğraf yüklemesini kapsar, böylece görünür kaliteden nadiren ödün verirsin.",
+    "instagram-post": "1080×1080 klasik kare Instagram akış gönderisidir — ızgarada her zaman doğru görünen, en güvenli her amaca uygun boyut.",
+    "instagram-story": "1080×1920, Instagram ve Facebook Hikayeleri ile Reels kapakları için tam ekran 9:16 boyutudur.",
+    "1920x1080": "1920×1080 Full HD'dir (1080p) — duvar kağıtları, slayt arka planları ve video kareleri için standart.",
+    "512x512": "512×512 standart bir simge ve avatar boyutudur ve yapay zeka görsel modelleri için yaygın bir girdi boyutudur.",
+    "linkedin-post": "1200×627, LinkedIn'de paylaşılan bağlantı ve gönderi görselleri için önerilen boyuttur.",
+    "passport-photo": "600×600, 300 DPI'da 2×2 inçlik ABD pasaport ve vize fotoğrafına karşılık gelir. Düz, açık renkli bir duvarın önünde çekil: pasaport ofisleri arka planı düzenlenmiş fotoğrafları reddeder. Sonuç her zaman 240 KB'tan küçük bir JPEG'dir; bu, ABD DS-160 vize formunun sınırıdır.",
+    "whatsapp-dp": "500×500, bir daireye kırpıldığında net kalan bir WhatsApp profil fotoğrafı (DP) için temiz bir karedir.",
+    "4k": "3840×2160, 4K UHD'dir; büyük ekranlar, duvar kağıtları ve yüksek çözünürlüklü dışa aktarımlar için.",
+    "3x4-cm": "354×472 px, 300 DPI'da 3x4 cm'lik bir fotoğraftır — kimlik ve başvurular için yaygın bir boyut. 300 DPI ile basıldığında tam 3x4 cm gelir; arka plan ve dosya boyutu kurallarını ilgili formda kontrol edin.",
+    "4x6-cm": "472×709 px, 300 DPI'da 4x6 cm'lik bir fotoğraftır; birçok kimlik kartı, belge ve başvuruda kullanılır. 300 DPI ile basıldığında tam 4x6 cm gelir; arka plan ve dosya boyutu kurallarını formda kontrol edin."
+  },
+  "ui": {
+    "pdf": {
+      "common": {
+        "choosePdf": "PDF seç",
+        "choosePdfs": "PDF'leri seç",
+        "changePdf": "PDF'i değiştir",
+        "changePdfs": "PDF'leri değiştir",
+        "chooseImages": "Görselleri seç",
+        "downloadPdf": "PDF'i indir",
+        "pageCount": "{n} sayfa",
+        "page": "Sayfa",
+        "loadingEngine": "Motor yükleniyor…",
+        "positions": {
+          "bottomCenter": "alt orta",
+          "bottomRight": "sağ alt",
+          "bottomLeft": "sol alt",
+          "topCenter": "üst orta",
+          "topRight": "sağ üst",
+          "topLeft": "sol üst"
+        }
+      },
+      "errors": {
+        "encrypted": "Bu PDF parola korumalı veya şifreli. Önce korumayı kaldır (dosyayı açıp yeni bir PDF olarak kaydet ya da yazdır), sonra tekrar dene.",
+        "inFile": "“{name}”: {msg}",
+        "renderPage": "Sayfa {n} işlenemedi — bu cihaz için fazla büyük olabilir.",
+        "imageTooLarge": "Bu görsel, bu cihazda dönüştürülemeyecek kadar büyük.",
+        "notPdf": "Lütfen bir PDF dosyası seç.",
+        "notPdfs": "Lütfen PDF dosyaları seç.",
+        "invalidRange": "Geçersiz aralık: “{part}”",
+        "outOfRange": "Sayfa {p} aralığın dışında (1–{n}).",
+        "merge": "Bu dosyalar birleştirilemedi. Geçerli ve kilitsiz PDF'ler olduğundan emin ol.",
+        "split": "Bu PDF bölünemedi. Geçerli ve kilitsiz bir PDF olduğundan emin ol.",
+        "convert": "Bu PDF dönüştürülemedi. Geçerli ve kilitsiz bir PDF olduğundan emin ol.",
+        "compress": "Bu PDF sıkıştırılamadı. Geçerli ve kilitsiz bir PDF olduğundan emin ol.",
+        "rotate": "Bu PDF döndürülemedi. Geçerli ve kilitsiz bir PDF olduğundan emin ol.",
+        "sign": "Bu PDF imzalanamadı. Geçerli ve kilitsiz bir PDF olduğundan emin ol.",
+        "number": "Bu PDF numaralandırılamadı. Geçerli ve kilitsiz bir PDF olduğundan emin ol.",
+        "edit": "Bu PDF düzenlenemedi. Geçerli ve kilitsiz bir PDF olduğundan emin ol.",
+        "build": "PDF oluşturulamadı. Farklı görseller dene.",
+        "buildShort": "PDF oluşturulamadı."
+      },
+      "merge": {
+        "busy": "Birleştiriliyor…",
+        "selected": "{n} PDF seçildi — gösterilen sırayla birleştirilecek",
+        "resultFrom": "{n} PDF",
+        "resultTo": "1 PDF, {n} sayfa",
+        "download": "Birleştirilmiş PDF'i indir"
+      },
+      "split": {
+        "busy": "Bölünüyor…",
+        "each": "Her sayfa ayrı",
+        "range": "Sayfaları çıkar",
+        "pages": "Sayfalar",
+        "placeholder": "ör. 1-3,5",
+        "splitBtn": "Sayfalara böl",
+        "extractBtn": "Sayfaları çıkar",
+        "result": "{count} çıkarıldı",
+        "resultPages": "{n} sayfa",
+        "needPages": "En az bir sayfa gir, ör. 1-3,5"
+      },
+      "toImage": {
+        "busy": "Dönüştürülüyor…",
+        "format": "Biçim",
+        "quality": "Kalite",
+        "standard": "Standart",
+        "high": "Yüksek",
+        "max": "En yüksek",
+        "rendering": "Sayfa {i} / {n} işleniyor…",
+        "result": "{n} sayfa",
+        "download": "{fmt} indir"
+      },
+      "fromImages": {
+        "busy": "PDF oluşturuluyor…",
+        "selected": "{n} görsel — her biri bir sayfa, sırayla",
+        "pageSize": "Sayfa boyutu",
+        "letter": "US Letter",
+        "sameAsImage": "Görselle aynı",
+        "result": "{n} görsel"
+      },
+      "rotate": {
+        "busy": "Döndürülüyor…",
+        "rotate": "Döndür",
+        "right": "90° sağa",
+        "left": "90° sola",
+        "result": "{n} sayfanın tümü {angle} döndürüldü"
+      },
+      "sign": {
+        "busy": "İmzalanıyor…",
+        "draw": "İmzanı çiz",
+        "clear": "Temizle",
+        "where": "Konum",
+        "size": "Boyut",
+        "place": "İmzayı yerleştir",
+        "result": "İmza {page}. sayfaya eklendi",
+        "download": "İmzalı PDF'i indir"
+      },
+      "compress": {
+        "busy": "Sıkıştırılıyor…",
+        "level": "Sıkıştırma",
+        "less": "Az (daha iyi kalite)",
+        "recommended": "Önerilen",
+        "more": "Fazla",
+        "extreme": "Aşırı",
+        "stage": "Sayfa {i} / {n} sıkıştırılıyor…",
+        "alreadyCompact": "Bu PDF zaten küçük — büyük olasılıkla metin tabanlı ve rasterleştirmek boyutunu küçültmez. Bu araç taranmış ve görsel ağırlıklı PDF'leri küçültür.",
+        "original": "Orijinal",
+        "compressed": "Sıkıştırılmış",
+        "saved": "Kazanç",
+        "rasterWarning": "Sayfalar görsel olarak kaydedilir: sıkıştırılmış PDF'teki metin artık seçilemez, aranamaz veya kopyalanamaz; bağlantılar da çalışmaz.",
+        "download": "Sıkıştırılmış PDF'i indir"
+      },
+      "delete": {
+        "busy": "Düzenleniyor…",
+        "label": "Silinecek sayfalar",
+        "placeholder": "ör. 2,5-7",
+        "button": "Sayfaları sil",
+        "result": "{num} sayfa kaldı",
+        "needPages": "Hangi sayfaların silineceğini gir, ör. 2,5-7",
+        "cannotDeleteAll": "Tüm sayfaları silemezsin."
+      },
+      "numbers": {
+        "busy": "Numaralandırılıyor…",
+        "position": "Konum",
+        "startAt": "Başlangıç",
+        "showTotal": "Toplamı göster (1 / N)",
+        "result": "{n} sayfaya sayfa numarası eklendi"
+      }
+    },
+    "img": {
+      "common": {
+        "chooseImage": "Görsel seç",
+        "chooseImages": "Görselleri seç",
+        "chooseAnother": "Başkalarını seç",
+        "working": "İşleniyor…",
+        "download": "İndir",
+        "downloadPng": "PNG indir",
+        "copy": "Kopyala",
+        "copied": "Kopyalandı!",
+        "convertTo": "Dönüştür:",
+        "convertedTo": "{fmt} biçimine dönüştürüldü",
+        "downscaledMany": "Bazı büyük görseller, tarayıcının 16,7 MP canvas sınırına sığması için küçültüldü.",
+        "errRead": "Bu görsel okunamadı.",
+        "errProcess": "Bu görsel işlenemedi.",
+        "errGeneric": "Bir şeyler ters gitti.",
+        "metaRemoved": "EXIF ve GPS verileri kaldırıldı"
+      },
+      "err": {
+        "svg": "Bu SVG dosyası okunamadı.",
+        "decode": "Bu görsel okunamadı — dosya bozuk olabilir ya da desteklenmeyen bir biçimde olabilir.",
+        "encode": "Görsel kodlanamadı — bu tarayıcı için fazla büyük olabilir.",
+        "unsupportedEncode": "Tarayıcınız {fmt} görsel kodlayamıyor. Başka bir biçim ya da başka bir tarayıcı (Chrome, Firefox) deneyin.",
+        "scaled": "Büyük görsel: {ow}×{oh} boyutundan {w}×{h} px boyutuna küçültüldü — tarayıcılar (özellikle iPhone Safari) 16,7 megapikselden büyük bir şey çizemez.",
+        "heicEmpty": "Bu HEIC dosyasında görsel yok.",
+        "heicDecode": "Bu HEIC dosyası çözülemedi."
+      },
+      "compress": {
+        "quality": "Kalite",
+        "target": "Hedef",
+        "maxSide": "En uzun kenar (px)",
+        "original": "orijinal",
+        "missedOne": "Bu görsel en küçük boyutta bile {limit} altına indirilemedi — sonuç, elde edebildiğimiz en küçük dosya.",
+        "missedMany": "{n} görsel en küçük boyutta bile {limit} altına indirilemedi — sonuç, elde edebildiğimiz en küçük dosya.",
+        "savedTotal": "{n} görsel · toplam {pct} tasarruf",
+        "originalLabel": "Orijinal",
+        "compressed": "Sıkıştırılmış",
+        "saved": "Tasarruf",
+        "fromSize": "({size} boyutundan, −{pct}%)",
+        "presetsHeading": "Hedef boyuta sıkıştır",
+        "errFailed": "Sıkıştırma başarısız oldu. Başka bir görsel deneyin."
+      },
+      "convert": {
+        "notSupported": "{fmt} (bu tarayıcı desteklemiyor)",
+        "transparencyLong": "{fmt} şeffaflığı korur. Bazı uygulamalar (Telegram, telefon galerileri) şeffaf alanları siyah gösterir — dosyada sorun yok. Düz beyaz arka plan istiyorsanız JPG'ye dönüştürün.",
+        "transparencyShort": ".{ext} şeffaflığı korur. Bazı uygulamalar şeffaf alanları siyah gösterir — dosyada sorun yok.",
+        "downscaledN": "{n} büyük görsel, tarayıcının 16,7 MP canvas sınırına sığması için küçültüldü.",
+        "imagesTo": "{n} görsel → {fmt}",
+        "errConvert": "Bu görsel dönüştürülemedi.",
+        "errConvertMany": "Bu dosyalar dönüştürülemedi."
+      },
+      "resize": {
+        "original": "orijinal {w}×{h}",
+        "target": "hedef {dims} px",
+        "w": "G",
+        "h": "Y",
+        "lockRatio": "oranı kilitle",
+        "scale": "Ölçek",
+        "resize": "Boyutlandır",
+        "presetsHeading": "Hazır bir boyuta getir",
+        "errMinSize": "En az 1 px genişlik ve yükseklik girin.",
+        "overLimit": "{w}×{h}, tarayıcıların çizebildiği 16,7 megapiksel sınırını aşıyor — bunun yerine {fw}×{fh} olarak boyutlandırıldı.",
+        "errResize": "Bu görsel boyutlandırılamadı."
+      },
+      "crop": {
+        "free": "Serbest",
+        "selection": "seçim {w}×{h} px",
+        "crop": "Kırp",
+        "errCrop": "Bu görsel kırpılamadı."
+      },
+      "rotate": {
+        "left": "Sola",
+        "right": "Sağa",
+        "flipH": "Yatay çevir",
+        "flipV": "Dikey çevir"
+      },
+      "pixelate": {
+        "pixelate": "Pikselleştir",
+        "blur": "Bulanıklaştır",
+        "strength": "Yoğunluk",
+        "apply": "Uygula"
+      },
+      "watermark": {
+        "changeImages": "Görselleri değiştir",
+        "rendering": "Oluşturuluyor…",
+        "text": "Metin",
+        "placeholder": "Filigranınız",
+        "size": "Boyut",
+        "opacity": "Opaklık",
+        "color": "Renk",
+        "position": "Konum",
+        "pos": {
+          "topLeft": "sol üst",
+          "topCenter": "üst orta",
+          "topRight": "sağ üst",
+          "centerLeft": "orta sol",
+          "center": "orta",
+          "centerRight": "orta sağ",
+          "bottomLeft": "sol alt",
+          "bottomCenter": "alt orta",
+          "bottomRight": "sağ alt"
+        },
+        "tile": "Tüm görsele döşe",
+        "preview": "Önizleme",
+        "previewOf": "Önizleme · 1 / {n} (ayarlar tümüne uygulanır)",
+        "applyZip": "{n} görsele uygula ve .zip indir"
+      },
+      "grid": {
+        "slicing": "Bölünüyor…",
+        "rows": "Satır",
+        "columns": "Sütun",
+        "cropFit": "Sığacak şekilde kırp",
+        "split": "Böl",
+        "ready": "{n} parça hazır — ızgaranın düzgün oturması için sondan başa doğru paylaşın.",
+        "errTooSmall": "Görsel bu kadar parça için çok küçük.",
+        "errSplit": "Bu görsel bölünemedi."
+      },
+      "favicon": {
+        "hint": "En iyi sonucu kare logolar verir (şeffaf PNG ideal)",
+        "appleBg": "Apple touch simgesi arka planı",
+        "includes": "6 PNG boyutu, site.webmanifest ve bir HTML parçası içerir.",
+        "errGenerate": "Faviconlar oluşturulamadı."
+      },
+      "color": {
+        "recent": "Son renkler"
+      },
+      "base64": {
+        "encoding": "Kodlanıyor…",
+        "errRead": "Bu dosya okunamadı."
+      },
+      "heic": {
+        "photosTo": "{n} fotoğraf → {fmt}",
+        "errConvert": "Dönüştürülemedi — bunlar gerçekten HEIC dosyası mı?"
+      },
+      "meta": {
+        "reading": "Okunuyor…",
+        "hint": "JPG veya PNG — GPS, EXIF ve kamera verilerini gösterir ve siler",
+        "dimensions": "Boyutlar",
+        "camera": "Kamera",
+        "lens": "Lens",
+        "dateTaken": "Çekim tarihi",
+        "exposure": "Pozlama",
+        "software": "Yazılım",
+        "orientation": "Yön",
+        "author": "Yazar / Telif hakkı",
+        "gps": "GPS konumu",
+        "viewMap": "Haritada gör",
+        "noExif": "Okunabilir EXIF meta verisi bulunamadı — bu görselde kamera, tarih veya GPS verisi yok.",
+        "stripHint": "Paylaşmadan önce silmek mi istiyorsunuz? {link} aracını kullanın.",
+        "removeLink": "Meta Verileri Sil",
+        "found": "{n} meta veri etiketi bulundu — gömülü hassas veriler şunlardı:",
+        "foundPlain": "{n} meta veri etiketi bulundu (aralarında GPS veya kamera bilgisi yok) — hepsi silindi.",
+        "removed": "silindi",
+        "alreadyClean": "Okunabilir EXIF/GPS meta verisi bulunamadı — bu görsel zaten temizdi. Yine de güvenlik için yeniden kodlandı.",
+        "verified": "Doğrulandı: indirilen görselde {n} okunabilir meta veri etiketi var."
+      }
+    },
+    "site": {
+      "nav": {
+        "about": "Hakkında",
+        "privacy": "Gizlilik",
+        "contact": "İletişim",
+        "freeAltTo": "Ücretsiz alternatifler:",
+        "donate": "Bağış yap"
+      },
+      "language": "Dil",
+      "theme": {
+        "toLight": "Açık moda geç",
+        "toDark": "Koyu moda geç"
+      },
+      "dropzone": {
+        "cta": "Bir görsel seç",
+        "busy": "Çalışıyor…",
+        "change": "Başka bir tane seç"
+      },
+      "browseAll": "Tüm araçlara göz at",
+      "soon": {
+        "badge": "yakında",
+        "metaTitle": "{title} — Ücretsiz ve gizli",
+        "title": "Bu araç çok yakında geliyor.",
+        "body": "Diğerleri gibi tamamen tarayıcında çalışacak — yükleme yok, kayıt yok."
+      },
+      "error": {
+        "metaTitle": "Sayfa bulunamadı — cutbg",
+        "title": "Bu sayfa mevcut değil",
+        "body": "Aradığın araç veya sayfa burada değil.",
+        "back": "Tüm araçlara dön"
+      },
+      "about": {
+        "metaTitle": "cutbg hakkında — ücretsiz, tarayıcıda görsel araçları",
+        "metaDesc": "cutbg, tamamen tarayıcında çalışan ücretsiz bir görsel araçları setidir — yükleme yok, kayıt yok, filigran yok. Ne olduğunu ve neden var olduğunu öğren.",
+        "h1": "cutbg hakkında",
+        "intro": "{name}, {inBrowser} çalışan ücretsiz bir görsel araçları koleksiyonudur — arka plan silme, sıkıştırma, dönüştürme, yeniden boyutlandırma, kırpma, meta verileri silme ve daha fazlası. Görsellerin asla bir sunucuya yüklenmez.",
+        "inBrowser": "tamamen tarayıcında",
+        "whyTitle": "Neden var",
+        "whyBody": "Çoğu çevrimiçi görsel aracı, fotoğraflarını işlemek için kendi sunucularına yükler. Bu da kişisel fotoğraflarının, ekran görüntülerinin ve belgelerinin başka birinin bilgisayarına gitmesi demektir. cutbg bunun tam tersini yapmak için geliştirildi: her araç modern tarayıcı API'leriyle kendi cihazında çalışır, böylece dosyaların cihazından hiç çıkmaz. Daha hızlıdır, yükleme kuyruğu yoktur ve gizlilikten taviz vermezsin.",
+        "freeTitle": "Nasıl ücretsiz",
+        "freeBody": "İşleme senin cihazında yapıldığı için karşılanacak bir sunucu faturası yok. Bu yüzden cutbg gerçekten ücretsiz kalabiliyor — filigran yok, kayıt yok, ücretli yükseltme duvarı yok. Site, rahatsız etmeyen reklamlarla destekleniyor.",
+        "whoTitle": "Kim yaptı",
+        "whoBody": "cutbg bağımsız bir geliştirici tarafından geliştirilip sürdürülüyor. Küçük ve odaklı bir proje — bir araç eksikse ya da bir şey bozuksa bana ulaşmanın en hızlı yolu {link}.",
+        "contactLink": "iletişim sayfası",
+        "ready": "Denemeye hazır mısın?"
+      },
+      "privacy": {
+        "metaTitle": "Gizlilik Politikası — cutbg",
+        "metaDesc": "cutbg verilerini nasıl ele alır: görseller tarayıcında işlenir ve asla yüklenmez. Çerezler ve analiz hakkında ayrıntılar.",
+        "h1": "Gizlilik Politikası",
+        "intro": "Gizliliğin, cutbg'nin var oluş nedenidir. Bu sayfa, verilerine ne olduğunu sade bir dille açıklar.",
+        "uploadTitle": "Görsellerin asla yüklenmez",
+        "uploadBody": "cutbg'deki her araç tamamen web tarayıcının içinde çalışır. Bir görseli açtığında, düzenlediğinde veya dönüştürdüğünde bu dosya kendi cihazında işlenir ve {never}. Görsellerini asla görmeyiz. Bunu tarayıcının Ağ sekmesinden ya da sayfa yüklendikten sonra internet bağlantını kapatıp araçları kullanarak kendin doğrulayabilirsin.",
+        "never": "hiçbir sunucuya gönderilmez, yüklenmez veya orada saklanmaz",
+        "accountsTitle": "Hesap istemiyoruz",
+        "accountsBody": "cutbg'yi kullanmak için kayıt, giriş ya da kişisel bilgi gerekmez. İsim, e-posta veya herhangi bir hesap verisi toplamıyoruz.",
+        "analyticsTitle": "Analiz",
+        "analyticsBody": "Hangi araçların kullanıldığını ve sitenin nasıl çalıştığını anlamak için Umami kullanıyoruz: Almanya'daki bir sunucuda kendimiz çalıştırdığımız, çerez kullanmayan bir analiz aracı. Sayfa görüntülemelerini ve anonim etkileşimleri (örneğin hangi aracın kullanıldığını), yönlendiren site, tarayıcı, cihaz türü ve ülkeyle birlikte sayar. IP adresi saklamaz, çerez yerleştirmez ve veriler kimseyle paylaşılmaz. Google Analytics veya başka bir üçüncü taraf analiz aracı kullanmıyoruz. Umami görsellerini veya dosya içeriklerini asla almaz.",
+        "cookiesTitle": "Çerezler",
+        "cookiesBody": "cutbg çerez yerleştirmez. Açık/koyu tema ve son seçtiğin dil gibi birkaç tercih, cihazındaki tarayıcının yerel depolamasında tutulur ve bize asla gönderilmez. Tarayıcında site verilerini temizleyerek bunları istediğin zaman silebilirsin.",
+        "adsTitle": "Reklam",
+        "adsBody": "cutbg şu anda reklam göstermiyor. Ücretsiz araçları desteklemek için ileride reklam eklersek önce bu sayfayı güncelleyeceğiz; reklam çerezleri yalnızca senin onayınla yerleştirilecek.",
+        "contactTitle": "İletişim",
+        "contactBody": "Gizlilikle ilgili soruların mı var? {link} üzerinden ulaş. Bu politika zaman zaman güncellenebilir; en güncel sürüm her zaman burada yer alır.",
+        "contactLink": "iletişim sayfası"
+      },
+      "contact": {
+        "metaTitle": "İletişim — cutbg",
+        "metaDesc": "cutbg ile iletişime geç — geri bildirim, hata bildirimleri, araç istekleri veya gizlilik soruları.",
+        "h1": "İletişim",
+        "intro": "Geri bildirimin mi var, bir hata mı buldun, yoksa yeni bir araç mı istiyorsun? Gerçekten duymak isterim — cutbg küçük, bağımsız bir proje ve her mesaj onu şekillendirmeye yardım ediyor.",
+        "emailTitle": "E-posta",
+        "emailBody": "Geri bildirim, hata bildirimleri, araç istekleri veya gizlilik soruların için {email} adresine yaz. Hepsini okuyorum.",
+        "includeTitle": "Neler eklemeli",
+        "includeBug": "Hata için: hangi araç, tarayıcın ve beklediğinle karşılaştırıldığında ne olduğu.",
+        "includeRequest": "İstek için: hangi aracı veya özelliği istediğin ve ne için kullanacağın.",
+        "rather": "Doğrudan işine mi bakmak istiyorsun?"
+      },
+      "alt": {
+        "metaTitle": "Ücretsiz {competitor} Alternatifi — Gizli ve Sınırsız",
+        "metaDesc": "Ücretsiz bir {competitor} alternatifi mi arıyorsun? cutbg bunu tarayıcında yapar — yükleme yok, kayıt yok, sınır yok. Dürüst, yan yana karşılaştırmayı gör.",
+        "eyebrow": "Ücretsiz alternatif",
+        "h1": "Ücretsiz ve gizli bir {competitor} alternatifi",
+        "tryFree": "Ücretsiz dene: {tool}",
+        "vs": "cutbg ve {competitor}",
+        "whyTitle": "Neden cutbg",
+        "theyWinTitle": "{competitor} hâlâ nerede daha iyi",
+        "ready": "Ücretsiz ve gizli seçeneği denemeye hazır mısın?",
+        "open": "Aç: {tool}",
+        "faq": "SSS"
+      },
+      "alts": {
+        "remove-bg": {
+          "toolLabel": "Arka Planı Sil",
+          "intro": "remove.bg tek tıkla arka plan silmeyi popüler hale getirdi, ancak sitedeki ücretsiz çıktı 0,25 megapikselle (yaklaşık 625 × 400) sınırlı; ayrıca hizmet Canva'ya taşındığı için bağımsız site ve self servis API 1 Aralık 2026'da kapanıyor. cutbg yapay zekâ kesimini tamamen tarayıcında yapar: 16 megapiksele kadar, ücretsiz, yükleme yok, kayıt yok, kredi yok.",
+          "introClosed": "remove.bg tek tıkla arka plan silmeyi popüler hale getirdi, ancak sitedeki ücretsiz çıktı 0,25 megapikselle (yaklaşık 625 × 400) sınırlıydı; ayrıca hizmet Canva'ya taşındığı için bağımsız site ve self servis API 1 Aralık 2026'da kapandı. cutbg yapay zekâ kesimini tamamen tarayıcında yapar: 16 megapiksele kadar, ücretsiz, yükleme yok, kayıt yok, kredi yok.",
+          "rows": [
+            {
+              "label": "Fiyat",
+              "cutbg": "Ücretsiz, sınırsız",
+              "them": "0,25 MP'ye kadar ücretsiz, üstü ücretli kredi"
+            },
+            {
+              "label": "Çıktı çözünürlüğü",
+              "cutbg": "16 MP'ye kadar, ücretsiz",
+              "them": "0,25 MP ücretsiz, 50 MP'ye kadar ücretli"
+            },
+            {
+              "label": "Dosyalar sunucuya yükleniyor",
+              "cutbg": "Hayır — tarayıcında çalışır",
+              "them": "Evet"
+            },
+            {
+              "label": "Kayıt gerekli",
+              "cutbg": "Hayır",
+              "them": "Kredi, API ve uygulamalar için"
+            },
+            {
+              "label": "Özel arka plan",
+              "cutbg": "Evet",
+              "them": "Evet"
+            },
+            {
+              "label": "Geliştiriciler için API",
+              "cutbg": "Hayır",
+              "them": "1 Aralık 2026'ya kadar, sonra Leonardo.Ai üzerinden"
+            }
+          ],
+          "whyUs": [
+            "Kredi sistemi olmadan ücretsiz, 16 megapiksele kadar kesimler",
+            "Fotoğrafın cihazından hiç çıkmaz — model yerel olarak çalışır",
+            "Hesap yok, filigran yok, günlük sınır yok",
+            "Hemen ardından şeffaf, beyaz, siyah veya özel bir arka plan seç"
+          ],
+          "theyWin": "Ücretli remove.bg 50 megapiksele kadar çıkar (cutbg 16 MP'nin üstündekileri küçültür) ve toplu işleme ile API sunar. 1 Aralık 2026'dan itibaren bunlar Canva'da (toplu silme) ve Leonardo.Ai'da (API) devam ediyor — büyük ölçekte otomatik, sunucu tarafı işleme için onlar daha uygun.",
+          "faq": [
+            {
+              "q": "cutbg yüksek çözünürlüklü görseller için gerçekten ücretsiz mi?",
+              "a": "Evet. Kredi yok: kesim, 16 megapiksel ve uzun kenarda 4096 px'e kadar görselinin tam boyutunda gelir; daha büyük fotoğraflar ücretsiz olarak bu boyuta küçültülür. remove.bg'nin ücretsiz çıktısı 0,25 MP."
+            },
+            {
+              "q": "cutbg, remove.bg gibi fotoğrafımı yüklüyor mu?",
+              "a": "Hayır. Arka plan silme modeli tamamen tarayıcında çalışır, bu yüzden görsel cihazından hiç çıkmaz."
+            }
+          ]
+        },
+        "tinypng": {
+          "toolLabel": "Görsel Sıkıştır",
+          "intro": "TinyPNG, PNG ve JPG dosyalarını küçültmek için ilk akla gelen araç, ancak görsellerini sunucularına yükler ve ücretsiz web aracı seni her biri 5 MB olan 20 görselle sınırlar. cutbg yükleme olmadan, adet sınırı olmadan tarayıcında sıkıştırır ve 100 KB gibi tam bir dosya boyutunu hedeflemene izin verir.",
+          "rows": [
+            {
+              "label": "Fiyat",
+              "cutbg": "Ücretsiz, sınırsız",
+              "them": "Her biri 5 MB, 20 dosyaya kadar ücretsiz"
+            },
+            {
+              "label": "Dosyalar sunucuya yükleniyor",
+              "cutbg": "Hayır — tarayıcında çalışır",
+              "them": "Evet, 48 saate kadar saklanır"
+            },
+            {
+              "label": "Tam hedef boyuta sıkıştırma",
+              "cutbg": "Evet",
+              "them": "Hayır"
+            },
+            {
+              "label": "Toplu sıkıştırma",
+              "cutbg": "Evet",
+              "them": "Ücretsiz web aracında tek seferde 20 görsel"
+            },
+            {
+              "label": "Kayıt gerekli",
+              "cutbg": "Hayır",
+              "them": "API / daha yüksek sınırlar için"
+            },
+            {
+              "label": "API ve CMS eklentileri",
+              "cutbg": "Hayır",
+              "them": "Evet"
+            }
+          ],
+          "whyUs": [
+            "20 görsel veya 5 MB sınırı yok — istediğin kadar sıkıştır",
+            "Her yükleme sınırına uymak için tam bir boyut hedefle (10 KB … 5 MB)",
+            "Görseller yerel olarak sıkıştırılır ve asla yüklenmez",
+            "Ücretsiz, hesap yok, filigran yok"
+          ],
+          "theyWin": "TinyPNG, PNG'leri 8 bit paletli görsellere (256 renk) dönüştürür; bu, logolar ve düz grafikler için varsayılan ayarda binlerce rengi koruyan cutbg'nin PNG modundan daha sert bir sıkıştırmadır. Ayrıca AVIF ve JPEG XL çıktısı verir. API'si (ayda 500 ücretsiz sıkıştırma) ve resmi WordPress eklentisi, otomatik derleme adımları ve web siteleri için bir tarayıcı aracından daha uygundur.",
+          "faq": [
+            {
+              "q": "cutbg, TinyPNG gibi belirli bir KB boyutuna sıkıştırabilir mi?",
+              "a": "Evet — cutbg'de 100 KB, 200 KB, 1 MB ve daha fazlasına sıkıştırmak için özel sayfalar var; TinyPNG'nin ücretsiz aracı bunu sunmuyor."
+            },
+            {
+              "q": "TinyPNG'nin 20 dosyası gibi yükleme sınırları var mı?",
+              "a": "Hayır. Sıkıştırma tarayıcında yapıldığı için toplu işlem başına dosya veya boyut sınırı yok."
+            }
+          ]
+        },
+        "ilovepdf": {
+          "toolLabel": "PDF araçları",
+          "intro": "iLovePDF eksiksiz bir PDF paketi, ancak her işlem belgeni sunucularına yükler; ücretsiz plan her işlemi sınırlar (ör. birleştirme başına 25 dosya) ve OCR'yi Premium'a ayırır. En yaygın işleri — PDF birleştirme, bölme, sıkıştırma, imzalama ve görsele dönüştürme — cutbg tamamen tarayıcında yapar, böylece hassas belgeler cihazından hiç çıkmaz.",
+          "rows": [
+            {
+              "label": "Fiyat",
+              "cutbg": "Ücretsiz, sınırsız",
+              "them": "Sınırlı ücretsiz, Premium aylık 4 $'dan başlayan fiyatlarla"
+            },
+            {
+              "label": "Dosyalar sunucuya yükleniyor",
+              "cutbg": "Hayır — tarayıcında çalışır",
+              "them": "Evet, 2 saat içinde silinir"
+            },
+            {
+              "label": "Birleştir / böl / PDF↔görsel",
+              "cutbg": "Evet",
+              "them": "Evet"
+            },
+            {
+              "label": "Kayıt gerekli",
+              "cutbg": "Hayır",
+              "them": "Ücretsiz araçlar için hayır; sınırlar hesaba bağlı"
+            },
+            {
+              "label": "Ücretsiz plan sınırları",
+              "cutbg": "Yok (cihazının belleği kadar)",
+              "them": "İşlem başına, ör. birleştirmede 25 dosya / 100 MB"
+            },
+            {
+              "label": "OCR ve PDF'den Word'e",
+              "cutbg": "Sunulmuyor",
+              "them": "Evet (OCR Premium'da)"
+            }
+          ],
+          "whyUs": [
+            "PDF'leri yüklemeden birleştir, böl ve dönüştür — sözleşmeler, kimlikler ve hesap dökümleri için gerçek gizlilik",
+            "Günlük işlem sınırı yok, hesap yok",
+            "Ücretsiz, çıktıda filigran yok",
+            "Sayfa yüklendikten sonra iş bağlantı gerektirmez — uçak modunda dene"
+          ],
+          "theyWin": "iLovePDF çok daha kapsamlı bir paket — PDF'den Word/Excel/PowerPoint'e, OCR, karartma, PDF/A, iLoveSign ile e-imza ve masaüstü ile mobil uygulamalar. Bir PDF'den düzenlenebilir Word dosyasına ya da taranmış belgeden aranabilir metne ihtiyacın varsa, cutbg'nin yapamadığını yapar.",
+          "faq": [
+            {
+              "q": "cutbg, iLovePDF'ye gizli bir alternatif mi?",
+              "a": "Evet — desteklediği PDF işlemleri tamamen tarayıcında çalışır, bu yüzden iLovePDF'nin aksine belgelerin asla yüklenmez."
+            },
+            {
+              "q": "cutbg'de hangi PDF araçları var?",
+              "a": "PDF birleştirme, bölme, sıkıştırma, döndürme ve imzalama, sayfa silme, sayfa numarası ekleme, PDF'den JPG/PNG'ye ve JPG ya da diğer görsellerden PDF'ye — hepsi ücretsiz ve istemci tarafında."
+            }
+          ]
+        },
+        "smallpdf": {
+          "toolLabel": "PDF araçları",
+          "intro": "Smallpdf özenle hazırlanmış, ancak ücretsiz planı çoğu araçta günlük indirme sınırı koyar ve her dosya sunucularına gider. cutbg günlük PDF işlerini — bölme, birleştirme, sıkıştırma, imzalama ve PDF'den görsele — tarayıcında, günlük sınır olmadan ve hiçbir şey yüklemeden halleder.",
+          "rows": [
+            {
+              "label": "Fiyat",
+              "cutbg": "Ücretsiz, sınırsız",
+              "them": "Günlük sınırlarla ücretsiz, ücretli Pro"
+            },
+            {
+              "label": "Dosyalar sunucuya yükleniyor",
+              "cutbg": "Hayır — tarayıcında çalışır",
+              "them": "Evet, 1 saat sonra silinir"
+            },
+            {
+              "label": "Günlük işlem sınırı",
+              "cutbg": "Yok",
+              "them": "Ücretsizde günlük indirme sınırı"
+            },
+            {
+              "label": "Kayıt gerekli",
+              "cutbg": "Hayır",
+              "them": "Pro denemesi ve depolama için"
+            },
+            {
+              "label": "Böl / birleştir / PDF↔görsel",
+              "cutbg": "Evet",
+              "them": "Evet"
+            },
+            {
+              "label": "OCR, sıkıştırma, e-imza",
+              "cutbg": "Sıkıştırma ve çizilen imza; OCR yok",
+              "them": "Evet (güçlü sıkıştırma Pro'da)"
+            }
+          ],
+          "whyUs": [
+            "Günlük indirme duvarı yok — istediğin kadar kullan",
+            "Belgeler yerel olarak işlenir ve asla yüklenmez",
+            "Ücretsiz, hesap yok, filigran yok",
+            "Hızlı — sunucuya yükleme ve indirme gidiş gelişi yok"
+          ],
+          "theyWin": "Smallpdf'te OCR, PDF içinde metin düzenleme, Office dönüştürmeleri, güçlü sıkıştırma, Sign.com ile imza talepleri ve bulut depolama var. Bu özellikler ve yoğun belge dönüştürme için ücretli planı daha eksiksiz.",
+          "faq": [
+            {
+              "q": "cutbg'de Smallpdf'deki gibi günlük sınır var mı?",
+              "a": "Hayır. Her şey tarayıcında çalıştığı için günlük işlem sınırı yok."
+            },
+            {
+              "q": "PDF'im Smallpdf'deki gibi yükleniyor mu?",
+              "a": "Hayır — PDF cihazında işlenir ve asla bir sunucuya gönderilmez."
+            }
+          ]
+        },
+        "iloveimg": {
+          "toolLabel": "görsel araçları",
+          "intro": "iLoveIMG yeniden boyutlandırma, sıkıştırma, kırpma ve dönüştürmeyi bir araya getirir, ancak görsellerini yükler ve ücretsiz planı sınırlar (toplu işlemde 30 görsel, arka plan silmede fotoğraf başına 6 MB). cutbg aynı günlük görsel araçlarını — artı meta veri silme, EXIF görüntüleyici ve PDF araçlarını — tamamen tarayıcında, yükleme ve kayıt olmadan sunar.",
+          "rows": [
+            {
+              "label": "Fiyat",
+              "cutbg": "Ücretsiz, sınırsız",
+              "them": "Sınırlı ücretsiz, Premium aylık 4 $'dan başlayan fiyatlarla"
+            },
+            {
+              "label": "Dosyalar sunucuya yükleniyor",
+              "cutbg": "Hayır — tarayıcında çalışır",
+              "them": "Evet, 2 saat içinde silinir"
+            },
+            {
+              "label": "Yeniden boyutlandır / sıkıştır / kırp / dönüştür",
+              "cutbg": "Evet",
+              "them": "Evet"
+            },
+            {
+              "label": "Arka plan silme",
+              "cutbg": "Evet, dosya boyutu sınırı yok",
+              "them": "Evet, dosya başına 6 MB"
+            },
+            {
+              "label": "Kayıt gerekli",
+              "cutbg": "Hayır",
+              "them": "Ücretsiz araçlar için hayır; sınırlar hesaba bağlı"
+            },
+            {
+              "label": "Araç sayısı",
+              "cutbg": "27 (görsel + PDF)",
+              "them": "13 görsel aracı"
+            }
+          ],
+          "whyUs": [
+            "Aynı temel araçlar, artı arka plan silme, meta veri silme ve PDF araçları",
+            "Hiçbir şey yüklenmez — her araç cihazında çalışır",
+            "Ücretsiz, hesap yok, filigran yok, günlük sınır yok",
+            "Tek yerde 27 görsel ve PDF aracı, hepsi istemci tarafında"
+          ],
+          "theyWin": "iLoveIMG'de cutbg'de olmayan araçlar var: yapay zekâ ile büyütme, fotoğraf düzenleyici, meme oluşturucu ve HTML'den görsele. Google Drive ve Dropbox'tan içe aktarır; Premium ise toplu işlemi işlem başına 30'dan 120 görsele çıkarır.",
+          "faq": [
+            {
+              "q": "cutbg, iLoveIMG'ye ücretsiz bir alternatif mi?",
+              "a": "Evet — yeniden boyutlandırma, sıkıştırma, kırpma, dönüştürme ve daha fazlasını görsellerini yüklemeden, ücretsiz olarak yapar."
+            },
+            {
+              "q": "cutbg, iLoveIMG gibi arka plan siliyor mu?",
+              "a": "Evet, ücretsiz — kesim tarayıcında yapılır ve dosya başına 6 MB sınırı yoktur. 16 megapikselden büyük fotoğraflar önce bu boyuta küçültülür."
+            }
+          ]
+        }
+      },
+      "donate": {
+        "metaTitle": "Bağış yap — cutbg",
+        "metaDesc": "cutbg’yi kriptoyla destekle: USDT, Bitcoin, Ethereum veya Litecoin. Araçlar ücretsiz ve üyeliksiz kalır.",
+        "h1": "cutbg’yi destekle",
+        "intro": "cutbg sana zaman kazandırdıysa onu kriptoyla destekleyebilirsin: cüzdanınla bir kodu tara veya adresi kopyala. Teşekkürler — araçlar her durumda ücretsiz kalacak.",
+        "network": "Yalnızca kartta yazan coin’i ve ağı kullan. Başka bir ağ üzerinden gönderilen coin’ler kaybolabilir.",
+        "qrAlt": "{name} adresinin QR kodu"
+      }
+    },
+    "qr": {
+      "typeLabel": "QR kod türü",
+      "types": {
+        "url": "Bağlantı",
+        "text": "Metin",
+        "wifi": "Wi-Fi",
+        "vcard": "Kişi",
+        "email": "E-posta",
+        "sms": "SMS"
+      },
+      "url": "Web sitesi adresi",
+      "text": "Metin",
+      "textPh": "Herhangi bir metin — bir not, bir seri numarası, kısa bir mesaj",
+      "ssid": "Ağ adı (SSID)",
+      "password": "Şifre",
+      "security": "Güvenlik",
+      "secNone": "Yok (açık ağ)",
+      "hidden": "Gizli ağ",
+      "firstName": "Ad",
+      "lastName": "Soyad",
+      "phone": "Telefon",
+      "email": "E-posta",
+      "company": "Şirket",
+      "jobTitle": "Unvan",
+      "website": "Web sitesi",
+      "address": "Adres",
+      "to": "Alıcı (e-posta adresi)",
+      "subject": "Konu",
+      "body": "Mesaj",
+      "message": "Mesaj",
+      "empty": "Alanları doldur — kod burada görünecek",
+      "previewAlt": "QR kod önizlemesi",
+      "tooLong": "Tek bir QR kod için çok fazla veri. Metni kısalt ya da hata düzeltmeyi düşür.",
+      "warnInverted": "Kod arka plandan daha açık — birçok okuyucu bunu okuyamaz. Açık arka plan üzerinde koyu bir kod kullan.",
+      "warnLow": "Kod ile arka plan arasındaki kontrast düşük — özellikle baskıda okunmayabilir.",
+      "static": "Statik kod: içeriği çalıştığı sürece çalışır",
+      "style": "Stil",
+      "fg": "Kod rengi",
+      "bg": "Arka plan",
+      "margin": "Kenar boşluğu",
+      "ecc": "Hata düzeltme",
+      "eccLogo": "logo nedeniyle H olarak ayarlandı",
+      "logo": "Logo",
+      "logoAdd": "Logo ekle",
+      "logoChange": "Logoyu değiştir",
+      "logoRemove": "Kaldır",
+      "logoError": "Bu görsel okunamadı."
+    },
+    "search": {
+      "label": "Araç ara",
+      "placeholder": "Araç ara…",
+      "open": "Araç ara",
+      "close": "Aramayı kapat",
+      "noResults": "“{q}” için araç bulunamadı.",
+      "count": "Bulunan araç: {n}",
+      "kw": {
+        "remove-background": "arka plan, arka plan silme, arka plan kaldırma, dekupe, kesme, şeffaf, beyaz arka plan, fon",
+        "compress-image": "sıkıştır, sıkıştırma, küçült, boyut küçültme, dosya boyutu, optimize, hafiflet, kb, mb",
+        "heic-to-jpg": "iphone fotoğraf, dönüştür, çevir, heic aç, apple fotoğraf",
+        "convert-image": "dönüştür, dönüştürücü, çevir, format değiştir, uzantı değiştir, biçim",
+        "resize-image": "boyutlandır, yeniden boyutlandır, boyut değiştir, piksel, çözünürlük, genişlik, yükseklik, vesikalık",
+        "remove-metadata": "meta veri, exif sil, konum bilgisi, gizlilik, temizle, veri silme",
+        "favicon-generator": "favicon, site ikonu, ikon, simge, favicon oluştur, manifest",
+        "image-to-pdf": "resim pdf, fotoğraf pdf, pdf yap, pdf'e çevir, belge, tarama",
+        "crop-image": "kırp, kırpma, kes, en boy oranı, kare, çerçevele",
+        "rotate-image": "döndür, çevir, ters çevir, ayna, aynala, yön, yatay, dikey",
+        "color-picker": "renk, renk seçici, damlalık, renk kodu, hex kodu, palet, ton",
+        "image-to-base64": "kodla, kodlama, data uri, gömme, html, css",
+        "circle-crop": "daire, yuvarlak, yuvarlak fotoğraf, avatar, profil fotoğrafı, profil resmi",
+        "pixelate-image": "bulanıklaştır, bulanık, pikselleştir, mozaik, sansür, yüz gizle, plaka gizle",
+        "watermark-image": "filigran, logo, yazı ekle, metin ekle, telif, damga, fotoğrafı koru",
+        "merge-pdf": "birleştir, pdf birleştirme, birleştirme, ekle, tek pdf, pdf",
+        "split-pdf": "böl, ayır, sayfa ayırma, sayfa çıkar, sayfa aralığı, pdf",
+        "pdf-to-jpg": "pdf jpg, pdf resim, pdf fotoğraf, pdf dönüştür, sayfaları resme çevir",
+        "pdf-to-png": "pdf png, pdf resim, pdf dönüştür, kayıpsız, sayfaları resme çevir",
+        "jpg-to-pdf": "jpg pdf, fotoğraf pdf, resim pdf, pdf'e çevir, belge, tarama",
+        "rotate-pdf": "pdf döndür, sayfa döndür, çevir, yatay, dikey, yön",
+        "sign-pdf": "imza, imzala, e-imza, elektronik imza, imza at, belge imzala",
+        "compress-pdf": "pdf sıkıştır, pdf küçült, pdf boyutu, dosya boyutu, hafiflet, tarama",
+        "delete-pdf-pages": "sayfa sil, sayfa kaldır, sayfa çıkar, pdf sayfa silme, pdf",
+        "add-page-numbers": "sayfa numarası, numaralandır, numaralandırma, sayfa no, altbilgi, pdf",
+        "instagram-grid": "instagram, ızgara, grid, bulmaca, fotoğraf böl, akış, 3x3, karusel, parça",
+        "exif-viewer": "exif, meta veri, fotoğraf bilgisi, kamera, çekim tarihi, konum, gps",
+        "qr-code-generator": "qr kod, karekod, kare kod, wifi, kartvizit, bağlantı, link, qr oluştur"
+      }
+    }
+  },
+  "presetUse": {
+    "10kb": "taranmış imzalar ve minik avatarlar için",
+    "20kb": "imza yükleme ve küçük simgeler için",
+    "100kb": "iş, sınav ve başvuru formları için",
+    "250kb": "portal yüklemeleri ve ilanlar için",
+    "1mb": "form yüklemeleri ve e-posta ekleri için",
+    "2mb": "belge portalları ve başvurular için",
+    "5mb": "kalite kaybı olmadan e-posta ekleri için"
+  },
+  "pwa": {
+    "install": "Uygulamayı yükle",
+    "iosTitle": "cutbg’yi yükle",
+    "iosSteps": "Safari’de Paylaş’a, ardından “Ana Ekrana Ekle”ye dokunun. cutbg bir uygulama gibi açılır ve daha önce ziyaret ettiğiniz sayfalar çevrimdışı da çalışır.",
+    "gotIt": "Anladım",
+    "share": {
+      "title": "cutbg ile paylaşıldı",
+      "received": "Alınan dosyalar: {n}",
+      "none": "Paylaşılan dosya bulunamadı. Galerinizden cutbg’ye bir fotoğraf veya PDF paylaşın ya da bir araç seçin.",
+      "images": "Görsel araçları",
+      "pdfs": "PDF araçları"
+    }
+  }
+}

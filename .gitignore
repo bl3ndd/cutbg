@@ -1,0 +1,15 @@
+node_modules
+.nuxt
+.output
+.data
+dist
+.env
+.env.*
+*.log
+.DS_Store
+.vercel
+test-results
+playwright-report
+
+# Модель обрезки фона — качается при сборке (scripts/fetch-bg-model.mjs)
+public/bg-model

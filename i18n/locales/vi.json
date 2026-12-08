@@ -1,0 +1,1500 @@
+{
+  "nav": {
+    "removeBg": "Xóa nền",
+    "compress": "Nén ảnh",
+    "heic": "HEIC→JPG"
+  },
+  "categories": {
+    "background": "Xóa nền & quyền riêng tư",
+    "crop": "Cắt & đổi kích thước",
+    "convert": "Chuyển đổi & nén",
+    "pdf": "Công cụ PDF",
+    "utilities": "Tiện ích"
+  },
+  "hero": {
+    "titleA": "Chỉnh ảnh và PDF",
+    "titleB": "khớp với mọi biểu mẫu tải lên",
+    "subtitle": "Nén đúng dung lượng, đổi kích thước ảnh hộ chiếu hoặc ảnh thẻ, chuyển HEIC của iPhone sang JPG, ghép hoặc ký PDF. Mọi thứ chạy trên thiết bị của bạn — không có gì được tải lên.",
+    "cta": "Nén theo dung lượng",
+    "ctaPassport": "Ảnh hộ chiếu",
+    "ctaBg": "Xóa nền ảnh"
+  },
+  "trust": {
+    "noUpload": "Không tải lên",
+    "inBrowser": "Ngay trong trình duyệt",
+    "free": "Miễn phí mãi mãi",
+    "noWatermark": "Không hình mờ",
+    "offline": "Tự kiểm tra: bật chế độ máy bay rồi thêm ảnh. Vẫn chạy bình thường."
+  },
+  "home": {
+    "popularTitle": "Kích thước phổ biến",
+    "metaTitle": "cutbg — Công cụ ảnh miễn phí ngay trong trình duyệt (Không tải lên)",
+    "metaDesc": "Công cụ ảnh miễn phí chạy hoàn toàn trong trình duyệt của bạn: xóa nền, nén, chuyển đổi HEIC, thay đổi kích thước và nhiều hơn nữa. Không tải lên, không đăng ký, riêng tư.",
+    "whyTitle": "Vì sao nên dùng công cụ ảnh ngay trong trình duyệt?",
+    "whyBody": "Hầu hết các công cụ ảnh trực tuyến đều tải ảnh của bạn lên máy chủ để xử lý. cutbg làm điều ngược lại: mọi công cụ đều chạy hoàn toàn trên thiết bị của bạn bằng các API trình duyệt hiện đại, nên ảnh của bạn không bao giờ rời khỏi máy tính hay điện thoại. Điều đó có nghĩa là sự riêng tư thực sự, không phải xếp hàng chờ theo dung lượng tệp, và có kết quả trong vài giây.",
+    "freeTitle": "Miễn phí, mãi mãi, không ràng buộc",
+    "freeBody": "Không cần đăng ký, không có hình mờ và không có bức tường bán thêm. Vì phần xử lý nặng diễn ra ngay trong trình duyệt của bạn, nên không có hóa đơn máy chủ nào phải trả — nhờ vậy các công cụ có thể thực sự miễn phí. Hãy đánh dấu những công cụ bạn hay dùng và chúng vẫn hoạt động ngoại tuyến sau khi đã tải xong."
+  },
+  "related": "Công cụ liên quan",
+  "faqHeading": "Câu hỏi thường gặp",
+  "footer": {
+    "allTools": "Tất cả công cụ",
+    "tagline": "Công cụ ảnh miễn phí, ngay trong trình duyệt. Tệp của bạn không bao giờ rời khỏi thiết bị — mọi thứ đều chạy cục bộ."
+  },
+  "dropzone": {
+    "orDrag": "hoặc kéo & thả",
+    "orPaste": "hoặc dán ({key})"
+  },
+  "common": {
+    "loading": "Đang tải công cụ…",
+    "changeImage": "Đổi ảnh khác",
+    "downloadZip": "Tải tất cả dưới dạng .zip"
+  },
+  "tools": {
+    "delete-pdf-pages": {
+      "title": "Xóa trang PDF",
+      "desc": "Xóa các trang khỏi PDF và giữ lại phần còn lại — ngay trong trình duyệt của bạn, không cần tải lên.",
+      "metaTitle": "Xóa trang khỏi PDF — Miễn phí và Riêng tư",
+      "metaDesc": "Xóa các trang khỏi PDF miễn phí, ngay trong trình duyệt của bạn. Nhập những trang cần xóa, giữ lại phần còn lại. Không tải lên, không đăng ký, không watermark.",
+      "sub": "Xóa những trang bạn không cần và giữ lại phần còn lại — ngay trong trình duyệt, không có gì được tải lên.",
+      "howH2": "Cách xóa trang khỏi PDF",
+      "howP": "Thả một tệp PDF vào và nhập những trang hoặc khoảng trang cần xóa, ví dụ 2,5-7. cutbg giữ lại mọi trang khác và dựng lại PDF mà không có chúng, ngay trên thiết bị của bạn. Tải xuống miễn phí, không tải lên, không đăng ký.",
+      "privH2": "PDF của tôi có được tải lên không?",
+      "privP": "Không — các trang được xóa ngay trong trình duyệt của bạn bằng pdf-lib; tệp không bao giờ rời khỏi thiết bị của bạn."
+    },
+    "add-page-numbers": {
+      "title": "Thêm số trang vào PDF",
+      "desc": "Đóng dấu số trang lên PDF — chọn vị trí, ngay trong trình duyệt của bạn.",
+      "metaTitle": "Thêm số trang vào PDF — Miễn phí và Riêng tư",
+      "metaDesc": "Thêm số trang vào PDF miễn phí, ngay trong trình duyệt của bạn. Chọn vị trí, số bắt đầu và định dạng 1 / N. Không tải lên, không đăng ký.",
+      "sub": "Thêm số trang vào PDF — chọn vị trí và định dạng, tất cả ngay trong trình duyệt của bạn.",
+      "howH2": "Cách thêm số trang vào PDF",
+      "howP": "Thả một tệp PDF vào, chọn nơi đặt số trang, bắt đầu từ số nào và có hiển thị tổng số như 1 / 12 hay không. cutbg vẽ số trang vào mọi trang ngay trên thiết bị của bạn. Tải xuống miễn phí, không tải lên, không đăng ký.",
+      "privH2": "PDF của tôi có được tải lên không?",
+      "privP": "Không — việc đánh số chạy ngay trong trình duyệt của bạn bằng pdf-lib; tệp không bao giờ rời khỏi thiết bị của bạn."
+    },
+    "remove-background": {
+      "title": "Xóa nền ảnh",
+      "desc": "Cắt bỏ nền khỏi bất kỳ tấm ảnh nào — miễn phí, không giới hạn, ngay trong trình duyệt của bạn.",
+      "metaTitle": "Xóa nền ảnh online, tách nền ngay trong trình duyệt",
+      "metaDesc": "Xóa nền khỏi bất kỳ ảnh nào miễn phí. Chạy hoàn toàn trong trình duyệt của bạn — không tải lên, không đăng ký, không hình mờ. Tải về ảnh PNG trong suốt.",
+      "sub": "Miễn phí và không giới hạn. Chạy ngay trong trình duyệt — ảnh của bạn không bao giờ rời khỏi thiết bị.",
+      "cta": "Chọn một ảnh",
+      "busy": "Đang xử lý…",
+      "download": "Tải PNG",
+      "howH2": "Cách xóa nền miễn phí",
+      "howP": "Tải lên một tấm ảnh, và cutbg sẽ tự động nhận diện chủ thể rồi cắt bỏ nền — không cần lần theo từng đường viền. Kết quả là một ảnh PNG trong suốt mà bạn có thể đặt lên bất kỳ màu nền hay thiết kế nào.",
+      "privH2": "Nó có thực sự riêng tư không?",
+      "privP": "Có. Toàn bộ quá trình chạy như một mạng nơ-ron ngay trong trình duyệt của bạn. Ảnh của bạn không bao giờ được tải lên máy chủ, nên không có sự đánh đổi về quyền riêng tư và không phải chờ tải lên.",
+      "loadingEngine": "Đang tải công cụ (chỉ một lần)…",
+      "removing": "Đang xóa nền…",
+      "hint": "JPG, PNG, WebP, HEIC và hơn thế · lần đầu tải một công cụ ~56 MB một lần",
+      "original": "Ảnh gốc",
+      "result": "Đã xóa nền",
+      "bgLabel": "Nền:",
+      "bgTransparent": "Trong suốt",
+      "bgWhite": "Trắng",
+      "bgBlack": "Đen",
+      "bgCustom": "Màu tùy chỉnh",
+      "transparentNote": "Ảnh PNG có nền trong suốt. Một số ứng dụng (Telegram, một số thư viện ảnh trên điện thoại) hiển thị phần trong suốt thành màu đen — tệp vẫn trong suốt. Chọn Trắng ở trên nếu bạn muốn nền đặc.",
+      "errGeneric": "Đã xảy ra lỗi. Hãy thử ảnh nhỏ hơn.",
+      "errEngine": "Không tải được công cụ xóa nền. Hãy kiểm tra kết nối và thử lại.",
+      "errDownload": "Không tải được mô hình xóa nền (khoảng 56 MB). Hãy kiểm tra kết nối, VPN hoặc trình chặn nội dung rồi thử lại.",
+      "errFormat": "Không đọc được tệp này dưới dạng ảnh. Hãy thử JPG, PNG hoặc WebP.",
+      "errPdf": "Đây là tệp PDF, không phải ảnh. Hãy chuyển các trang sang JPG trước rồi mới xóa nền.",
+      "pdfToJpg": "Chuyển PDF sang JPG",
+      "retry": "Thử lại",
+      "samples": "Không có sẵn ảnh? Thử một trong số này:",
+      "sample_person": "Thử ảnh mẫu: chân dung",
+      "sample_dog": "Thử ảnh mẫu: chó",
+      "sample_cat": "Thử ảnh mẫu: mèo",
+      "stalled": "Việc tải mô hình có vẻ bị treo: 15 giây rồi không có dữ liệu. Hãy kiểm tra kết nối rồi bắt đầu lại."
+    },
+    "compress-image": {
+      "title": "Nén ảnh",
+      "desc": "Giảm dung lượng tệp JPG, PNG và WebP mà không thấy rõ sự sụt giảm chất lượng.",
+      "metaTitle": "Nén ảnh online, giảm dung lượng ảnh JPG, PNG, WebP",
+      "metaDesc": "Nén ảnh JPG, PNG và WebP ngay trong trình duyệt mà không thấy rõ sự sụt giảm chất lượng. Hỗ trợ hàng loạt, không tải lên, không đăng ký, miễn phí.",
+      "sub": "Giảm dung lượng tệp JPG, PNG và WebP ngay trong trình duyệt — một tấm hoặc cả một loạt. Không có gì được tải lên.",
+      "cta": "Chọn ảnh",
+      "busy": "Đang nén…",
+      "download": "Tải ảnh đã nén",
+      "howH2": "Cách nén ảnh miễn phí",
+      "howP": "Chọn một hoặc nhiều tấm ảnh, kéo thanh trượt chất lượng, và cutbg sẽ mã hóa lại chúng thành tệp nhỏ hơn — ngay lập tức, với hiển thị dung lượng trước/sau theo thời gian thực. Thả cả một loạt và tải tất cả về dưới dạng tệp zip.",
+      "privH2": "Ảnh của tôi có bị tải lên không?",
+      "privP": "Không. Việc nén chạy hoàn toàn trong trình duyệt của bạn bằng một web worker, nên các tệp không bao giờ rời khỏi thiết bị và không phải chờ tải lên."
+    },
+    "heic-to-jpg": {
+      "title": "Chuyển đổi HEIC sang JPG",
+      "desc": "Chuyển ảnh HEIC của iPhone sang JPG hoặc PNG — không có gì được tải lên.",
+      "metaTitle": "Chuyển đổi HEIC sang JPG — Miễn phí & Riêng tư",
+      "metaDesc": "Chuyển ảnh HEIC của iPhone sang JPG hoặc PNG ngay trong trình duyệt. Hỗ trợ hàng loạt, không có gì được tải lên, miễn phí.",
+      "sub": "Biến ảnh HEIC của iPhone thành JPG hoặc PNG — một tấm hoặc cả một loạt. Chạy ngay trong trình duyệt, không có gì được tải lên.",
+      "cta": "Chọn tệp HEIC",
+      "busy": "Đang chuyển đổi…",
+      "download": "Tải .{ext}",
+      "howH2": "Vì sao ảnh HEIC của tôi không mở được?",
+      "howP": "HEIC là định dạng ảnh mặc định của Apple, nhưng nhiều ứng dụng và Windows lại không hỗ trợ nó. Chuyển sang JPG giúp ảnh dùng được ở mọi nơi. Thả cả một cuộn ảnh và nhận lại tất cả dưới dạng tệp zip.",
+      "privH2": "Ảnh của tôi có bị tải lên không?",
+      "privP": "Không — việc giải mã và chuyển đổi diễn ra ngay trong trình duyệt của bạn; các tệp không bao giờ rời khỏi thiết bị."
+    },
+    "convert-image": {
+      "title": "Trình chuyển đổi ảnh",
+      "desc": "Chuyển đổi giữa PNG, JPG, WebP và nhiều định dạng khác, tất cả ngay trên thiết bị của bạn.",
+      "metaTitle": "Trình chuyển đổi ảnh — PNG, JPG, WebP, AVIF",
+      "metaDesc": "Chuyển đổi ảnh giữa PNG, JPG, WebP và AVIF ngay trong trình duyệt. Hỗ trợ hàng loạt, không có gì được tải lên, miễn phí.",
+      "sub": "Chuyển đổi giữa PNG, JPG, WebP và AVIF ngay trong trình duyệt — một tấm hoặc cả một loạt. Không có gì được tải lên.",
+      "cta": "Chọn ảnh",
+      "busy": "Đang chuyển đổi…",
+      "download": "Tải .{ext}",
+      "howH2": "Cách chuyển đổi ảnh",
+      "howP": "Tải lên một hoặc nhiều tấm ảnh, chọn định dạng đầu ra, và cutbg sẽ mã hóa lại chúng ngay lập tức. WebP và AVIF cho tệp nhỏ nhất, JPG được hỗ trợ ở khắp nơi, PNG giữ được độ trong suốt. Các loạt ảnh được tải về dưới dạng một tệp zip duy nhất.",
+      "privH2": "Nó có riêng tư không?",
+      "privP": "Có — việc chuyển đổi diễn ra ngay trong trình duyệt của bạn, các tệp không bao giờ rời khỏi thiết bị."
+    },
+    "resize-image": {
+      "title": "Thay đổi kích thước ảnh",
+      "desc": "Thay đổi kích thước ảnh về đúng số đo mong muốn, nhanh và miễn phí.",
+      "metaTitle": "Thay đổi kích thước ảnh — Miễn phí & Riêng tư",
+      "metaDesc": "Thay đổi kích thước ảnh về đúng số đo mong muốn ngay trong trình duyệt. Không tải lên, không đăng ký, miễn phí.",
+      "sub": "Thay đổi kích thước về đúng số pixel ngay trong trình duyệt. Không có gì được tải lên.",
+      "cta": "Chọn một ảnh",
+      "busy": "Đang thay đổi kích thước…",
+      "download": "Tải ảnh đã đổi kích thước",
+      "howH2": "Cách thay đổi kích thước ảnh",
+      "howP": "Tải lên một tấm ảnh, nhập chiều rộng hoặc chiều cao (giữ bật \"khóa tỉ lệ\" để tránh bị kéo giãn), nhấn Thay đổi kích thước và tải về. Rất hợp cho ảnh đại diện, ảnh thu nhỏ và các giới hạn tải lên.",
+      "privH2": "Riêng tư theo mặc định",
+      "privP": "Việc thay đổi kích thước chạy ngay trong trình duyệt của bạn — ảnh không bao giờ rời khỏi thiết bị."
+    },
+    "remove-metadata": {
+      "title": "Xóa siêu dữ liệu ảnh",
+      "desc": "Loại bỏ dữ liệu EXIF và vị trí khỏi ảnh trước khi bạn chia sẻ chúng.",
+      "metaTitle": "Xóa siêu dữ liệu ảnh (EXIF / GPS) — Miễn phí",
+      "metaDesc": "Loại bỏ EXIF, vị trí GPS và các siêu dữ liệu khác khỏi ảnh trước khi bạn chia sẻ. Xem chính xác những gì có trong tệp. Chạy ngay trong trình duyệt — không tải lên.",
+      "sub": "Xem chính xác dữ liệu EXIF, GPS và máy ảnh nào có trong ảnh của bạn — và loại bỏ chúng. Chạy ngay trong trình duyệt.",
+      "cta": "Chọn một ảnh",
+      "busy": "Đang làm sạch…",
+      "download": "Tải ảnh đã làm sạch",
+      "howH2": "Vì sao nên xóa siêu dữ liệu ảnh?",
+      "howP": "Ảnh chụp từ điện thoại thường nhúng kèm tọa độ GPS, thời điểm chính xác và chi tiết thiết bị. Trước khi đăng công khai một tấm ảnh, việc loại bỏ siêu dữ liệu này bảo vệ vị trí và quyền riêng tư của bạn. Công cụ này cho bạn thấy chính xác những gì đang ẩn trong tệp trước khi loại bỏ chúng.",
+      "privH2": "Tệp có rời khỏi thiết bị của tôi không?",
+      "privP": "Không. Ảnh được đọc và mã hóa lại cục bộ ngay trong trình duyệt của bạn — không có gì được tải lên, đó đúng là điều mà một công cụ bảo vệ quyền riêng tư nên làm."
+    },
+    "favicon-generator": {
+      "title": "Trình tạo favicon",
+      "desc": "Biến bất kỳ ảnh nào thành mọi kích thước favicon cùng một web manifest.",
+      "metaTitle": "Trình tạo favicon — Mọi kích thước + Manifest",
+      "metaDesc": "Biến bất kỳ ảnh nào thành mọi kích thước favicon cùng một web manifest và các thẻ HTML. Chạy ngay trong trình duyệt, miễn phí.",
+      "sub": "Một ảnh → mọi kích thước favicon, một web manifest và đoạn mã HTML. Ngay trong trình duyệt của bạn.",
+      "cta": "Chọn một ảnh",
+      "busy": "Đang tạo…",
+      "download": "Tải favicons.zip",
+      "howH2": "Cách tạo một favicon",
+      "howP": "Tải lên logo của bạn, và cutbg sẽ dựng nó ở mọi kích thước mà trình duyệt và điện thoại cần — từ 16 đến 512px, cùng biểu tượng Apple touch — gói lại trong một tệp zip kèm web manifest sẵn sàng và các thẻ HTML chính xác để dán vào.",
+      "privH2": "Riêng tư theo mặc định",
+      "privP": "Mọi thứ được dựng cục bộ ngay trong trình duyệt của bạn; ảnh của bạn không bao giờ được tải lên."
+    },
+    "cartoonize": {
+      "title": "Ảnh thành hoạt hình",
+      "desc": "Biến một tấm ảnh thành ảnh phong cách hoạt hình, xử lý ngay trong trình duyệt của bạn.",
+      "metaTitle": "Ảnh thành hoạt hình — Miễn phí & Riêng tư",
+      "metaDesc": "Biến một tấm ảnh thành ảnh phong cách hoạt hình ngay trong trình duyệt. Miễn phí, không tải lên, không đăng ký.",
+      "sub": "Mang cho một tấm ảnh vẻ ngoài phẳng, phong cách hoạt hình. Chạy ngay trong trình duyệt — không có gì được tải lên.",
+      "cta": "Chọn một tấm ảnh",
+      "busy": "Đang chuyển thành hoạt hình…",
+      "download": "Tải ảnh hoạt hình",
+      "howH2": "Hiệu ứng hoạt hình hoạt động thế nào",
+      "howP": "cutbg trước tiên làm mượt tấm ảnh bằng một bộ lọc giữ đường viền để các màu sắc gộp lại thành những vùng gọn gàng, tăng độ bão hòa, rồi vẽ theo các đường viền thật bằng những nét viền tối mềm mại — vẻ ngoài hoạt hình kinh điển. Dùng Màu sắc để chọn giữ lại bao nhiêu tông màu và Đường viền để chọn vẽ bao nhiêu nét.",
+      "privH2": "Ảnh của tôi có bị tải lên không?",
+      "privP": "Không — hiệu ứng chạy hoàn toàn trong trình duyệt của bạn trên một canvas; tệp không bao giờ rời khỏi thiết bị."
+    },
+    "image-to-pdf": {
+      "title": "Ảnh thành PDF",
+      "desc": "Gộp các ảnh JPG hoặc PNG thành một tệp PDF duy nhất — ngay trong trình duyệt, không tải lên.",
+      "metaTitle": "Ảnh thành PDF — Miễn phí & Riêng tư",
+      "metaDesc": "Gộp các ảnh JPG và PNG thành một tệp PDF duy nhất ngay trong trình duyệt. Mỗi ảnh một trang. Không tải lên, không đăng ký, riêng tư.",
+      "sub": "Gộp các ảnh JPG và PNG thành một tệp PDF — mỗi ảnh một trang. Chạy ngay trong trình duyệt, không có gì được tải lên.",
+      "cta": "Chọn ảnh",
+      "busy": "Đang tạo PDF…",
+      "download": "Tải PDF",
+      "howH2": "Cách biến ảnh thành PDF",
+      "howP": "Thả một hoặc nhiều tấm ảnh hay bản quét và cutbg sẽ đặt mỗi ảnh vào trang riêng của nó, rồi gói chúng lại thành một tệp PDF duy nhất mà bạn có thể tải về — hoàn hảo cho hóa đơn, giấy tờ và hồ sơ năng lực.",
+      "privH2": "Ảnh của tôi có bị tải lên không?",
+      "privP": "Không — tệp PDF được ghép hoàn toàn trong trình duyệt của bạn; các ảnh không bao giờ rời khỏi thiết bị."
+    },
+    "crop-image": {
+      "title": "Cắt ảnh",
+      "desc": "Cắt về bất kỳ kích thước hay tỉ lệ khung hình nào — kéo để chọn, ngay trong trình duyệt của bạn.",
+      "metaTitle": "Cắt ảnh — Miễn phí & Riêng tư",
+      "metaDesc": "Cắt ảnh về bất kỳ kích thước hay tỉ lệ khung hình nào ngay trong trình duyệt. Kéo để chọn, chọn một mẫu có sẵn, tải về. Không tải lên, miễn phí.",
+      "sub": "Kéo khung để chọn, chọn một tỉ lệ khung hình, và cắt — ngay trong trình duyệt của bạn.",
+      "cta": "Chọn một ảnh",
+      "busy": "Đang cắt…",
+      "download": "Tải ảnh đã cắt",
+      "howH2": "Cách cắt một ảnh",
+      "howP": "Tải lên một tấm ảnh, kéo khung màu xanh lá để bao lấy phần bạn muốn, và chọn một tỉ lệ như 1:1 cho ảnh đại diện hoặc 16:9 cho ảnh thu nhỏ. Nhấn Cắt và tải về — không tài khoản, không hình mờ.",
+      "privH2": "Riêng tư theo mặc định",
+      "privP": "Việc cắt chạy trên một canvas ngay trong trình duyệt của bạn — ảnh không bao giờ rời khỏi thiết bị."
+    },
+    "rotate-image": {
+      "title": "Xoay & Lật ảnh",
+      "desc": "Xoay 90° hoặc lật một tấm ảnh theo chiều ngang hay chiều dọc — ngay trong trình duyệt của bạn.",
+      "metaTitle": "Xoay & Lật ảnh — Miễn phí & Riêng tư",
+      "metaDesc": "Xoay một tấm ảnh 90°, 180° hoặc 270° và lật nó theo chiều ngang hay chiều dọc ngay trong trình duyệt. Không tải lên, không đăng ký, miễn phí.",
+      "sub": "Xoay theo bước 90°, hoặc lật theo chiều ngang và chiều dọc — ngay lập tức, ngay trong trình duyệt.",
+      "cta": "Chọn một ảnh",
+      "busy": "Đang xử lý…",
+      "download": "Tải về",
+      "howH2": "Cách xoay hoặc lật một ảnh",
+      "howP": "Tải lên một tấm ảnh và nhấn Trái hoặc Phải để xoay theo từng bước 90°, hoặc Lật ngang / Lật dọc để soi gương nó. Bản xem trước cập nhật ngay lập tức và bạn tải kết quả về — không tài khoản, không hình mờ.",
+      "privH2": "Riêng tư theo mặc định",
+      "privP": "Mọi thứ chạy trên một canvas ngay trong trình duyệt của bạn — ảnh không bao giờ rời khỏi thiết bị."
+    },
+    "color-picker": {
+      "title": "Lấy mã màu từ ảnh",
+      "desc": "Nhấp vào bất kỳ điểm ảnh nào để lấy màu HEX và RGB của nó — ngay trong trình duyệt của bạn.",
+      "metaTitle": "Lấy mã màu từ ảnh (HEX, RGB) — Miễn phí",
+      "metaDesc": "Chọn màu từ bất kỳ ảnh nào và nhận giá trị HEX và RGB. Nhấp vào bất cứ đâu trên tấm ảnh. Chạy ngay trong trình duyệt, không tải lên.",
+      "sub": "Nhấp vào bất cứ đâu trên ảnh của bạn để lấy màu HEX và RGB của nó. Chạy ngay trong trình duyệt.",
+      "cta": "Chọn một ảnh",
+      "busy": "Đang xử lý…",
+      "download": "Tải về",
+      "howH2": "Cách chọn một màu từ ảnh",
+      "howP": "Tải lên một tấm ảnh hoặc ảnh chụp màn hình và nhấp vào bất cứ đâu trên đó — cutbg đọc chính xác điểm ảnh đó và hiển thị giá trị HEX và RGB, sẵn sàng để sao chép vào công cụ thiết kế hay CSS của bạn. Mỗi màu bạn chọn đều được lưu thành một ô màu bên dưới.",
+      "privH2": "Riêng tư theo mặc định",
+      "privP": "Ảnh được đọc trên một canvas ngay trong trình duyệt của bạn — nó không bao giờ rời khỏi thiết bị."
+    },
+    "image-to-base64": {
+      "title": "Ảnh thành Base64",
+      "desc": "Mã hóa bất kỳ ảnh nào thành một Base64 data URI — sẵn sàng sao chép và dán, ngay trong trình duyệt của bạn.",
+      "metaTitle": "Trình mã hóa ảnh thành Base64 — Miễn phí & Riêng tư",
+      "metaDesc": "Chuyển bất kỳ ảnh nào thành một Base64 data URI trực tuyến. Sẵn sàng sao chép và dán vào CSS hoặc HTML. Miễn phí, ngay trong trình duyệt, không tải lên.",
+      "sub": "Mã hóa một tấm ảnh thành một Base64 data URI — sẵn sàng để dán vào CSS hoặc HTML. Chạy ngay trong trình duyệt.",
+      "howH2": "Cách chuyển một ảnh thành Base64",
+      "howP": "Thả một tấm ảnh và cutbg mã hóa nó thành một Base64 data URI mà bạn có thể sao chép thẳng vào background-image trong CSS, một img src, hoặc một payload JSON — không tải lên, tất cả ngay trên thiết bị của bạn.",
+      "privH2": "Ảnh của tôi có bị tải lên không?",
+      "privP": "Không — việc mã hóa diễn ra ngay trong trình duyệt của bạn; ảnh không bao giờ rời khỏi thiết bị."
+    },
+    "circle-crop": {
+      "title": "Cắt ảnh hình tròn",
+      "desc": "Cắt một tấm ảnh thành hình tròn với nền trong suốt — dành cho ảnh đại diện và ảnh hồ sơ.",
+      "metaTitle": "Cắt ảnh hình tròn online — Miễn phí, nền trong suốt",
+      "metaDesc": "Cắt bất kỳ ảnh nào thành một hình tròn hoàn hảo với nền trong suốt. Rất hợp cho ảnh đại diện và ảnh hồ sơ. Miễn phí, ngay trong trình duyệt.",
+      "sub": "Cắt một tấm ảnh thành hình tròn với nền trong suốt — hoàn hảo cho ảnh đại diện. Ngay trong trình duyệt của bạn.",
+      "howH2": "Cách cắt một ảnh thành hình tròn",
+      "howP": "Thả một tấm ảnh và cutbg cắt nó thành một hình tròn ở giữa trên nền trong suốt, sẵn sàng dưới dạng PNG cho ảnh hồ sơ, ảnh đại diện và logo — miễn phí, không tải lên.",
+      "privH2": "Ảnh của tôi có bị tải lên không?",
+      "privP": "Không — việc cắt chạy trên một canvas ngay trong trình duyệt của bạn; ảnh không bao giờ rời khỏi thiết bị."
+    },
+    "pixelate-image": {
+      "title": "Làm mờ & Pixel hóa ảnh",
+      "desc": "Làm mờ hoặc pixel hóa một phần của tấm ảnh — che khuôn mặt, biển số và thông tin nhạy cảm.",
+      "metaTitle": "Làm mờ & Pixel hóa ảnh — Miễn phí & Riêng tư",
+      "metaDesc": "Làm mờ hoặc pixel hóa một phần của bất kỳ tấm ảnh nào để che khuôn mặt, biển số xe hoặc thông tin nhạy cảm. Miễn phí, ngay trong trình duyệt, không tải lên.",
+      "sub": "Kéo một khung lên một khuôn mặt, biển số hay chi tiết riêng tư rồi làm mờ hoặc pixel hóa nó — ngay trong trình duyệt của bạn.",
+      "howH2": "Cách làm mờ hoặc pixel hóa một phần của ảnh",
+      "howP": "Tải lên một tấm ảnh, kéo một khung lên vùng bạn muốn che — một khuôn mặt, một biển số xe, một địa chỉ — và chọn làm mờ hoặc pixel hóa. Tải về ảnh đã kiểm duyệt; không có gì được tải lên.",
+      "privH2": "Ảnh của tôi có bị tải lên không?",
+      "privP": "Không — mọi thứ chạy trên một canvas ngay trong trình duyệt của bạn; ảnh không bao giờ rời khỏi thiết bị."
+    },
+    "watermark-image": {
+      "title": "Thêm hình mờ",
+      "desc": "Đóng dấu văn bản lên ảnh của bạn để bảo vệ chúng — vị trí, lặp lát, màu sắc và độ mờ đục.",
+      "metaTitle": "Thêm hình mờ vào ảnh — Miễn phí & Riêng tư",
+      "metaDesc": "Thêm hình mờ văn bản vào ảnh của bạn miễn phí, ngay trong trình duyệt. Vị trí, lặp lát, màu sắc và độ mờ đục — hỗ trợ hàng loạt, không tải lên, không đăng ký.",
+      "sub": "Đóng dấu hình mờ văn bản lên ảnh của bạn — chọn vị trí hoặc lặp lát khắp toàn bộ tấm ảnh. Ngay trong trình duyệt của bạn.",
+      "howH2": "Cách thêm hình mờ vào ảnh",
+      "howP": "Thả một hoặc nhiều tấm ảnh, nhập văn bản hình mờ của bạn, rồi đặt kích thước, màu sắc, độ mờ đục và vị trí của nó — hoặc lặp lát nó theo đường chéo khắp toàn bộ ảnh. Tải về một tấm ảnh hoặc cả một loạt dưới dạng tệp zip — miễn phí, không tải lên.",
+      "privH2": "Ảnh của tôi có bị tải lên không?",
+      "privP": "Không — hình mờ được vẽ trên một canvas ngay trong trình duyệt của bạn; ảnh của bạn không bao giờ rời khỏi thiết bị."
+    },
+    "merge-pdf": {
+      "title": "Gộp PDF",
+      "desc": "Kết hợp nhiều tệp PDF thành một — ngay trong trình duyệt của bạn, không có gì được tải lên.",
+      "metaTitle": "Ghép file PDF online — Miễn phí & Riêng tư",
+      "metaDesc": "Kết hợp nhiều tệp PDF thành một tệp duy nhất miễn phí, ngay trong trình duyệt của bạn. Không tải lên, không đăng ký, không hình mờ — tệp của bạn vẫn nằm trên thiết bị của bạn.",
+      "sub": "Kết hợp nhiều tệp PDF thành một tệp duy nhất, theo thứ tự bạn chọn — ngay trong trình duyệt của bạn.",
+      "howH2": "Cách gộp các tệp PDF",
+      "howP": "Thả hai tệp PDF trở lên và cutbg sẽ nối chúng thành một tệp duy nhất theo thứ tự được liệt kê, hoàn toàn trên thiết bị của bạn. Tải về tệp PDF đã gộp — miễn phí, không tải lên, không đăng ký.",
+      "privH2": "Các tệp PDF của tôi có bị tải lên không?",
+      "privP": "Không — việc gộp chạy hoàn toàn trong trình duyệt của bạn bằng pdf-lib; tệp của bạn không bao giờ rời khỏi thiết bị."
+    },
+    "split-pdf": {
+      "title": "Tách PDF",
+      "desc": "Tách một tệp PDF thành từng trang riêng lẻ hoặc lấy ra một khoảng trang — ngay trong trình duyệt của bạn.",
+      "metaTitle": "Tách, cắt file PDF online — Miễn phí",
+      "metaDesc": "Tách một tệp PDF thành các trang riêng lẻ hoặc trích xuất một khoảng trang miễn phí, ngay trong trình duyệt của bạn. Không tải lên, không đăng ký — tệp của bạn vẫn nằm trên thiết bị của bạn.",
+      "sub": "Tách một tệp PDF thành từng trang riêng lẻ, hoặc lấy ra đúng những trang bạn cần — ngay trong trình duyệt của bạn.",
+      "howH2": "Cách tách một tệp PDF",
+      "howP": "Thả một tệp PDF, sau đó hoặc lưu mỗi trang thành một tệp riêng (trả lại dưới dạng một tệp zip) hoặc nhập một khoảng như 1-3,5 để trích xuất đúng những trang đó thành một tệp PDF mới. Mọi thứ đều chạy trên thiết bị của bạn.",
+      "privH2": "Các tệp PDF của tôi có bị tải lên không?",
+      "privP": "Không — việc tách chạy hoàn toàn trong trình duyệt của bạn; tệp không bao giờ rời khỏi thiết bị."
+    },
+    "pdf-to-jpg": {
+      "title": "PDF sang JPG",
+      "desc": "Chuyển mỗi trang PDF thành một ảnh JPG hoặc PNG — ngay trong trình duyệt của bạn, không tải lên.",
+      "metaTitle": "PDF sang JPG — Miễn phí & Riêng tư",
+      "metaDesc": "Chuyển các trang PDF thành ảnh JPG hoặc PNG miễn phí, ngay trong trình duyệt của bạn. Mỗi trang trở thành một ảnh, cả loạt dưới dạng tệp zip. Không tải lên, không đăng ký.",
+      "sub": "Biến mỗi trang của một tệp PDF thành một ảnh JPG hoặc PNG — ngay trong trình duyệt của bạn, không có gì được tải lên.",
+      "howH2": "Cách chuyển PDF sang JPG",
+      "howP": "Thả một tệp PDF và cutbg sẽ kết xuất từng trang thành một ảnh ngay trên thiết bị của bạn — chọn JPG hoặc PNG và một mức chất lượng. Tải về một ảnh hoặc tất cả các trang cùng nhau dưới dạng tệp zip. Miễn phí, không tải lên, không đăng ký.",
+      "privH2": "Các tệp PDF của tôi có bị tải lên không?",
+      "privP": "Không — các trang được kết xuất trên một canvas ngay trong trình duyệt của bạn bằng pdf.js; tệp của bạn không bao giờ rời khỏi thiết bị."
+    },
+    "pdf-to-png": {
+      "title": "PDF sang PNG",
+      "desc": "Chuyển các trang PDF thành ảnh PNG không mất dữ liệu — chữ sắc nét, ngay trong trình duyệt của bạn.",
+      "metaTitle": "PDF sang PNG — Miễn phí & Riêng tư",
+      "metaDesc": "Chuyển các trang PDF thành ảnh PNG không mất dữ liệu miễn phí, ngay trong trình duyệt của bạn. Chữ và biểu đồ sắc nét, cả loạt dưới dạng tệp zip. Không tải lên, không đăng ký.",
+      "sub": "Biến mỗi trang của một tệp PDF thành một ảnh PNG không mất dữ liệu — chữ sắc nét, ngay trong trình duyệt của bạn.",
+      "howH2": "Cách chuyển PDF sang PNG",
+      "howP": "Thả một tệp PDF và cutbg sẽ kết xuất mỗi trang thành một ảnh PNG không mất dữ liệu ngay trên thiết bị của bạn — hoàn hảo cho tài liệu, biểu đồ và ảnh chụp màn hình cần giữ chữ luôn sắc nét. Tải về một ảnh hoặc tất cả các trang dưới dạng tệp zip. Miễn phí, không tải lên.",
+      "privH2": "Các tệp PDF của tôi có bị tải lên không?",
+      "privP": "Không — các trang được kết xuất trên một canvas ngay trong trình duyệt của bạn bằng pdf.js; tệp của bạn không bao giờ rời khỏi thiết bị."
+    },
+    "jpg-to-pdf": {
+      "title": "JPG sang PDF",
+      "desc": "Gộp các ảnh JPG hoặc PNG thành một tệp PDF — ngay trong trình duyệt, không tải lên bất cứ thứ gì.",
+      "metaTitle": "JPG sang PDF — Miễn phí & Riêng tư",
+      "metaDesc": "Chuyển các ảnh JPG hoặc PNG thành một tệp PDF duy nhất miễn phí, ngay trong trình duyệt của bạn. Mỗi ảnh một trang, không nén lại. Không tải lên, không đăng ký, không hình mờ.",
+      "sub": "Gộp các ảnh JPG hoặc PNG thành một tệp PDF, mỗi ảnh một trang — ngay trong trình duyệt của bạn.",
+      "howH2": "Cách chuyển JPG sang PDF",
+      "howP": "Thả một hoặc nhiều ảnh JPG hoặc PNG và cutbg sẽ đặt mỗi ảnh vào trang riêng của nó trong một tệp PDF duy nhất, theo thứ tự bạn đã thêm vào — không nén lại, ngay trên thiết bị của bạn. Tải tệp PDF về miễn phí, không tải lên, không đăng ký.",
+      "privH2": "Ảnh của tôi có bị tải lên không?",
+      "privP": "Không — tệp PDF được ghép trong trình duyệt của bạn bằng pdf-lib; ảnh của bạn không bao giờ rời khỏi thiết bị."
+    },
+    "rotate-pdf": {
+      "title": "Xoay PDF",
+      "desc": "Xoay mọi trang của tệp PDF rồi lưu lại — ngay trong trình duyệt, không cần tải lên.",
+      "metaTitle": "Xoay PDF — Miễn phí & Riêng tư",
+      "metaDesc": "Xoay các trang PDF 90, 180 hoặc 270 độ rồi lưu lại, miễn phí và ngay trong trình duyệt. Không tải lên, không đăng ký, không hình mờ.",
+      "sub": "Xoay mọi trang của tệp PDF rồi lưu hướng mới — ngay trong trình duyệt, không có gì được tải lên.",
+      "howH2": "Cách xoay tệp PDF",
+      "howP": "Thả một tệp PDF vào, chọn mức xoay — 90° sang phải, 180° hoặc 90° sang trái — và cutbg sẽ xoay mọi trang rồi lưu lại vào tệp ngay trên thiết bị của bạn. Tải về miễn phí, không tải lên, không cần đăng ký.",
+      "privH2": "PDF của tôi có bị tải lên không?",
+      "privP": "Không — việc xoay chạy ngay trong trình duyệt bằng pdf-lib; tệp không bao giờ rời khỏi thiết bị của bạn."
+    },
+    "sign-pdf": {
+      "title": "Ký PDF",
+      "desc": "Vẽ chữ ký của bạn và đặt nó lên tệp PDF — riêng tư, ngay trong trình duyệt.",
+      "metaTitle": "Ký PDF — Miễn phí & Riêng tư",
+      "metaDesc": "Vẽ chữ ký của bạn và đặt lên bất kỳ tệp PDF nào miễn phí, ngay trong trình duyệt. Không có gì được tải lên — lý tưởng cho hợp đồng và thỏa thuận. Không cần đăng ký.",
+      "sub": "Vẽ chữ ký của bạn và thả lên tệp PDF — riêng tư, ngay trong trình duyệt, không có gì được tải lên.",
+      "howH2": "Cách ký một tệp PDF",
+      "howP": "Thả một tệp PDF vào, vẽ chữ ký trong ô bằng chuột hoặc ngón tay, rồi chọn trang và góc để đặt nó. cutbg sẽ đóng chữ ký lên tài liệu ngay trên thiết bị của bạn. Tải tệp PDF đã ký về miễn phí, không tải lên.",
+      "privH2": "Tài liệu của tôi có bị tải lên không?",
+      "privP": "Không — chữ ký và tệp PDF của bạn được ghép lại ngay trong trình duyệt; tệp không bao giờ rời khỏi thiết bị của bạn, điều này quan trọng với hợp đồng và thỏa thuận."
+    },
+    "compress-pdf": {
+      "title": "Nén PDF",
+      "desc": "Thu nhỏ các file PDF được quét và nhiều hình ảnh — ngay trong trình duyệt, không tải lên bất cứ đâu.",
+      "metaTitle": "Nén PDF — Miễn phí & Riêng tư",
+      "metaDesc": "Nén miễn phí các file PDF được quét và nhiều hình ảnh, ngay trong trình duyệt. Chọn mức độ nén, không cần tải lên, không cần đăng ký, không có hình mờ.",
+      "sub": "Thu nhỏ file PDF được quét hoặc nhiều hình ảnh — chọn mức độ nén, tất cả ngay trong trình duyệt.",
+      "howH2": "Cách nén một file PDF",
+      "howP": "Thả một file PDF vào và chọn mức độ nén. cutbg dựng lại từng trang thành ảnh đã nén ngay trên thiết bị của bạn, giúp thu nhỏ đáng kể các file PDF được quét và nhiều ảnh. Nếu một file đã gọn (dạng văn bản), cutbg sẽ báo cho bạn thay vì làm nó lớn hơn. Tải về miễn phí, không tải lên.",
+      "privH2": "File PDF của tôi có bị tải lên không?",
+      "privP": "Không — việc nén chạy hoàn toàn trong trình duyệt của bạn với pdf.js và pdf-lib; file không bao giờ rời khỏi thiết bị của bạn."
+    },
+    "instagram-grid": {
+      "title": "Trình tạo lưới Instagram",
+      "desc": "Chia một tấm ảnh thành lưới 3×3 cho bảng tin ghép hình Instagram — ngay trong trình duyệt của bạn.",
+      "metaTitle": "Trình tạo lưới Instagram — Miễn phí & Riêng tư",
+      "metaDesc": "Chia một tấm ảnh thành lưới 3×3 (hoặc kích thước bất kỳ) cho bảng tin ghép hình Instagram, miễn phí và ngay trong trình duyệt của bạn. Không tải lên, không đăng ký, không hình mờ.",
+      "sub": "Cắt một tấm ảnh thành lưới cho bảng tin ghép hình Instagram — chọn kích thước, ngay trong trình duyệt của bạn.",
+      "howH2": "Cách tạo một lưới Instagram",
+      "howP": "Thả một tấm ảnh, chọn số hàng và số cột (mặc định là 3×3) và cutbg sẽ cắt nó thành các ô ngay trên thiết bị của bạn, trả về dưới dạng một tệp zip. Đăng chúng lên Instagram từ ô cuối cùng đến ô đầu tiên để lưới ghép khớp với nhau. Miễn phí, không tải lên.",
+      "privH2": "Ảnh của tôi có bị tải lên không?",
+      "privP": "Không — ảnh được cắt trên một canvas ngay trong trình duyệt của bạn; nó không bao giờ rời khỏi thiết bị."
+    },
+    "exif-viewer": {
+      "title": "Trình xem EXIF",
+      "desc": "Xem dữ liệu máy ảnh, ngày tháng và GPS ẩn trong một tấm ảnh — không có gì được tải lên.",
+      "metaTitle": "Trình xem EXIF — Xem dữ liệu ẩn của một tấm ảnh",
+      "metaDesc": "Xem siêu dữ liệu EXIF trong một tấm ảnh — máy ảnh, ống kính, ngày tháng, độ phơi sáng và vị trí GPS — miễn phí và ngay trong trình duyệt của bạn. Không có gì được tải lên.",
+      "sub": "Xem máy ảnh, ngày tháng, thông số và vị trí GPS ẩn bên trong một tấm ảnh — ngay trong trình duyệt của bạn.",
+      "howH2": "Cách xem dữ liệu EXIF của một tấm ảnh",
+      "howP": "Thả một tấm ảnh và cutbg sẽ đọc siêu dữ liệu EXIF của nó ngay trên thiết bị của bạn — máy ảnh và ống kính, ngày chụp, độ phơi sáng, phần mềm và bất kỳ vị trí GPS nào, cùng với kích thước ảnh. Không có gì được tải lên, điều này rất quan trọng khi tấm ảnh chứa vị trí của bạn.",
+      "privH2": "Ảnh của tôi có bị tải lên không?",
+      "privP": "Không — siêu dữ liệu được đọc ngay trong trình duyệt của bạn; ảnh không bao giờ rời khỏi thiết bị."
+    },
+    "qr-code-generator": {
+      "title": "Tạo mã QR",
+      "desc": "Tạo mã QR cho liên kết, văn bản, Wi-Fi, danh thiếp liên hệ, email hoặc SMS — mã tĩnh, không bao giờ hết hạn.",
+      "metaTitle": "Tạo mã QR — Mã tĩnh, không hết hạn, không cần đăng ký",
+      "metaDesc": "Tạo mã QR cho liên kết, văn bản, Wi-Fi, vCard, email, SMS. Mã tĩnh không hết hạn, đổi màu, thêm logo, PNG, SVG. Không quảng cáo, không đăng ký, tạo trong trình duyệt.",
+      "sub": "Liên kết, văn bản, Wi-Fi, danh thiếp liên hệ, email và SMS. Mã là mã tĩnh — không bao giờ hết hạn và không đi qua máy chủ của ai cả.",
+      "howH2": "Cách tạo mã QR",
+      "howP": "Chọn việc mã cần làm, điền vào các ô và xem bản xem trước cập nhật ngay khi bạn gõ. Chỉnh màu, lề và mức sửa lỗi, thêm logo nếu muốn, rồi tải về PNG để dùng trên màn hình hoặc SVG để in.",
+      "privH2": "Dữ liệu của tôi có bị gửi đi đâu không?",
+      "privP": "Không. Mã được tạo ngay trong trình duyệt của bạn — mật khẩu Wi-Fi, thông tin liên hệ và liên kết không bao giờ rời khỏi thiết bị, và không có tài khoản hay liên kết theo dõi nào ở giữa."
+    }
+  },
+  "faq": {
+    "delete-pdf-pages": [
+      { "q": "Làm sao để chọn những trang cần xóa?", "a": "Nhập số trang hoặc khoảng trang cần xóa, ví dụ 2,5-7. cutbg giữ lại mọi trang khác và dựng lại PDF mà không có những trang bạn đã liệt kê." },
+      { "q": "Tôi có thể xóa các trang ở giữa không?", "a": "Có — mọi trang bạn liệt kê đều bị xóa và các trang còn lại được dồn lại theo thứ tự, nên trang 8 nối tiếp trang 4 mà không có khoảng trống." },
+      { "q": "PDF của tôi có được tải lên không?", "a": "Không — các trang được xóa ngay trong trình duyệt của bạn bằng pdf-lib; tệp không bao giờ rời khỏi thiết bị của bạn." }
+    ],
+    "add-page-numbers": [
+      { "q": "Số trang được đặt ở đâu?", "a": "Ở bất cứ nơi nào bạn chọn — một trong sáu góc hoặc chính giữa, phía trên hoặc phía dưới. Bạn cũng có thể bắt đầu đếm từ bất kỳ số nào và hiển thị tổng số như 1 / 12." },
+      { "q": "Số trang có còn khi tôi chia sẻ PDF không?", "a": "Có — số trang được vẽ vào chính tệp PDF, nên chúng xuất hiện trong mọi trình xem và in ra đúng." },
+      { "q": "PDF của tôi có được tải lên không?", "a": "Không — việc đánh số chạy ngay trong trình duyệt của bạn bằng pdf-lib; tệp không bao giờ rời khỏi thiết bị của bạn." }
+    ],
+    "pdf-to-jpg": [
+      {
+        "q": "Nó có chuyển mọi trang không?",
+        "a": "Có — mỗi trang của tệp PDF sẽ trở thành một ảnh riêng. Một trang cho bạn một tệp duy nhất; nhiều trang được trả lại cùng nhau trong một tệp zip."
+      },
+      {
+        "q": "JPG hay PNG, và chất lượng thế nào?",
+        "a": "Chọn một trong hai định dạng và một mức chất lượng. JPG nhỏ hơn và tốt nhất cho bản quét và ảnh chụp; PNG không mất dữ liệu và giữ cho chữ sắc nét. Chất lượng cao hơn sẽ kết xuất mỗi trang ở kích thước lớn hơn."
+      },
+      {
+        "q": "Các tệp PDF của tôi có bị tải lên không?",
+        "a": "Không — các trang được kết xuất trên một canvas ngay trong trình duyệt của bạn bằng pdf.js; tệp không bao giờ rời khỏi thiết bị."
+      }
+    ],
+    "watermark-image": [
+      {
+        "q": "Tôi có thể đóng hình mờ cho nhiều tấm ảnh cùng lúc không?",
+        "a": "Có — thả cả một loạt, cài đặt hình mờ một lần, và cutbg sẽ áp dụng cùng một văn bản cho mọi tấm ảnh rồi trả lại cho bạn dưới dạng một tệp zip duy nhất."
+      },
+      {
+        "q": "Tôi có thể làm cho hình mờ lặp lại khắp toàn bộ ảnh không?",
+        "a": "Có — bật Lặp lát và văn bản sẽ được đóng dấu theo đường chéo khắp toàn bộ tấm ảnh, khiến nó khó bị cắt bỏ hơn nhiều so với một dấu ở một góc."
+      },
+      {
+        "q": "Ảnh của tôi có bị tải lên không?",
+        "a": "Không — hình mờ được vẽ trên một canvas ngay trong trình duyệt của bạn; ảnh của bạn không bao giờ rời khỏi thiết bị."
+      }
+    ],
+    "merge-pdf": [
+      {
+        "q": "Các tệp PDF được kết hợp theo thứ tự nào?",
+        "a": "Theo thứ tự chúng được liệt kê sau khi bạn thêm vào — danh sách hiển thị chính xác trình tự, từ trên xuống dưới, mà tệp đã gộp sẽ tuân theo."
+      },
+      {
+        "q": "Có giới hạn số lượng PDF tôi có thể gộp không?",
+        "a": "Không có giới hạn cố định — gộp bao nhiêu tùy thích. Vì mọi thứ đều chạy trong trình duyệt của bạn, các tệp rất lớn chỉ bị giới hạn bởi bộ nhớ thiết bị của bạn."
+      },
+      {
+        "q": "Các tệp PDF của tôi có bị tải lên không?",
+        "a": "Không — việc gộp diễn ra hoàn toàn trong trình duyệt của bạn bằng pdf-lib; tệp của bạn không bao giờ rời khỏi thiết bị."
+      }
+    ],
+    "split-pdf": [
+      {
+        "q": "Tôi có thể lấy ra chỉ vài trang không?",
+        "a": "Có — chọn Trích xuất trang và nhập một khoảng như 1-3,5 để nhận đúng những trang đó thành một tệp PDF mới duy nhất."
+      },
+      {
+        "q": "Làm thế nào để lấy mỗi trang thành một tệp riêng?",
+        "a": "Chọn Từng trang riêng lẻ và cutbg lưu mỗi trang thành một tệp PDF riêng, được trả lại cùng nhau trong một tệp zip duy nhất."
+      },
+      {
+        "q": "Các tệp PDF của tôi có bị tải lên không?",
+        "a": "Không — việc tách chạy hoàn toàn trong trình duyệt của bạn; tệp không bao giờ rời khỏi thiết bị."
+      }
+    ],
+    "pdf-to-png": [
+      {
+        "q": "Vì sao nên chọn PNG thay vì JPG?",
+        "a": "PNG không mất dữ liệu, nên chữ và các đường nét sắc nét vẫn giữ được độ sắc mà không có nhiễu do nén — lý tưởng cho tài liệu, biểu đồ và ảnh chụp màn hình. JPG nhỏ hơn nhưng mềm hơn, phù hợp hơn cho các bản quét nhiều ảnh."
+      },
+      {
+        "q": "Có phải mỗi trang trở thành một ảnh PNG riêng không?",
+        "a": "Có — mỗi trang được kết xuất thành một ảnh PNG riêng. Một trang được tải xuống trực tiếp; nhiều trang được trả lại cùng nhau trong một tệp zip."
+      },
+      {
+        "q": "Các tệp PDF của tôi có bị tải lên không?",
+        "a": "Không — các trang được kết xuất trên một canvas ngay trong trình duyệt của bạn bằng pdf.js; tệp không bao giờ rời khỏi thiết bị."
+      }
+    ],
+    "jpg-to-pdf": [
+      {
+        "q": "Tôi có thể gộp nhiều ảnh JPG thành một tệp PDF không?",
+        "a": "Có — thả nhiều ảnh JPG hoặc PNG và cutbg đặt mỗi ảnh vào trang riêng của nó trong một tệp PDF duy nhất, theo thứ tự bạn đã thêm vào."
+      },
+      {
+        "q": "Nó có làm giảm chất lượng ảnh không?",
+        "a": "Không — các ảnh JPG được nhúng vào tệp PDF nguyên trạng, không nén lại, nên các trang trông y hệt như ảnh gốc của bạn."
+      },
+      {
+        "q": "Ảnh của tôi có bị tải lên không?",
+        "a": "Không — tệp PDF được ghép trong trình duyệt của bạn bằng pdf-lib; ảnh của bạn không bao giờ rời khỏi thiết bị."
+      }
+    ],
+    "rotate-pdf": [
+      {
+        "q": "Nó có xoay mọi trang không?",
+        "a": "Có — mức xoay đã chọn được áp dụng cho tất cả các trang cùng lúc, cộng thêm vào bất kỳ góc xoay nào chúng đã có, rồi lưu lại vào tệp PDF."
+      },
+      {
+        "q": "Góc xoay có giữ nguyên khi tôi mở lại tệp không?",
+        "a": "Có — hướng mới được ghi vào chính tệp PDF, nên nó vẫn xoay như vậy trong mọi trình xem."
+      },
+      {
+        "q": "PDF của tôi có bị tải lên không?",
+        "a": "Không — việc xoay chạy ngay trong trình duyệt bằng pdf-lib; tệp không bao giờ rời khỏi thiết bị của bạn."
+      }
+    ],
+    "sign-pdf": [
+      {
+        "q": "Làm sao để thêm chữ ký của tôi?",
+        "a": "Vẽ nó bằng chuột hoặc ngón tay trong ô chữ ký, rồi chọn trang và góc để đặt lên. cutbg sẽ đóng nó lên tệp PDF cho bạn."
+      },
+      {
+        "q": "Đây có phải chữ ký điện tử có giá trị pháp lý không?",
+        "a": "Nó đặt một chữ ký vẽ tay nhìn thấy được, phù hợp với hầu hết tài liệu hằng ngày. Nó không thêm chứng thư số mã hóa, nên với việc ký có quy định pháp lý hãy dùng dịch vụ dựa trên chứng thư."
+      },
+      {
+        "q": "Tài liệu của tôi có bị tải lên không?",
+        "a": "Không — chữ ký và tệp PDF của bạn được ghép lại ngay trong trình duyệt; tệp không bao giờ rời khỏi thiết bị của bạn, điều này quan trọng với hợp đồng và thỏa thuận."
+      }
+    ],
+    "compress-pdf": [
+      {
+        "q": "Loại PDF nào được thu nhỏ hiệu quả nhất?",
+        "a": "Các tài liệu được quét và file PDF nhiều hình ảnh, nơi các trang về cơ bản là hình ảnh. Nó dựng lại từng trang thành ảnh đã nén, nên những file đó có thể giảm dung lượng rất nhiều."
+      },
+      {
+        "q": "Nó có thu nhỏ file PDF chỉ có văn bản không?",
+        "a": "Thường là không — các file PDF văn bản vốn đã gọn. Nếu việc nén không làm file nhỏ hơn, cutbg sẽ báo cho bạn thay vì trả lại một file lớn hơn. Hãy chọn mức mạnh hơn để tiết kiệm nhiều hơn với các file PDF hình ảnh."
+      },
+      {
+        "q": "File PDF của tôi có bị tải lên không?",
+        "a": "Không — việc nén chạy hoàn toàn trong trình duyệt của bạn với pdf.js và pdf-lib; file không bao giờ rời khỏi thiết bị của bạn."
+      }
+    ],
+    "instagram-grid": [
+      { "q": "Làm sao để đăng các ô sao cho chúng ghép khớp nhau?", "a": "Tải chúng lên Instagram theo thứ tự ngược lại — ô cuối cùng (dưới cùng bên phải) trước, ô đầu tiên (trên cùng bên trái) sau cùng — để lưới dựng lại đúng trong bảng tin của bạn." },
+      { "q": "Tôi có thể tạo các kích thước lưới khác không?", "a": "Có — đặt số hàng và số cột bất kỳ, không chỉ 3×3. Bật Cắt cho vừa để mọi ô có cùng kích thước." },
+      { "q": "Ảnh của tôi có bị tải lên không?", "a": "Không — ảnh được cắt trên một canvas ngay trong trình duyệt của bạn; nó không bao giờ rời khỏi thiết bị." }
+    ],
+    "exif-viewer": [
+      { "q": "Nó hiển thị những gì?", "a": "Siêu dữ liệu ẩn trong một tấm ảnh — máy ảnh và ống kính, ngày chụp, thông số phơi sáng, phần mềm và bất kỳ vị trí GPS nào, cùng với kích thước ảnh." },
+      { "q": "Tôi có thể xem một tấm ảnh được chụp ở đâu không?", "a": "Nếu tấm ảnh chứa dữ liệu GPS thì có — tọa độ được hiển thị kèm một liên kết để xem trên bản đồ. Nhiều tấm ảnh có sẵn dữ liệu vị trí này mà bạn không hề nhận ra." },
+      { "q": "Ảnh của tôi có bị tải lên không?", "a": "Không — siêu dữ liệu được đọc ngay trong trình duyệt của bạn; ảnh không bao giờ rời khỏi thiết bị, điều này rất quan trọng khi nó có thể chứa vị trí của bạn." }
+    ],
+    "remove-background": [
+      { "q": "Công cụ xóa nền có thật sự miễn phí không?", "a": "Có — không giới hạn, giữ nguyên độ phân giải, không watermark và không cần đăng ký. Công cụ chạy trong trình duyệt của bạn nên không có gì phải trả tiền." },
+      { "q": "Ảnh của tôi có bị tải lên máy chủ không?", "a": "Không. Mạng nơ-ron chạy cục bộ trong trình duyệt của bạn qua WebAssembly, nên ảnh không bao giờ rời khỏi thiết bị." },
+      { "q": "Hỗ trợ những định dạng ảnh nào?", "a": "Đầu vào là JPG, PNG và WebP. Kết quả luôn là ảnh PNG trong suốt mà bạn có thể đặt lên bất kỳ nền nào." }
+    ],
+    "compress-image": [
+      { "q": "Ảnh của tôi có thể nhỏ đi bao nhiêu?", "a": "Thường nhỏ hơn 40–80% mà không giảm chất lượng thấy được. Kéo thanh chất lượng để cân bằng giữa dung lượng và độ nét." },
+      { "q": "Có hỗ trợ JPG, PNG và WebP không?", "a": "Có, cả ba. Thanh chất lượng ảnh hưởng nhiều nhất đến JPG và WebP; PNG giảm dung lượng chủ yếu nhờ thu nhỏ kích thước." },
+      { "q": "Việc nén có riêng tư không?", "a": "Có — quá trình chạy trong trình duyệt bằng web worker, nên tệp của bạn không bao giờ bị tải lên." }
+    ],
+    "heic-to-jpg": [
+      { "q": "Vì sao tệp HEIC của tôi không mở được?", "a": "HEIC là định dạng ảnh mặc định của Apple và nhiều ứng dụng cũng như Windows không đọc được. Chuyển sang JPG giúp ảnh dùng được ở mọi nơi." },
+      { "q": "Tôi có thể chuyển HEIC sang PNG không?", "a": "Có — chọn JPG hoặc PNG làm định dạng đầu ra." },
+      { "q": "Ảnh của tôi có bị tải lên đâu không?", "a": "Không. Việc giải mã và chuyển đổi diễn ra hoàn toàn trong trình duyệt; tệp không bao giờ rời khỏi thiết bị của bạn." }
+    ],
+    "convert-image": [
+      { "q": "Tôi có thể chuyển đổi giữa những định dạng nào?", "a": "PNG, JPG và WebP. WebP cho tệp nhỏ nhất, PNG giữ được nền trong suốt, còn JPG dùng được ở mọi nơi." },
+      { "q": "Có giới hạn dung lượng tệp không?", "a": "Không có giới hạn cố định — xử lý diễn ra cục bộ, chỉ bị giới hạn bởi bộ nhớ của thiết bị." },
+      { "q": "Ảnh của tôi có bị tải lên không?", "a": "Không — việc chuyển đổi chạy trên canvas trong trình duyệt của bạn." }
+    ],
+    "resize-image": [
+      { "q": "Tôi có thể giữ nguyên tỷ lệ khung hình không?", "a": "Có — để bật “khóa tỷ lệ” và chiều còn lại sẽ tự cập nhật để ảnh không bị kéo giãn." },
+      { "q": "Công cụ xuất ra định dạng nào?", "a": "JPG và PNG. Ảnh đầu ra giữ nguyên định dạng gốc của bạn." },
+      { "q": "Việc đổi kích thước có diễn ra trên máy chủ của bạn không?", "a": "Không — nó chạy trên canvas trong trình duyệt, nên ảnh không bao giờ rời khỏi thiết bị của bạn." }
+    ],
+    "remove-metadata": [
+      { "q": "Những siêu dữ liệu nào bị xóa?", "a": "Dữ liệu EXIF — gồm vị trí GPS, kiểu máy ảnh và dấu thời gian — mọi thứ mà điện thoại hoặc máy ảnh nhúng vào." },
+      { "q": "Vì sao nên xóa siêu dữ liệu của ảnh?", "a": "Để bảo vệ vị trí và quyền riêng tư trước khi đăng ảnh công khai; ảnh được chia sẻ thường vẫn chứa tọa độ GPS chính xác." },
+      { "q": "Công cụ này có thật sự riêng tư không?", "a": "Có — khác với các công cụ tải tệp của bạn lên, nó mã hóa lại ảnh cục bộ trong trình duyệt và xóa siêu dữ liệu ngay tại đó." }
+    ],
+    "favicon-generator": [
+      { "q": "Công cụ tạo ra những kích thước nào?", "a": "Favicon 16, 32 và 48px, biểu tượng Apple touch 180px, cùng biểu tượng 192 và 512px cho Android và PWA." },
+      { "q": "Tôi tải về những gì?", "a": "Một tệp zip duy nhất chứa mọi kích thước PNG, tệp site.webmanifest sẵn dùng và các thẻ HTML chính xác để dán vào phần head của trang." },
+      { "q": "Logo của tôi có bị tải lên không?", "a": "Không — mọi kích thước đều được tạo cục bộ trong trình duyệt của bạn." }
+    ],
+    "image-to-pdf": [
+      { "q": "Tôi có thể gộp nhiều ảnh thành một PDF không?", "a": "Có — thả nhiều ảnh JPG hoặc PNG và cutbg đặt mỗi ảnh vào một trang riêng trong cùng một PDF, theo thứ tự bạn đã thêm." },
+      { "q": "Hỗ trợ những định dạng ảnh nào?", "a": "JPG và PNG được nhúng trực tiếp; các định dạng khác được tự động chuyển đổi trước khi thêm vào." },
+      { "q": "Ảnh của tôi có bị tải lên không?", "a": "Không — PDF được tạo hoàn toàn trong trình duyệt; không có gì rời khỏi thiết bị của bạn." }
+    ],
+    "crop-image": [
+      { "q": "Tôi có thể cắt theo một tỷ lệ cụ thể không?", "a": "Có — chọn một tỷ lệ có sẵn như 1:1, 4:3, 3:2 hoặc 16:9, hoặc để chế độ Tự do để kéo bất kỳ hình chữ nhật nào bạn muốn." },
+      { "q": "Cắt ảnh có làm giảm chất lượng không?", "a": "Không — các điểm ảnh gốc bên trong vùng chọn được giữ nguyên ở độ phân giải đầy đủ; chỉ phần bên ngoài khung bị loại bỏ." },
+      { "q": "Ảnh của tôi có bị tải lên không?", "a": "Không — việc cắt chạy trên canvas trong trình duyệt; ảnh không bao giờ rời khỏi thiết bị của bạn." }
+    ],
+    "rotate-image": [
+      { "q": "Tôi có thể xoay theo góc bất kỳ không?", "a": "Bạn có thể xoay theo từng bước 90° (trái hoặc phải) và lật ngang hoặc dọc — những cách sửa phổ biến nhất cho ảnh điện thoại bị nghiêng." },
+      { "q": "Xoay ảnh có làm giảm chất lượng không?", "a": "Xoay 90° và lật ảnh không làm mất điểm ảnh nào; khi lưu lại JPG, công cụ dùng chất lượng cao nên không thấy khác biệt." },
+      { "q": "Ảnh của tôi có bị tải lên không?", "a": "Không — mọi thứ chạy trên canvas trong trình duyệt; ảnh không bao giờ rời khỏi thiết bị của bạn." }
+    ],
+    "color-picker": [
+      { "q": "Tôi nhận được những định dạng màu nào?", "a": "Cả mã HEX (như #3ba55d) và giá trị RGB cho mỗi điểm ảnh bạn nhấp vào, sẵn sàng để dán vào CSS hoặc công cụ thiết kế." },
+      { "q": "Tôi có thể chọn nhiều màu không?", "a": "Có — mỗi màu bạn nhấp vào được lưu thành một ô màu, nên bạn có thể tạo một bảng màu nhỏ từ một ảnh." },
+      { "q": "Ảnh của tôi có bị tải lên không?", "a": "Không — công cụ đọc điểm ảnh từ canvas trong trình duyệt; ảnh không bao giờ rời khỏi thiết bị của bạn." }
+    ],
+    "image-to-base64": [
+      { "q": "Data URI Base64 là gì?", "a": "Là dạng mã hóa văn bản của ảnh mà bạn có thể dán trực tiếp vào CSS hoặc HTML, để ảnh tải lên mà không cần tệp hay yêu cầu riêng." },
+      { "q": "Tôi có thể mã hóa những định dạng nào?", "a": "Bất kỳ ảnh nào trình duyệt đọc được — PNG, JPG, WebP, GIF, SVG và nhiều hơn nữa. Data URI giữ nguyên định dạng gốc." },
+      { "q": "Ảnh của tôi có bị tải lên không?", "a": "Không — tệp được đọc và mã hóa cục bộ trong trình duyệt; nó không bao giờ rời khỏi thiết bị của bạn." }
+    ],
+    "circle-crop": [
+      { "q": "Hình tròn có nền trong suốt không?", "a": "Có — vùng bên ngoài hình tròn hoàn toàn trong suốt, nên ảnh PNG đặt gọn lên bất kỳ màu nền hay khung ảnh đại diện nào." },
+      { "q": "Công cụ này dùng để làm gì?", "a": "Ảnh hồ sơ, ảnh đại diện, logo tròn và sticker — bất cứ nơi nào bạn cần ảnh hình tròn." },
+      { "q": "Ảnh của tôi có bị tải lên không?", "a": "Không — việc cắt chạy trên canvas trong trình duyệt; ảnh không bao giờ rời khỏi thiết bị của bạn." }
+    ],
+    "pixelate-image": [
+      { "q": "Tôi có thể làm mờ hoặc làm vỡ hạt chỉ một vùng không?", "a": "Có — kéo một khung lên đúng vùng bạn muốn che (khuôn mặt, biển số hay chi tiết) và chỉ vùng đó bị làm mờ hoặc làm vỡ hạt." },
+      { "q": "Phần bị che có thật sự biến mất không?", "a": "Làm mờ và làm vỡ hạt ghi đè các điểm ảnh trong vùng đã chọn, nên chi tiết gốc không thể khôi phục từ ảnh đã xuất." },
+      { "q": "Ảnh của tôi có bị tải lên không?", "a": "Không — mọi thứ chạy trên canvas trong trình duyệt; ảnh không bao giờ rời khỏi thiết bị của bạn." }
+    ],
+    "qr-code-generator": [
+      {
+        "q": "Các mã QR này có hết hạn không?",
+        "a": "Không. Đây là mã tĩnh: liên kết hoặc văn bản được ghi thẳng vào mã, không phải vào một liên kết rút gọn trên máy chủ của ai đó. Mã còn dùng được chừng nào thứ nó trỏ đến còn tồn tại."
+      },
+      {
+        "q": "Tôi có thể đổi nơi mã trỏ đến sau khi đã in không?",
+        "a": "Không — muốn vậy cần mã động, loại mã chuyển hướng qua một dịch vụ mà bạn phải phụ thuộc vào. Với mã tĩnh, nếu liên kết thay đổi thì bạn tạo mã mới, nên hãy quét thử trước khi in số lượng lớn."
+      },
+      {
+        "q": "Logo có làm mã không quét được không?",
+        "a": "Khi có logo, mức sửa lỗi được đặt ở H, chịu được khoảng 30% mã bị che; logo chiếm 20% chiều rộng của mã. Giữ màu tối trên nền sáng và quét thử bản in trước."
+      }
+    ]
+  },
+  "presetCompress": {
+    "metaTitle": "Nén ảnh dưới {size} online — Miễn phí, không tải lên",
+    "metaDesc": "Nén ảnh JPG, PNG, WebP xuống dưới {size} — {use}. Miễn phí, ngay trong trình duyệt: không tải lên, không hình mờ.",
+    "h1": "Nén ảnh dưới {size}",
+    "sub": "Giảm bất kỳ ảnh JPG hoặc PNG nào xuống còn khoảng {size} — ngay lập tức, ngay trong trình duyệt. Không có gì được tải lên.",
+    "howH2": "Cách nén một ảnh về {size}",
+    "howP": "Thả một hoặc nhiều ảnh và cutbg nén lại từng tấm trên thiết bị của bạn cho đến khi gần với {size}, giữ lại nhiều chất lượng nhất có thể. Tải chúng về miễn phí — không hình mờ, không đăng ký.",
+    "privH2": "Tệp của tôi có bị tải lên không?",
+    "privP": "Không — việc nén chạy hoàn toàn trong trình duyệt của bạn; ảnh của bạn không bao giờ rời khỏi thiết bị.",
+    "faq1q": "Nén về {size} có miễn phí không?",
+    "faq1a": "Có — không giới hạn, không hình mờ và không đăng ký. Nó chạy ngay trong trình duyệt của bạn, nên chẳng có gì phải trả tiền.",
+    "faq2q": "Ảnh có đúng bằng {size} không?",
+    "faq2a": "cutbg cố gắng đưa về gần {size} nhất có thể mà không phá hỏng chất lượng. Tệp cuối cùng sẽ nằm ở mức mục tiêu hoặc ngay dưới đó một chút.",
+    "faq3q": "Các bạn có tải ảnh của tôi lên không?",
+    "faq3a": "Không. Mọi thứ diễn ra ngay trên thiết bị của bạn; tệp của bạn không bao giờ được gửi tới máy chủ.",
+    "related": "Các mức dung lượng mục tiêu khác",
+    "target": "Dung lượng mục tiêu",
+    "result": "Đã nén về",
+    "unitKB": "KB",
+    "unitMB": "MB"
+  },
+  "presetResize": {
+    "metaTitle": "Thay đổi kích thước ảnh về {dims} ({name}) — Miễn phí & Riêng tư",
+    "metaDesc": "Đổi kích thước ảnh về đúng {dims} px cho {name}: lấp đầy (cắt) hoặc vừa khung (không cắt). Miễn phí, trong trình duyệt, không tải lên.",
+    "h1": "Thay đổi kích thước ảnh về {dims} ({name})",
+    "sub": "Thay đổi kích thước bất kỳ ảnh nào về {dims} px cho {name} — ngay lập tức, ngay trong trình duyệt. Không có gì được tải lên.",
+    "howH2": "Cách thay đổi kích thước một ảnh về {dims}",
+    "howP": "Thả một tấm ảnh và cutbg co giãn nó về {dims} px trên thiết bị của bạn. Chọn Lấp đầy để cắt về đúng kích thước, hoặc Vừa khít để giữ nguyên toàn bộ ảnh có kèm phần đệm. Tải về miễn phí — không hình mờ.",
+    "privH2": "Tệp của tôi có bị tải lên không?",
+    "privP": "Không — việc thay đổi kích thước chạy hoàn toàn trong trình duyệt của bạn trên một canvas; ảnh của bạn không bao giờ rời khỏi thiết bị.",
+    "faq1q": "Thay đổi kích thước về {dims} có miễn phí không?",
+    "faq1a": "Có — không giới hạn, không hình mờ và không đăng ký. Nó chạy ngay trong trình duyệt của bạn.",
+    "faq2q": "Lấp đầy hay Vừa khít — khác nhau ở chỗ nào?",
+    "faq2a": "Lấp đầy co giãn và cắt theo tâm về đúng {dims} px. Vừa khít co giãn toàn bộ ảnh để lọt vừa trong {dims} px và đệm phần còn lại, nên không có gì bị cắt mất.",
+    "faq3q": "Các bạn có tải ảnh của tôi lên không?",
+    "faq3a": "Không. Mọi thứ diễn ra ngay trên thiết bị của bạn; tệp của bạn không bao giờ được gửi tới máy chủ.",
+    "related": "Các kích thước khác",
+    "fill": "Lấp đầy (cắt)",
+    "fit": "Vừa khít (không cắt)",
+    "photoMetaTitle": "Cắt ảnh thẻ {phys} online — {dims} px",
+    "photoMetaDesc": "Tạo ảnh thẻ {phys} ở 300 DPI ({dims} px) cho giấy tờ, visa và hồ sơ đăng ký. Miễn phí, ngay trong trình duyệt: không tải lên, không hình mờ.",
+    "photoName": "ảnh thẻ {phys}",
+    "unitCm": "cm",
+    "unitMm": "mm",
+    "underLimit": "JPEG dưới {size} — vừa giới hạn của biểu mẫu"
+  },
+  "blog": {
+    "title": "Blog",
+    "sub": "Hướng dẫn và mẹo chỉnh sửa ảnh ngay trong trình duyệt của bạn — miễn phí và riêng tư.",
+    "metaTitle": "Blog — Mẹo & Hướng dẫn chỉnh ảnh miễn phí",
+    "metaDesc": "Hướng dẫn và mẹo về xóa nền, nén, chuyển đổi và chỉnh sửa ảnh — miễn phí, riêng tư, ngay trong trình duyệt của bạn.",
+    "ctaSub": "Chạy ngay trong trình duyệt: miễn phí, không tải lên, không hình mờ.",
+    "ctaButton": "Mở công cụ"
+  },
+  "presetNotes": {
+    "10kb": "10 KB nhẹ như lông hồng — hợp với chữ ký email, favicon và ảnh đại diện diễn đàn nơi từng kilobyte đều quý. cutbg thu nhỏ tệp đến mức này mà vẫn giữ độ sắc nét tối đa mà định dạng cho phép.",
+    "20kb": "20 KB phù hợp với ảnh thu nhỏ, biểu tượng và chân trang email cần phải thật gọn nhẹ. Đủ nhỏ để tải ngay lập tức mà vẫn ổn cho đồ họa đơn giản.",
+    "100kb": "100 KB là giới hạn tải lên thường gặp trên diễn đàn, webmail cũ và nhiều cổng dịch vụ công hay cổng nộp hồ sơ xin việc. Đủ chỗ cho một tấm ảnh chất lượng khá mà không vượt giới hạn.",
+    "250kb": "250 KB phù hợp với hầu hết quy định tải lên của hệ thống quản lý nội dung và sàn thương mại điện tử trong khi vẫn giữ được chi tiết nhìn thấy được.",
+    "1mb": "1 MB là giới hạn tệp đính kèm hoặc tải lên biểu mẫu điển hình và để lại rất nhiều chỗ cho chi tiết, nên hầu như không mất chất lượng.",
+    "2mb": "2 MB là mức trần thường gặp cho tải lên biểu mẫu, đơn từ và cổng nộp tài liệu, thoải mái chứa được ảnh độ phân giải cao.",
+    "5mb": "5 MB bao trọn hầu hết giới hạn tệp đính kèm email và tải lên ảnh độ phân giải cao, nên bạn hiếm khi phải hy sinh chất lượng nhìn thấy được.",
+    "instagram-post": "1080×1080 là bài đăng vuông kinh điển trên bảng tin Instagram — kích thước an toàn nhất, luôn trông đẹp trong lưới ảnh.",
+    "instagram-story": "1080×1920 là kích thước toàn màn hình 9:16 cho Story trên Instagram và Facebook cũng như ảnh bìa Reels.",
+    "1920x1080": "1920×1080 là Full HD (1080p) — chuẩn cho hình nền, nền slide và khung hình video.",
+    "512x512": "512×512 là kích thước biểu tượng và ảnh đại diện tiêu chuẩn, đồng thời là kích thước đầu vào phổ biến cho các mô hình ảnh AI.",
+    "linkedin-post": "1200×627 là kích thước được khuyến nghị cho ảnh bài đăng và liên kết chia sẻ trên LinkedIn.",
+    "passport-photo": "600×600 khớp với ảnh hộ chiếu và visa Mỹ 2×2 inch ở 300 DPI. Hãy chụp trước một bức tường trơn, sáng màu: cơ quan cấp hộ chiếu từ chối ảnh có nền đã chỉnh sửa. Kết quả luôn là JPEG dưới 240 KB, giới hạn của mẫu đơn visa Mỹ DS-160.",
+    "whatsapp-dp": "500×500 là ảnh vuông gọn gàng cho ảnh đại diện WhatsApp (DP), vẫn sắc nét khi được cắt thành hình tròn.",
+    "4k": "3840×2160 là 4K UHD, dành cho màn hình lớn, hình nền và xuất ảnh độ phân giải cao.",
+    "3x4-cm": "354×472 px là ảnh thẻ 3x4 cm ở 300 DPI — kích thước phổ biến cho giấy tờ và hồ sơ. In ở 300 DPI sẽ ra đúng 3x4 cm; hãy kiểm tra quy định về màu nền và dung lượng file trong biểu mẫu bạn nộp.",
+    "4x6-cm": "472×709 px là ảnh thẻ 4x6 cm ở 300 DPI, dùng cho nhiều loại thẻ, chứng chỉ và hồ sơ. In ở 300 DPI sẽ ra đúng 4x6 cm; hãy kiểm tra quy định về nền và dung lượng file trong biểu mẫu."
+  },
+  "ui": {
+    "pdf": {
+      "common": {
+        "choosePdf": "Chọn tệp PDF",
+        "choosePdfs": "Chọn các tệp PDF",
+        "changePdf": "Đổi PDF khác",
+        "changePdfs": "Đổi các PDF khác",
+        "chooseImages": "Chọn ảnh",
+        "downloadPdf": "Tải PDF xuống",
+        "pageCount": "{n} trang",
+        "page": "Trang",
+        "loadingEngine": "Đang tải bộ xử lý…",
+        "positions": {
+          "bottomCenter": "giữa dưới",
+          "bottomRight": "góc dưới phải",
+          "bottomLeft": "góc dưới trái",
+          "topCenter": "giữa trên",
+          "topRight": "góc trên phải",
+          "topLeft": "góc trên trái"
+        }
+      },
+      "errors": {
+        "encrypted": "PDF này được bảo vệ bằng mật khẩu hoặc đã mã hóa. Hãy gỡ bảo vệ trước (mở tệp rồi lưu hoặc in thành PDF mới), sau đó thử lại.",
+        "inFile": "“{name}”: {msg}",
+        "renderPage": "Không thể hiển thị trang {n} — có thể trang quá lớn với thiết bị này.",
+        "imageTooLarge": "Ảnh này quá lớn để chuyển đổi trên thiết bị này.",
+        "notPdf": "Vui lòng chọn tệp PDF.",
+        "notPdfs": "Vui lòng chọn các tệp PDF.",
+        "invalidRange": "Khoảng không hợp lệ: “{part}”",
+        "outOfRange": "Trang {p} nằm ngoài phạm vi (1–{n}).",
+        "merge": "Không thể ghép các tệp này. Hãy đảm bảo chúng là PDF hợp lệ và không bị khóa.",
+        "split": "Không thể tách PDF này. Hãy đảm bảo đây là PDF hợp lệ và không bị khóa.",
+        "convert": "Không thể chuyển đổi PDF này. Hãy đảm bảo đây là PDF hợp lệ và không bị khóa.",
+        "compress": "Không thể nén PDF này. Hãy đảm bảo đây là PDF hợp lệ và không bị khóa.",
+        "rotate": "Không thể xoay PDF này. Hãy đảm bảo đây là PDF hợp lệ và không bị khóa.",
+        "sign": "Không thể ký PDF này. Hãy đảm bảo đây là PDF hợp lệ và không bị khóa.",
+        "number": "Không thể đánh số PDF này. Hãy đảm bảo đây là PDF hợp lệ và không bị khóa.",
+        "edit": "Không thể chỉnh sửa PDF này. Hãy đảm bảo đây là PDF hợp lệ và không bị khóa.",
+        "build": "Không thể tạo PDF. Hãy thử ảnh khác.",
+        "buildShort": "Không thể tạo PDF."
+      },
+      "merge": {
+        "busy": "Đang ghép…",
+        "selected": "Đã chọn {n} PDF — sẽ ghép theo thứ tự hiển thị",
+        "resultFrom": "{n} PDF",
+        "resultTo": "1 PDF, {n} trang",
+        "download": "Tải PDF đã ghép"
+      },
+      "split": {
+        "busy": "Đang tách…",
+        "each": "Tách từng trang",
+        "range": "Trích xuất trang",
+        "pages": "Trang",
+        "placeholder": "vd. 1-3,5",
+        "splitBtn": "Tách thành từng trang",
+        "extractBtn": "Trích xuất trang",
+        "result": "Đã trích xuất {count}",
+        "resultPages": "{n} trang",
+        "needPages": "Nhập ít nhất một trang, vd. 1-3,5"
+      },
+      "toImage": {
+        "busy": "Đang chuyển đổi…",
+        "format": "Định dạng",
+        "quality": "Chất lượng",
+        "standard": "Tiêu chuẩn",
+        "high": "Cao",
+        "max": "Tối đa",
+        "rendering": "Đang hiển thị trang {i}/{n}…",
+        "result": "{n} trang",
+        "download": "Tải {fmt}"
+      },
+      "fromImages": {
+        "busy": "Đang tạo PDF…",
+        "selected": "{n} ảnh — mỗi ảnh một trang, theo thứ tự",
+        "pageSize": "Khổ giấy",
+        "letter": "US Letter",
+        "sameAsImage": "Giống kích thước ảnh",
+        "result": "{n} ảnh"
+      },
+      "rotate": {
+        "busy": "Đang xoay…",
+        "rotate": "Xoay",
+        "right": "90° sang phải",
+        "left": "90° sang trái",
+        "result": "Đã xoay cả {n} trang {angle}"
+      },
+      "sign": {
+        "busy": "Đang ký…",
+        "draw": "Vẽ chữ ký của bạn",
+        "clear": "Xóa",
+        "where": "Vị trí",
+        "size": "Kích thước",
+        "place": "Đặt chữ ký",
+        "result": "Đã thêm chữ ký vào trang {page}",
+        "download": "Tải PDF đã ký"
+      },
+      "compress": {
+        "busy": "Đang nén…",
+        "level": "Mức nén",
+        "less": "Ít (chất lượng tốt hơn)",
+        "recommended": "Khuyên dùng",
+        "more": "Nhiều",
+        "extreme": "Tối đa",
+        "stage": "Đang nén trang {i}/{n}…",
+        "alreadyCompact": "PDF này đã gọn — có thể là PDF dạng văn bản, và chuyển thành ảnh sẽ không làm nó nhỏ hơn. Công cụ này thu nhỏ PDF scan và PDF nhiều hình ảnh.",
+        "original": "Gốc",
+        "compressed": "Đã nén",
+        "saved": "Tiết kiệm",
+        "rasterWarning": "Các trang được lưu dưới dạng ảnh: văn bản trong PDF đã nén sẽ không thể chọn, tìm kiếm hay sao chép, và liên kết sẽ không còn hoạt động.",
+        "download": "Tải PDF đã nén"
+      },
+      "delete": {
+        "busy": "Đang chỉnh sửa…",
+        "label": "Xóa trang",
+        "placeholder": "vd. 2,5-7",
+        "button": "Xóa trang",
+        "result": "Còn lại {num} trang",
+        "needPages": "Nhập các trang cần xóa, vd. 2,5-7",
+        "cannotDeleteAll": "Bạn không thể xóa tất cả các trang."
+      },
+      "numbers": {
+        "busy": "Đang đánh số…",
+        "position": "Vị trí",
+        "startAt": "Bắt đầu từ",
+        "showTotal": "Hiện tổng số (1 / N)",
+        "result": "Đã thêm số trang vào {n} trang"
+      }
+    },
+    "img": {
+      "common": {
+        "chooseImage": "Chọn ảnh",
+        "chooseImages": "Chọn ảnh",
+        "chooseAnother": "Chọn ảnh khác",
+        "working": "Đang xử lý…",
+        "download": "Tải xuống",
+        "downloadPng": "Tải PNG",
+        "copy": "Sao chép",
+        "copied": "Đã sao chép!",
+        "convertTo": "Chuyển sang",
+        "convertedTo": "Đã chuyển sang {fmt}",
+        "downscaledMany": "Một số ảnh lớn đã được thu nhỏ để vừa giới hạn canvas 16,7 MP của trình duyệt.",
+        "errRead": "Không đọc được ảnh này.",
+        "errProcess": "Không xử lý được ảnh này.",
+        "errGeneric": "Đã xảy ra lỗi.",
+        "metaRemoved": "Đã xoá dữ liệu EXIF và GPS"
+      },
+      "err": {
+        "svg": "Không đọc được tệp SVG này.",
+        "decode": "Không đọc được ảnh này — tệp có thể bị hỏng hoặc có định dạng không được hỗ trợ.",
+        "encode": "Không mã hóa được ảnh — có thể ảnh quá lớn với trình duyệt này.",
+        "unsupportedEncode": "Trình duyệt của bạn không tạo được ảnh {fmt}. Hãy thử định dạng khác hoặc trình duyệt khác (Chrome, Firefox).",
+        "scaled": "Ảnh lớn: đã thu nhỏ từ {ow}×{oh} xuống {w}×{h} px — trình duyệt (trước hết là Safari trên iPhone) không vẽ được ảnh lớn hơn 16,7 megapixel.",
+        "heicEmpty": "Tệp HEIC này không chứa ảnh nào.",
+        "heicDecode": "Không giải mã được tệp HEIC này."
+      },
+      "compress": {
+        "quality": "Chất lượng",
+        "target": "Mục tiêu",
+        "maxSide": "Cạnh tối đa (px)",
+        "original": "gốc",
+        "missedOne": "Không thể giảm ảnh này xuống dưới {limit} kể cả khi thu rất nhỏ — kết quả là tệp nhỏ nhất chúng tôi tạo được.",
+        "missedMany": "Không thể giảm {n} ảnh xuống dưới {limit} kể cả khi thu rất nhỏ — kết quả là tệp nhỏ nhất chúng tôi tạo được.",
+        "savedTotal": "{n} ảnh · tiết kiệm tổng cộng {pct}",
+        "originalLabel": "Gốc",
+        "compressed": "Đã nén",
+        "saved": "Tiết kiệm",
+        "fromSize": "(từ {size}, −{pct}%)",
+        "presetsHeading": "Nén đến kích thước mục tiêu",
+        "errFailed": "Nén thất bại. Hãy thử ảnh khác."
+      },
+      "convert": {
+        "notSupported": "{fmt} (trình duyệt này không hỗ trợ)",
+        "transparencyLong": "{fmt} giữ nguyên vùng trong suốt. Một số ứng dụng (Telegram, thư viện ảnh điện thoại) hiển thị vùng trong suốt thành màu đen — tệp vẫn ổn. Hãy chuyển sang JPG nếu bạn muốn nền trắng đặc.",
+        "transparencyShort": ".{ext} giữ nguyên vùng trong suốt. Một số ứng dụng hiển thị vùng trong suốt thành màu đen — tệp vẫn ổn.",
+        "downscaledN": "{n} ảnh lớn đã được thu nhỏ để vừa giới hạn canvas 16,7 MP của trình duyệt.",
+        "imagesTo": "{n} ảnh → {fmt}",
+        "errConvert": "Không chuyển đổi được ảnh này.",
+        "errConvertMany": "Không chuyển đổi được các tệp này."
+      },
+      "resize": {
+        "original": "gốc {w}×{h}",
+        "target": "mục tiêu {dims} px",
+        "w": "R",
+        "h": "C",
+        "lockRatio": "khóa tỉ lệ",
+        "scale": "Tỉ lệ",
+        "resize": "Đổi kích thước",
+        "presetsHeading": "Đổi sang kích thước có sẵn",
+        "errMinSize": "Nhập chiều rộng và chiều cao ít nhất 1 px.",
+        "overLimit": "{w}×{h} vượt giới hạn 16,7 megapixel mà trình duyệt vẽ được — đã đổi thành {fw}×{fh}.",
+        "errResize": "Không đổi được kích thước ảnh này."
+      },
+      "crop": {
+        "free": "Tự do",
+        "selection": "vùng chọn {w}×{h} px",
+        "crop": "Cắt",
+        "errCrop": "Không cắt được ảnh này."
+      },
+      "rotate": {
+        "left": "Trái",
+        "right": "Phải",
+        "flipH": "Lật ngang",
+        "flipV": "Lật dọc"
+      },
+      "pixelate": {
+        "pixelate": "Làm vỡ hạt",
+        "blur": "Làm mờ",
+        "strength": "Mức độ",
+        "apply": "Áp dụng"
+      },
+      "watermark": {
+        "changeImages": "Đổi ảnh",
+        "rendering": "Đang tạo…",
+        "text": "Chữ",
+        "placeholder": "Hình mờ của bạn",
+        "size": "Cỡ",
+        "opacity": "Độ mờ",
+        "color": "Màu",
+        "position": "Vị trí",
+        "pos": {
+          "topLeft": "trên bên trái",
+          "topCenter": "trên ở giữa",
+          "topRight": "trên bên phải",
+          "centerLeft": "giữa bên trái",
+          "center": "chính giữa",
+          "centerRight": "giữa bên phải",
+          "bottomLeft": "dưới bên trái",
+          "bottomCenter": "dưới ở giữa",
+          "bottomRight": "dưới bên phải"
+        },
+        "tile": "Lặp khắp ảnh",
+        "preview": "Xem trước",
+        "previewOf": "Xem trước · 1 / {n} (cài đặt áp dụng cho tất cả)",
+        "applyZip": "Áp dụng cho {n} ảnh & tải .zip"
+      },
+      "grid": {
+        "slicing": "Đang cắt…",
+        "rows": "Hàng",
+        "columns": "Cột",
+        "cropFit": "Cắt cho vừa",
+        "split": "Chia",
+        "ready": "{n} ô đã sẵn sàng — đăng từ ô cuối lên ô đầu để lưới khớp nhau.",
+        "errTooSmall": "Ảnh quá nhỏ để chia thành nhiều ô như vậy.",
+        "errSplit": "Không chia được ảnh này."
+      },
+      "favicon": {
+        "hint": "Logo vuông cho kết quả tốt nhất (lý tưởng là PNG trong suốt)",
+        "appleBg": "Nền biểu tượng Apple touch",
+        "includes": "Gồm 6 kích thước PNG, site.webmanifest và một đoạn HTML.",
+        "errGenerate": "Không tạo được favicon."
+      },
+      "color": {
+        "recent": "Gần đây"
+      },
+      "base64": {
+        "encoding": "Đang mã hóa…",
+        "errRead": "Không đọc được tệp này."
+      },
+      "heic": {
+        "photosTo": "{n} ảnh → {fmt}",
+        "errConvert": "Không chuyển đổi được — đây có thật là tệp HEIC không?"
+      },
+      "meta": {
+        "reading": "Đang đọc…",
+        "hint": "JPG hoặc PNG — hiển thị & xóa GPS, EXIF, dữ liệu máy ảnh",
+        "dimensions": "Kích thước",
+        "camera": "Máy ảnh",
+        "lens": "Ống kính",
+        "dateTaken": "Ngày chụp",
+        "exposure": "Phơi sáng",
+        "software": "Phần mềm",
+        "orientation": "Hướng",
+        "author": "Tác giả / Bản quyền",
+        "gps": "Vị trí GPS",
+        "viewMap": "Xem trên bản đồ",
+        "noExif": "Không tìm thấy siêu dữ liệu EXIF đọc được — ảnh này không có dữ liệu máy ảnh, ngày chụp hay GPS.",
+        "stripHint": "Muốn xóa trước khi chia sẻ? Dùng {link}.",
+        "removeLink": "Xóa siêu dữ liệu",
+        "found": "Tìm thấy {n} thẻ siêu dữ liệu — đây là dữ liệu nhạy cảm từng được nhúng trong ảnh:",
+        "foundPlain": "Tìm thấy {n} thẻ siêu dữ liệu (không có GPS hay thông tin máy ảnh) — đã xóa hết.",
+        "removed": "đã xóa",
+        "alreadyClean": "Không tìm thấy siêu dữ liệu EXIF/GPS đọc được — ảnh này vốn đã sạch. Ảnh vẫn được mã hóa lại cho an toàn.",
+        "verified": "Đã kiểm tra: ảnh tải xuống chứa {n} thẻ siêu dữ liệu đọc được."
+      }
+    },
+    "site": {
+      "nav": {
+        "about": "Giới thiệu",
+        "privacy": "Quyền riêng tư",
+        "contact": "Liên hệ",
+        "freeAltTo": "Lựa chọn miễn phí thay cho",
+        "donate": "Ủng hộ"
+      },
+      "language": "Ngôn ngữ",
+      "theme": {
+        "toLight": "Chuyển sang chế độ sáng",
+        "toDark": "Chuyển sang chế độ tối"
+      },
+      "dropzone": {
+        "cta": "Chọn một ảnh",
+        "busy": "Đang xử lý…",
+        "change": "Chọn ảnh khác"
+      },
+      "browseAll": "Xem tất cả công cụ",
+      "soon": {
+        "badge": "sắp có",
+        "metaTitle": "{title} — Miễn phí & riêng tư",
+        "title": "Công cụ này sắp ra mắt.",
+        "body": "Nó sẽ chạy hoàn toàn trong trình duyệt của bạn, giống như các công cụ khác — không tải lên, không cần đăng ký."
+      },
+      "error": {
+        "metaTitle": "Không tìm thấy trang — cutbg",
+        "title": "Trang này không tồn tại",
+        "body": "Công cụ hoặc trang bạn đang tìm không có ở đây.",
+        "back": "Quay lại tất cả công cụ"
+      },
+      "about": {
+        "metaTitle": "Giới thiệu cutbg — công cụ ảnh miễn phí, riêng tư",
+        "metaDesc": "cutbg là bộ công cụ ảnh miễn phí chạy hoàn toàn trong trình duyệt của bạn — không tải lên, không đăng ký, không hình mờ. Tìm hiểu cutbg là gì và vì sao nó ra đời.",
+        "h1": "Giới thiệu cutbg",
+        "intro": "{name} là bộ sưu tập công cụ ảnh miễn phí — xóa nền, nén, chuyển đổi, đổi kích thước, cắt ảnh, xóa siêu dữ liệu và hơn thế nữa — chạy {inBrowser}. Ảnh của bạn không bao giờ được tải lên máy chủ.",
+        "inBrowser": "hoàn toàn trong trình duyệt của bạn",
+        "whyTitle": "Vì sao có cutbg",
+        "whyBody": "Hầu hết công cụ ảnh trực tuyến đều tải ảnh của bạn lên máy chủ của họ để xử lý. Điều đó có nghĩa là ảnh cá nhân, ảnh chụp màn hình và tài liệu của bạn được gửi tới máy tính của người khác. cutbg được tạo ra để làm điều ngược lại: mọi công cụ đều chạy trên chính thiết bị của bạn bằng các API trình duyệt hiện đại, nên tệp của bạn không bao giờ rời khỏi thiết bị. Nhanh hơn, không phải chờ tải lên và không phải đánh đổi quyền riêng tư.",
+        "freeTitle": "Vì sao miễn phí",
+        "freeBody": "Vì việc xử lý diễn ra trên thiết bị của bạn nên không có hóa đơn máy chủ nào phải trả. Đó là lý do cutbg có thể miễn phí thật sự — không hình mờ, không đăng ký, không rào cản trả phí. Trang web được duy trì nhờ quảng cáo kín đáo.",
+        "whoTitle": "Ai làm ra cutbg",
+        "whoBody": "cutbg được xây dựng và duy trì bởi một nhà phát triển độc lập. Đây là một dự án nhỏ và tập trung — nếu thiếu công cụ nào hoặc có gì bị lỗi, cách nhanh nhất để liên hệ là qua {link}.",
+        "contactLink": "trang liên hệ",
+        "ready": "Sẵn sàng thử chưa?"
+      },
+      "privacy": {
+        "metaTitle": "Chính sách quyền riêng tư — cutbg",
+        "metaDesc": "Cách cutbg xử lý dữ liệu của bạn: ảnh được xử lý trong trình duyệt và không bao giờ được tải lên. Chi tiết về cookie và phân tích.",
+        "h1": "Chính sách quyền riêng tư",
+        "intro": "Quyền riêng tư của bạn chính là lý do cutbg tồn tại. Trang này giải thích bằng ngôn ngữ đơn giản những gì xảy ra với dữ liệu của bạn.",
+        "uploadTitle": "Ảnh của bạn không bao giờ được tải lên",
+        "uploadBody": "Mọi công cụ trên cutbg đều chạy hoàn toàn bên trong trình duyệt web của bạn. Khi bạn mở, chỉnh sửa hoặc chuyển đổi một ảnh, tệp đó được xử lý trên chính thiết bị của bạn và {never}. Chúng tôi không bao giờ thấy ảnh của bạn. Bạn có thể tự kiểm chứng trong tab Network của trình duyệt, hoặc dùng các công cụ khi đã ngắt kết nối mạng sau khi trang tải xong.",
+        "never": "không bao giờ được gửi tới, tải lên hay lưu trữ trên bất kỳ máy chủ nào",
+        "accountsTitle": "Chúng tôi không yêu cầu tài khoản",
+        "accountsBody": "Không cần đăng ký, đăng nhập hay cung cấp thông tin cá nhân để dùng cutbg. Chúng tôi không thu thập tên, email hay bất kỳ dữ liệu tài khoản nào.",
+        "analyticsTitle": "Phân tích",
+        "analyticsBody": "Chúng tôi dùng Umami, một công cụ phân tích không dùng cookie do chúng tôi tự vận hành trên máy chủ ở Đức, để biết công cụ nào được dùng và trang web hoạt động ra sao. Nó đếm lượt xem trang và các sự kiện tương tác ẩn danh (ví dụ: công cụ nào được dùng), kèm trang giới thiệu, trình duyệt, loại thiết bị và quốc gia. Nó không lưu địa chỉ IP, không đặt cookie và dữ liệu không được chia sẻ với ai. Chúng tôi không dùng Google Analytics hay bất kỳ công cụ phân tích bên thứ ba nào khác. Umami không bao giờ nhận ảnh hay nội dung tệp của bạn.",
+        "cookiesTitle": "Cookie",
+        "cookiesBody": "cutbg không đặt cookie. Một vài tùy chọn, như giao diện sáng/tối và ngôn ngữ bạn chọn gần nhất, được lưu trong bộ nhớ cục bộ của trình duyệt trên thiết bị của bạn và không bao giờ được gửi cho chúng tôi. Bạn có thể xóa chúng bất cứ lúc nào bằng cách xóa dữ liệu trang web trong trình duyệt.",
+        "adsTitle": "Quảng cáo",
+        "adsBody": "Hiện cutbg không hiển thị quảng cáo. Nếu sau này chúng tôi thêm quảng cáo để duy trì các công cụ miễn phí, chúng tôi sẽ cập nhật trang này trước, và cookie quảng cáo chỉ được đặt khi bạn đồng ý.",
+        "contactTitle": "Liên hệ",
+        "contactBody": "Có câu hỏi về quyền riêng tư? Hãy liên hệ qua {link}. Chính sách này có thể được cập nhật đôi lúc; phiên bản mới nhất luôn ở đây.",
+        "contactLink": "trang liên hệ"
+      },
+      "contact": {
+        "metaTitle": "Liên hệ — cutbg",
+        "metaDesc": "Liên hệ với cutbg — góp ý, báo lỗi, đề xuất công cụ hoặc câu hỏi về quyền riêng tư.",
+        "h1": "Liên hệ",
+        "intro": "Bạn có góp ý, phát hiện lỗi hay muốn có thêm công cụ? Mình thật sự muốn nghe — cutbg là một dự án độc lập nhỏ và mỗi tin nhắn đều giúp định hình nó.",
+        "emailTitle": "Email",
+        "emailBody": "Hãy viết tới {email} để góp ý, báo lỗi, đề xuất công cụ hoặc hỏi về quyền riêng tư. Mình đọc tất cả.",
+        "includeTitle": "Nên kèm theo gì",
+        "includeBug": "Với lỗi: công cụ nào, trình duyệt của bạn, và điều gì đã xảy ra so với điều bạn mong đợi.",
+        "includeRequest": "Với đề xuất: bạn muốn công cụ hoặc tính năng gì và sẽ dùng nó vào việc gì.",
+        "rather": "Muốn bắt tay vào việc luôn?"
+      },
+      "alt": {
+        "metaTitle": "Thay thế {competitor} miễn phí, riêng tư",
+        "metaDesc": "Đang tìm lựa chọn miễn phí thay cho {competitor}? cutbg làm việc đó ngay trong trình duyệt — không tải lên, không đăng ký, không giới hạn. Xem bảng so sánh trung thực.",
+        "eyebrow": "Lựa chọn miễn phí",
+        "h1": "Lựa chọn miễn phí, riêng tư thay cho {competitor}",
+        "tryFree": "Dùng thử {tool} miễn phí",
+        "vs": "cutbg và {competitor}",
+        "whyTitle": "Vì sao chọn cutbg",
+        "theyWinTitle": "Điểm {competitor} vẫn tốt hơn",
+        "ready": "Sẵn sàng thử lựa chọn miễn phí và riêng tư?",
+        "open": "Mở {tool}",
+        "faq": "Câu hỏi thường gặp"
+      },
+      "alts": {
+        "remove-bg": {
+          "toolLabel": "Xóa nền",
+          "intro": "remove.bg đã phổ biến việc xóa nền chỉ với một cú nhấp, nhưng ảnh xuất miễn phí trên website bị giới hạn ở 0,25 megapixel (khoảng 625 × 400), và trang web độc lập cùng API tự phục vụ sẽ đóng cửa vào ngày 1 tháng 12 năm 2026 khi dịch vụ chuyển sang Canva. cutbg tách nền bằng AI hoàn toàn trong trình duyệt của bạn: tới 16 megapixel, miễn phí, không tải lên, không đăng ký và không cần tín dụng.",
+          "introClosed": "remove.bg đã phổ biến việc xóa nền chỉ với một cú nhấp, nhưng ảnh xuất miễn phí trên website bị giới hạn ở 0,25 megapixel (khoảng 625 × 400), và trang web độc lập cùng API tự phục vụ đã đóng cửa vào ngày 1 tháng 12 năm 2026 khi dịch vụ chuyển sang Canva. cutbg tách nền bằng AI hoàn toàn trong trình duyệt của bạn: tới 16 megapixel, miễn phí, không tải lên, không đăng ký và không cần tín dụng.",
+          "rows": [
+            {
+              "label": "Giá",
+              "cutbg": "Miễn phí, không giới hạn",
+              "them": "Miễn phí tới 0,25 MP, lớn hơn phải trả tín dụng"
+            },
+            {
+              "label": "Độ phân giải ảnh xuất",
+              "cutbg": "Tới 16 MP, miễn phí",
+              "them": "0,25 MP miễn phí, tới 50 MP trả phí"
+            },
+            {
+              "label": "Tệp bị tải lên máy chủ",
+              "cutbg": "Không — chạy trong trình duyệt",
+              "them": "Có"
+            },
+            {
+              "label": "Bắt buộc đăng ký",
+              "cutbg": "Không",
+              "them": "Với tín dụng, API và ứng dụng"
+            },
+            {
+              "label": "Đặt nền tùy chỉnh",
+              "cutbg": "Có",
+              "them": "Có"
+            },
+            {
+              "label": "API cho nhà phát triển",
+              "cutbg": "Không",
+              "them": "Đến 1/12/2026, sau đó qua Leonardo.Ai"
+            }
+          ],
+          "whyUs": [
+            "Tách nền tới 16 megapixel miễn phí, không có hệ thống tín dụng",
+            "Ảnh của bạn không bao giờ rời khỏi thiết bị — mô hình chạy cục bộ",
+            "Không tài khoản, không hình mờ, không giới hạn mỗi ngày",
+            "Chọn ngay nền trong suốt, trắng, đen hoặc tùy chỉnh"
+          ],
+          "theyWin": "remove.bg bản trả phí xuất tới 50 megapixel (cutbg thu nhỏ mọi ảnh trên 16 MP) và có xử lý hàng loạt cùng API. Từ ngày 1 tháng 12 năm 2026, các tính năng đó tiếp tục ở Canva (xóa nền hàng loạt) và Leonardo.Ai (API) — nếu bạn cần xử lý tự động phía máy chủ ở quy mô lớn, đó là lựa chọn phù hợp hơn.",
+          "faq": [
+            {
+              "q": "cutbg có thật sự miễn phí với ảnh độ phân giải cao không?",
+              "a": "Có. Không có tín dụng: ảnh tách nền giữ nguyên kích thước gốc tới 16 megapixel và 4096 px ở cạnh dài; ảnh lớn hơn được thu nhỏ về mức đó, miễn phí. Ảnh xuất miễn phí của remove.bg chỉ 0,25 MP."
+            },
+            {
+              "q": "cutbg có tải ảnh của tôi lên như remove.bg không?",
+              "a": "Không. Mô hình xóa nền chạy hoàn toàn trong trình duyệt của bạn, nên ảnh không bao giờ rời khỏi thiết bị."
+            }
+          ]
+        },
+        "tinypng": {
+          "toolLabel": "Nén ảnh",
+          "intro": "TinyPNG là lựa chọn quen thuộc để giảm dung lượng PNG và JPG, nhưng nó tải ảnh của bạn lên máy chủ và công cụ web miễn phí giới hạn 20 ảnh, mỗi ảnh 5 MB. cutbg nén ngay trong trình duyệt, không tải lên, không giới hạn số lượng, và cho phép bạn nhắm tới dung lượng chính xác như 100 KB.",
+          "rows": [
+            {
+              "label": "Giá",
+              "cutbg": "Miễn phí, không giới hạn",
+              "them": "Miễn phí tới 20 tệp / mỗi tệp 5 MB"
+            },
+            {
+              "label": "Tệp bị tải lên máy chủ",
+              "cutbg": "Không — chạy trong trình duyệt",
+              "them": "Có, lưu tới 48 giờ"
+            },
+            {
+              "label": "Nén tới dung lượng chính xác",
+              "cutbg": "Có",
+              "them": "Không"
+            },
+            {
+              "label": "Nén hàng loạt",
+              "cutbg": "Có",
+              "them": "20 ảnh mỗi lần ở công cụ web miễn phí"
+            },
+            {
+              "label": "Bắt buộc đăng ký",
+              "cutbg": "Không",
+              "them": "Với API / giới hạn cao hơn"
+            },
+            {
+              "label": "API & plugin CMS",
+              "cutbg": "Không",
+              "them": "Có"
+            }
+          ],
+          "whyUs": [
+            "Không giới hạn 20 ảnh hay 5 MB — nén bao nhiêu tùy thích",
+            "Nhắm tới dung lượng chính xác (10 KB … 5 MB) để vừa mọi giới hạn tải lên",
+            "Ảnh được nén cục bộ và không bao giờ bị tải lên",
+            "Miễn phí, không tài khoản, không hình mờ"
+          ],
+          "theyWin": "TinyPNG chuyển PNG thành ảnh bảng màu 8-bit (256 màu), nén mạnh hơn với logo và đồ họa phẳng so với chế độ PNG của cutbg, vốn giữ hàng nghìn màu ở thiết lập mặc định; nó còn xuất được AVIF và JPEG XL. API của họ (500 lượt nén miễn phí mỗi tháng) và plugin WordPress chính thức phù hợp với các bước build tự động và website hơn một công cụ trên trình duyệt.",
+          "faq": [
+            {
+              "q": "cutbg có nén tới một dung lượng KB cụ thể như TinyPNG không?",
+              "a": "Có — cutbg có các trang riêng để nén về 100 KB, 200 KB, 1 MB và hơn thế, điều mà công cụ miễn phí của TinyPNG không có."
+            },
+            {
+              "q": "Có giới hạn tải lên như 20 tệp của TinyPNG không?",
+              "a": "Không. Vì việc nén chạy trong trình duyệt nên không có giới hạn số tệp hay dung lượng cho mỗi lượt."
+            }
+          ]
+        },
+        "ilovepdf": {
+          "toolLabel": "công cụ PDF",
+          "intro": "iLovePDF là bộ công cụ PDF đầy đủ, nhưng mọi tác vụ đều tải tài liệu của bạn lên máy chủ, và gói miễn phí giới hạn từng tác vụ (ví dụ 25 tệp mỗi lần gộp) và dành OCR cho Premium. Với các việc phổ biến — gộp, tách, nén, ký và chuyển PDF sang ảnh — cutbg làm hoàn toàn trong trình duyệt của bạn, nên tài liệu nhạy cảm không bao giờ rời khỏi thiết bị.",
+          "rows": [
+            {
+              "label": "Giá",
+              "cutbg": "Miễn phí, không giới hạn",
+              "them": "Miễn phí có giới hạn, Premium từ $4/tháng"
+            },
+            {
+              "label": "Tệp bị tải lên máy chủ",
+              "cutbg": "Không — chạy trong trình duyệt",
+              "them": "Có, xóa trong vòng 2 giờ"
+            },
+            {
+              "label": "Gộp / tách / PDF↔ảnh",
+              "cutbg": "Có",
+              "them": "Có"
+            },
+            {
+              "label": "Bắt buộc đăng ký",
+              "cutbg": "Không",
+              "them": "Không với công cụ miễn phí; giới hạn tùy tài khoản"
+            },
+            {
+              "label": "Giới hạn gói miễn phí",
+              "cutbg": "Không có (tùy bộ nhớ thiết bị)",
+              "them": "Theo tác vụ, vd. 25 tệp / 100 MB mỗi lần gộp"
+            },
+            {
+              "label": "OCR & PDF sang Word",
+              "cutbg": "Không hỗ trợ",
+              "them": "Có (OCR thuộc Premium)"
+            }
+          ],
+          "whyUs": [
+            "Gộp, tách và chuyển đổi PDF mà không tải lên — riêng tư thật sự cho hợp đồng, giấy tờ tùy thân và sao kê",
+            "Không giới hạn tác vụ mỗi ngày và không cần tài khoản",
+            "Miễn phí, không hình mờ trên kết quả",
+            "Khi trang đã tải xong, việc xử lý không cần kết nối mạng — thử ở chế độ máy bay xem"
+          ],
+          "theyWin": "iLovePDF là bộ công cụ rộng hơn nhiều — PDF sang Word/Excel/PowerPoint, OCR, che thông tin, PDF/A, chữ ký điện tử qua iLoveSign cùng ứng dụng máy tính và di động. Nếu bạn cần file Word chỉnh sửa được từ PDF hoặc văn bản tìm kiếm được từ bản scan, nó làm được điều cutbg không làm được.",
+          "faq": [
+            {
+              "q": "cutbg có phải lựa chọn riêng tư thay cho iLovePDF không?",
+              "a": "Có — các tác vụ PDF mà nó hỗ trợ chạy hoàn toàn trong trình duyệt, nên tài liệu của bạn không bao giờ bị tải lên, khác với iLovePDF."
+            },
+            {
+              "q": "cutbg có những công cụ PDF nào?",
+              "a": "Gộp, tách, nén, xoay và ký PDF, xóa trang, đánh số trang, PDF sang JPG/PNG, và JPG hoặc ảnh khác sang PDF — tất cả miễn phí và chạy phía máy khách."
+            }
+          ]
+        },
+        "smallpdf": {
+          "toolLabel": "công cụ PDF",
+          "intro": "Smallpdf được làm chỉn chu, nhưng gói miễn phí đặt giới hạn tải xuống mỗi ngày cho hầu hết công cụ và mọi tệp đều được gửi lên máy chủ của họ. cutbg xử lý các việc PDF hằng ngày — tách, gộp, nén, ký và PDF sang ảnh — ngay trong trình duyệt, không giới hạn mỗi ngày và không tải gì lên.",
+          "rows": [
+            {
+              "label": "Giá",
+              "cutbg": "Miễn phí, không giới hạn",
+              "them": "Miễn phí có giới hạn mỗi ngày, Pro trả phí"
+            },
+            {
+              "label": "Tệp bị tải lên máy chủ",
+              "cutbg": "Không — chạy trong trình duyệt",
+              "them": "Có, xóa sau 1 giờ"
+            },
+            {
+              "label": "Giới hạn tác vụ mỗi ngày",
+              "cutbg": "Không có",
+              "them": "Giới hạn tải xuống mỗi ngày ở gói miễn phí"
+            },
+            {
+              "label": "Bắt buộc đăng ký",
+              "cutbg": "Không",
+              "them": "Để dùng thử Pro và lưu trữ"
+            },
+            {
+              "label": "Tách / gộp / PDF↔ảnh",
+              "cutbg": "Có",
+              "them": "Có"
+            },
+            {
+              "label": "OCR, nén, ký điện tử",
+              "cutbg": "Nén và chữ ký vẽ tay; không có OCR",
+              "them": "Có (nén mạnh thuộc Pro)"
+            }
+          ],
+          "whyUs": [
+            "Không có bức tường giới hạn tải xuống mỗi ngày — dùng bao nhiêu tùy thích",
+            "Tài liệu được xử lý cục bộ và không bao giờ bị tải lên",
+            "Miễn phí, không tài khoản, không hình mờ",
+            "Nhanh — không phải tải lên rồi tải xuống qua máy chủ"
+          ],
+          "theyWin": "Smallpdf có OCR, sửa văn bản ngay trong PDF, chuyển đổi Office, nén mạnh, yêu cầu ký qua Sign.com và lưu trữ đám mây. Với những tính năng đó và nhu cầu chuyển đổi tài liệu nhiều, gói trả phí của họ đầy đủ hơn.",
+          "faq": [
+            {
+              "q": "cutbg có giới hạn mỗi ngày như Smallpdf không?",
+              "a": "Không. Vì mọi thứ chạy trong trình duyệt nên không có giới hạn tác vụ mỗi ngày."
+            },
+            {
+              "q": "PDF của tôi có bị tải lên như trên Smallpdf không?",
+              "a": "Không — PDF được xử lý trên thiết bị của bạn và không bao giờ được gửi tới máy chủ."
+            }
+          ]
+        },
+        "iloveimg": {
+          "toolLabel": "công cụ ảnh",
+          "intro": "iLoveIMG gom đổi kích thước, nén, cắt và chuyển đổi vào một chỗ, nhưng nó tải ảnh của bạn lên và giới hạn gói miễn phí (30 ảnh mỗi lô, 6 MB mỗi ảnh khi xóa nền). cutbg cung cấp những công cụ ảnh hằng ngày tương tự — cùng xóa siêu dữ liệu, trình xem EXIF và công cụ PDF — chạy hoàn toàn trong trình duyệt, không tải lên và không đăng ký.",
+          "rows": [
+            {
+              "label": "Giá",
+              "cutbg": "Miễn phí, không giới hạn",
+              "them": "Miễn phí có giới hạn, Premium từ $4/tháng"
+            },
+            {
+              "label": "Tệp bị tải lên máy chủ",
+              "cutbg": "Không — chạy trong trình duyệt",
+              "them": "Có, xóa trong vòng 2 giờ"
+            },
+            {
+              "label": "Đổi kích thước / nén / cắt / chuyển đổi",
+              "cutbg": "Có",
+              "them": "Có"
+            },
+            {
+              "label": "Xóa nền",
+              "cutbg": "Có, không giới hạn dung lượng tệp",
+              "them": "Có, 6 MB mỗi tệp"
+            },
+            {
+              "label": "Bắt buộc đăng ký",
+              "cutbg": "Không",
+              "them": "Không với công cụ miễn phí; giới hạn tùy tài khoản"
+            },
+            {
+              "label": "Số lượng công cụ",
+              "cutbg": "27 (ảnh + PDF)",
+              "them": "13 công cụ ảnh"
+            }
+          ],
+          "whyUs": [
+            "Các công cụ cốt lõi tương tự, cộng thêm xóa nền, xóa siêu dữ liệu và công cụ PDF",
+            "Không có gì bị tải lên — mọi công cụ chạy trên thiết bị của bạn",
+            "Miễn phí, không tài khoản, không hình mờ, không giới hạn mỗi ngày",
+            "27 công cụ ảnh và PDF ở một nơi, tất cả chạy phía máy khách"
+          ],
+          "theyWin": "iLoveIMG có những công cụ cutbg chưa có: phóng to ảnh bằng AI, trình chỉnh sửa ảnh, tạo meme và HTML sang ảnh. Nó nhập tệp từ Google Drive và Dropbox, và Premium nâng mỗi lô từ 30 lên 120 ảnh cho mỗi tác vụ.",
+          "faq": [
+            {
+              "q": "cutbg có phải lựa chọn miễn phí thay cho iLoveIMG không?",
+              "a": "Có — nó hỗ trợ đổi kích thước, nén, cắt, chuyển đổi và nhiều hơn nữa, miễn phí và không tải ảnh của bạn lên."
+            },
+            {
+              "q": "cutbg có xóa nền như iLoveIMG không?",
+              "a": "Có, miễn phí — việc tách nền diễn ra trong trình duyệt, không giới hạn 6 MB mỗi tệp. Ảnh trên 16 megapixel sẽ được thu nhỏ về kích thước đó trước."
+            }
+          ]
+        }
+      },
+      "donate": {
+        "metaTitle": "Ủng hộ — cutbg",
+        "metaDesc": "Ủng hộ cutbg bằng tiền mã hóa: USDT, Bitcoin, Ethereum hoặc Litecoin. Công cụ vẫn miễn phí, không cần đăng ký.",
+        "h1": "Ủng hộ cutbg",
+        "intro": "Nếu cutbg giúp bạn tiết kiệm thời gian, bạn có thể ủng hộ bằng tiền mã hóa: quét mã bằng ví hoặc sao chép địa chỉ. Cảm ơn bạn — dù thế nào công cụ vẫn miễn phí.",
+        "network": "Chỉ gửi đúng đồng coin và mạng ghi trên thẻ. Coin gửi qua mạng khác có thể bị mất.",
+        "qrAlt": "Mã QR địa chỉ {name}"
+      }
+    },
+    "qr": {
+      "typeLabel": "Loại mã QR",
+      "types": {
+        "url": "Liên kết",
+        "text": "Văn bản",
+        "wifi": "Wi-Fi",
+        "vcard": "Liên hệ",
+        "email": "Email",
+        "sms": "SMS"
+      },
+      "url": "Địa chỉ trang web",
+      "text": "Văn bản",
+      "textPh": "Văn bản bất kỳ — một ghi chú, số sê-ri, một tin nhắn ngắn",
+      "ssid": "Tên mạng (SSID)",
+      "password": "Mật khẩu",
+      "security": "Bảo mật",
+      "secNone": "Không có (mạng mở)",
+      "hidden": "Mạng ẩn",
+      "firstName": "Tên",
+      "lastName": "Họ",
+      "phone": "Điện thoại",
+      "email": "Email",
+      "company": "Công ty",
+      "jobTitle": "Chức danh",
+      "website": "Trang web",
+      "address": "Địa chỉ",
+      "to": "Gửi đến (địa chỉ email)",
+      "subject": "Tiêu đề",
+      "body": "Nội dung",
+      "message": "Tin nhắn",
+      "empty": "Điền vào các ô — mã sẽ hiện ở đây",
+      "previewAlt": "Xem trước mã QR",
+      "tooLong": "Quá nhiều dữ liệu cho một mã QR. Hãy rút ngắn văn bản hoặc giảm mức sửa lỗi.",
+      "warnInverted": "Mã sáng hơn nền — nhiều máy quét không đọc được. Hãy dùng mã tối trên nền sáng.",
+      "warnLow": "Độ tương phản giữa mã và nền thấp — có thể không quét được, nhất là khi in.",
+      "static": "Mã tĩnh: còn dùng được chừng nào nội dung của nó còn tồn tại",
+      "style": "Kiểu dáng",
+      "fg": "Màu mã",
+      "bg": "Nền",
+      "margin": "Lề",
+      "ecc": "Sửa lỗi",
+      "eccLogo": "đặt ở mức H vì có logo",
+      "logo": "Logo",
+      "logoAdd": "Thêm logo",
+      "logoChange": "Đổi logo",
+      "logoRemove": "Xóa",
+      "logoError": "Không đọc được ảnh này."
+    },
+    "search": {
+      "label": "Tìm công cụ",
+      "placeholder": "Tìm công cụ…",
+      "open": "Tìm công cụ",
+      "close": "Đóng tìm kiếm",
+      "noResults": "Không có công cụ nào khớp với “{q}”.",
+      "count": "Tìm thấy công cụ: {n}",
+      "kw": {
+        "remove-background": "xóa nền, tách nền, nền, phông nền, xóa phông, nền trong suốt, cắt nền, tách người, xoa nen",
+        "compress-image": "nén, giảm dung lượng, giảm kích thước, làm nhẹ, tối ưu, nén ảnh, dung lượng, nen anh",
+        "heic-to-jpg": "heic, ảnh iphone, chuyển heic, đổi đuôi, chuyển đổi, mở heic",
+        "convert-image": "chuyển đổi, đổi định dạng, đổi đuôi, định dạng, png sang jpg, jpg sang png",
+        "resize-image": "đổi kích thước, kích thước, kích cỡ, pixel, chiều rộng, chiều cao, phóng to, thu nhỏ, ảnh thẻ, 3x4, 4x6",
+        "remove-metadata": "xóa metadata, xóa exif, xóa vị trí, quyền riêng tư, thông tin ảnh, làm sạch",
+        "favicon-generator": "biểu tượng web, icon web, icon, logo trang, tạo favicon, biểu tượng tab",
+        "image-to-pdf": "ảnh sang pdf, hình sang pdf, tạo pdf, gộp ảnh, tài liệu, chuyển đổi",
+        "crop-image": "cắt, cắt ảnh, xén, tỉ lệ, vuông, cắt viền, cat anh",
+        "rotate-image": "xoay, lật, đảo, ảnh ngược, lật gương, xoay ảnh, lật ngang",
+        "color-picker": "màu, mã màu, lấy màu, chọn màu, hex, bảng màu, ống hút màu",
+        "image-to-base64": "mã hóa, data uri, chuyển đổi, html, css, nhúng ảnh",
+        "circle-crop": "tròn, hình tròn, ảnh tròn, ảnh đại diện, avatar, cắt tròn",
+        "pixelate-image": "làm mờ, mờ, che, che mặt, biển số, kiểm duyệt, mosaic, lam mo",
+        "watermark-image": "watermark, hình mờ, chèn chữ, đóng dấu, bản quyền, logo, bảo vệ ảnh",
+        "merge-pdf": "gộp, ghép, nối, kết hợp, gộp file, ghép pdf, gop pdf",
+        "split-pdf": "tách, chia, cắt pdf, tách trang, lấy trang, chia nhỏ",
+        "pdf-to-jpg": "pdf sang ảnh, chuyển pdf, đổi pdf, pdf thành ảnh, xuất ảnh",
+        "pdf-to-png": "pdf sang ảnh, chuyển pdf, đổi pdf, pdf thành ảnh, xuất ảnh",
+        "jpg-to-pdf": "ảnh sang pdf, hình sang pdf, jpeg sang pdf, tạo pdf, scan sang pdf, chuyển đổi",
+        "rotate-pdf": "xoay pdf, xoay trang, trang ngược, trang ngang, trang dọc, lật trang",
+        "sign-pdf": "ký, chữ ký, ký tên, chữ ký điện tử, ký tài liệu, ký hợp đồng",
+        "compress-pdf": "nén pdf, giảm dung lượng pdf, làm nhẹ pdf, thu nhỏ pdf, dung lượng, nen pdf",
+        "delete-pdf-pages": "xóa trang, bỏ trang, loại trang, xóa trang pdf, bớt trang",
+        "add-page-numbers": "số trang, đánh số trang, đánh số, chèn số trang, danh so trang",
+        "instagram-grid": "lưới, ghép hình, chia ảnh, cắt ảnh 9 ô, feed, ig, 9 ô",
+        "exif-viewer": "xem exif, xem metadata, thông tin ảnh, thông số máy ảnh, ngày chụp, vị trí chụp",
+        "qr-code-generator": "mã qr, tạo qr, mã vạch, qr wifi, danh thiếp, liên kết, quét mã"
+      }
+    }
+  },
+  "presetUse": {
+    "10kb": "cho ảnh chữ ký scan và avatar nhỏ",
+    "20kb": "cho chữ ký và biểu tượng nhỏ",
+    "100kb": "cho hồ sơ xin việc, đăng ký thi và thủ tục",
+    "250kb": "cho cổng thông tin và tin đăng bán hàng",
+    "1mb": "cho tải lên biểu mẫu và tệp đính kèm email",
+    "2mb": "cho cổng nộp hồ sơ và đơn đăng ký",
+    "5mb": "cho tệp đính kèm email mà không giảm chất lượng"
+  },
+  "pwa": {
+    "install": "Cài ứng dụng",
+    "iosTitle": "Cài đặt cutbg",
+    "iosSteps": "Trong Safari, chạm nút Chia sẻ rồi chọn “Thêm vào MH chính”. cutbg sẽ mở như một ứng dụng và các trang đã xem vẫn dùng được khi không có mạng.",
+    "gotIt": "Đã hiểu",
+    "share": {
+      "title": "Đã chia sẻ tới cutbg",
+      "received": "Đã nhận {n} tệp",
+      "none": "Không tìm thấy tệp được chia sẻ. Hãy chia sẻ ảnh hoặc PDF từ thư viện tới cutbg, hoặc chọn một công cụ.",
+      "images": "Công cụ ảnh",
+      "pdfs": "Công cụ PDF"
+    }
+  }
+}

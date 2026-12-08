@@ -1,0 +1,1644 @@
+{
+  "nav": {
+    "removeBg": "Hapus Latar",
+    "compress": "Kompres",
+    "heic": "HEIC→JPG"
+  },
+  "categories": {
+    "background": "Latar & privasi",
+    "crop": "Pangkas & ubah ukuran",
+    "convert": "Konversi & kompres",
+    "pdf": "Alat PDF",
+    "utilities": "Utilitas"
+  },
+  "hero": {
+    "titleA": "Sesuaikan foto dan PDF",
+    "titleB": "dengan formulir unggahan apa pun",
+    "subtitle": "Kompres ke ukuran yang pas, ubah ukuran untuk paspor atau KTP, ubah HEIC iPhone ke JPG, gabungkan atau tanda tangani PDF. Semuanya berjalan di perangkatmu — tidak ada yang diunggah.",
+    "cta": "Kompres ke ukuran",
+    "ctaPassport": "Pas foto",
+    "ctaBg": "Hapus latar belakang"
+  },
+  "trust": {
+    "noUpload": "Tanpa unggah",
+    "inBrowser": "Di browser kamu",
+    "free": "Gratis selamanya",
+    "noWatermark": "Tanpa watermark",
+    "offline": "Cek sendiri: nyalakan mode pesawat, lalu tambahkan foto. Tetap berfungsi."
+  },
+  "home": {
+    "popularTitle": "Ukuran populer",
+    "metaTitle": "cutbg — Alat Gambar Gratis di Browser (Tanpa Unggah)",
+    "metaDesc": "Alat gambar gratis yang berjalan sepenuhnya di browser: hapus latar belakang, kompres, konversi HEIC, ubah ukuran, dan lainnya. Tanpa unggah, tanpa daftar, privat.",
+    "whyTitle": "Kenapa alat gambar yang berjalan di browser?",
+    "whyBody": "Kebanyakan alat gambar online mengunggah fotomu ke server untuk diproses. cutbg justru sebaliknya: setiap alat berjalan sepenuhnya di perangkatmu memakai API browser modern, jadi gambarmu tidak pernah keluar dari komputer atau ponselmu. Artinya privasi yang nyata, tanpa antrean karena ukuran file, dan hasil dalam hitungan detik.",
+    "freeTitle": "Gratis, selamanya, tanpa jebakan",
+    "freeBody": "Tidak ada pendaftaran, tidak ada watermark, dan tidak ada dinding berbayar. Karena proses berat terjadi di browser-mu, tidak ada tagihan server yang harus ditutup — jadi alat-alat ini bisa tetap benar-benar gratis. Simpan yang sering kamu pakai ke bookmark dan semuanya tetap berfungsi offline setelah dimuat."
+  },
+  "related": "Alat terkait",
+  "faqHeading": "Pertanyaan yang sering diajukan",
+  "footer": {
+    "allTools": "Semua alat",
+    "tagline": "Alat gambar gratis di browser. Filemu tidak pernah keluar dari perangkatmu — semuanya berjalan secara lokal."
+  },
+  "dropzone": {
+    "orDrag": "atau seret & lepas",
+    "orPaste": "atau tempel ({key})"
+  },
+  "common": {
+    "loading": "Memuat alat…",
+    "changeImage": "Ganti gambar",
+    "downloadZip": "Unduh semua sebagai .zip"
+  },
+  "tools": {
+    "instagram-grid": {
+      "title": "Pembuat Grid Instagram",
+      "desc": "Bagi sebuah foto menjadi grid 3×3 untuk feed puzzle Instagram — di browser kamu.",
+      "metaTitle": "Pembuat Grid Instagram — Gratis & Privat",
+      "metaDesc": "Bagi sebuah foto menjadi grid 3×3 (atau ukuran apa pun) untuk feed puzzle Instagram, gratis dan di browser kamu. Tanpa unggah, tanpa daftar, tanpa watermark.",
+      "sub": "Iris sebuah foto menjadi grid untuk feed puzzle Instagram — pilih ukurannya, di browser kamu.",
+      "howH2": "Cara membuat grid Instagram",
+      "howP": "Jatuhkan sebuah foto, pilih jumlah baris dan kolom (3×3 secara default) lalu cutbg mengirisnya menjadi ubin di perangkatmu, dikembalikan sebagai zip. Posting ke Instagram dari ubin terakhir ke yang pertama agar gridnya tersusun rapi. Gratis, tanpa unggah.",
+      "privH2": "Apakah fotoku diunggah?",
+      "privP": "Tidak — gambar diiris pada canvas di browser kamu; gambar tidak pernah meninggalkan perangkatmu."
+    },
+    "exif-viewer": {
+      "title": "Penampil EXIF",
+      "desc": "Lihat data kamera, tanggal, dan GPS yang tersembunyi di dalam sebuah foto — tidak ada yang diunggah.",
+      "metaTitle": "Penampil EXIF — Lihat Data Tersembunyi sebuah Foto",
+      "metaDesc": "Lihat metadata EXIF dalam sebuah foto — kamera, lensa, tanggal, pencahayaan, dan lokasi GPS — gratis dan di browser kamu. Tidak ada yang diunggah.",
+      "sub": "Lihat data kamera, tanggal, pengaturan, dan lokasi GPS yang tersembunyi di dalam sebuah foto — di browser kamu.",
+      "howH2": "Cara melihat data EXIF sebuah foto",
+      "howP": "Jatuhkan sebuah foto dan cutbg membaca metadata EXIF-nya di perangkatmu — kamera dan lensa, tanggal pengambilan, pencahayaan, perangkat lunak, dan lokasi GPS mana pun, plus dimensinya. Tidak ada yang diunggah, yang penting saat foto menyimpan lokasimu.",
+      "privH2": "Apakah fotoku diunggah?",
+      "privP": "Tidak — metadata dibaca di browser kamu; gambar tidak pernah meninggalkan perangkatmu."
+    },
+    "compress-pdf": {
+      "title": "Kompres PDF",
+      "desc": "Perkecil PDF hasil pindaian dan yang penuh gambar — langsung di browser-mu, tanpa unggah apa pun.",
+      "metaTitle": "Kompres PDF — Gratis & Privat",
+      "metaDesc": "Kompres PDF hasil pindaian dan yang penuh gambar secara gratis, langsung di browser-mu. Pilih tingkat kompresi, tanpa unggah, tanpa daftar, tanpa watermark.",
+      "sub": "Perkecil PDF hasil pindaian atau yang penuh gambar — pilih tingkat kompresi, semua di browser-mu.",
+      "howH2": "Cara mengompres PDF",
+      "howP": "Lepas sebuah PDF dan pilih tingkat kompresi. cutbg merender ulang setiap halaman sebagai gambar terkompresi di perangkatmu, yang memperkecil PDF hasil pindaian dan yang penuh foto secara signifikan. Jika sebuah berkas sudah ringkas (berbasis teks), cutbg memberitahumu alih-alih membuatnya lebih besar. Unduh gratis, tanpa unggah.",
+      "privH2": "Apakah PDF-ku diunggah?",
+      "privP": "Tidak — kompresi berjalan sepenuhnya di browser-mu dengan pdf.js dan pdf-lib; berkasnya tidak pernah meninggalkan perangkatmu."
+    },
+    "watermark-image": {
+      "title": "Tambah Watermark",
+      "desc": "Bubuhkan teks di atas fotomu untuk melindunginya — posisi, ubin, warna, dan opasitas.",
+      "metaTitle": "Tambah Watermark ke Foto — Gratis & Privat",
+      "metaDesc": "Tambahkan watermark teks ke fotomu secara gratis, langsung di browser. Posisi, ubin, warna, dan opasitas — dukungan batch, tanpa unggah, tanpa daftar.",
+      "sub": "Bubuhkan watermark teks di atas fotomu — pilih posisinya atau susun berulang di seluruh gambar. Di browser-mu.",
+      "howH2": "Cara menambahkan watermark ke foto",
+      "howP": "Lepas satu atau beberapa foto, ketik teks watermark-mu, lalu atur ukuran, warna, opasitas, dan posisinya — atau susun berulang secara diagonal di seluruh gambar. Unduh satu gambar atau seluruh batch sebagai zip — gratis, tanpa unggah.",
+      "privH2": "Apakah fotoku diunggah?",
+      "privP": "Tidak — watermark digambar pada canvas di browser-mu; gambarmu tidak pernah keluar dari perangkatmu."
+    },
+    "remove-background": {
+      "title": "Hapus Latar Belakang Gambar",
+      "desc": "Potong latar belakang dari foto apa pun — gratis, tanpa batas, langsung di browser-mu.",
+      "metaTitle": "Hapus Background Foto Online — Gratis & Privat",
+      "metaDesc": "Hapus latar belakang dari gambar apa pun secara gratis. Berjalan sepenuhnya di browser — tanpa unggah, tanpa daftar, tanpa watermark. Unduh PNG transparan.",
+      "sub": "Gratis dan tanpa batas. Berjalan di browser-mu — fotomu tidak pernah keluar dari perangkatmu.",
+      "cta": "Pilih gambar",
+      "busy": "Memproses…",
+      "download": "Unduh PNG",
+      "howH2": "Cara menghapus latar belakang secara gratis",
+      "howP": "Unggah foto, lalu cutbg mendeteksi subjek dan memotong latar belakangnya secara otomatis — tanpa harus klik di sepanjang tepi. Hasilnya adalah PNG transparan yang bisa kamu taruh di atas warna atau desain apa pun.",
+      "privH2": "Apakah benar-benar privat?",
+      "privP": "Ya. Semuanya berjalan sebagai jaringan saraf di dalam browser-mu. Gambarmu tidak pernah diunggah ke server, jadi tidak ada kompromi privasi dan tidak ada waktu tunggu unggah.",
+      "loadingEngine": "Memuat mesin (sekali saja)…",
+      "removing": "Menghapus latar belakang…",
+      "hint": "JPG, PNG, WebP, HEIC, dan lainnya · penggunaan pertama memuat mesin ~56 MB sekali",
+      "original": "Asli",
+      "result": "Latar belakang dihapus",
+      "bgLabel": "Latar belakang:",
+      "bgTransparent": "Transparan",
+      "bgWhite": "Putih",
+      "bgBlack": "Hitam",
+      "bgCustom": "Warna khusus",
+      "transparentNote": "PNG ini transparan. Beberapa aplikasi (Telegram, sebagian galeri ponsel) menampilkan transparansi sebagai hitam — filenya tetap transparan. Pilih Putih di atas jika ingin latar belakang solid.",
+      "errGeneric": "Terjadi kesalahan. Coba gambar yang lebih kecil.",
+      "errEngine": "Mesin penghapus latar belakang gagal dimuat. Periksa koneksi Anda dan coba lagi.",
+      "errDownload": "Model penghapus latar belakang (sekitar 56 MB) gagal diunduh. Periksa koneksi, VPN, atau pemblokir konten Anda, lalu coba lagi.",
+      "errFormat": "File ini tidak dapat dibaca sebagai gambar. Coba JPG, PNG, atau WebP.",
+      "errPdf": "Ini PDF, bukan gambar. Ubah halamannya ke JPG dulu, lalu hapus latar belakangnya.",
+      "pdfToJpg": "Ubah PDF ke JPG",
+      "retry": "Coba lagi",
+      "samples": "Tidak ada foto? Coba salah satu ini:",
+      "sample_person": "Coba contoh: potret",
+      "sample_dog": "Coba contoh: anjing",
+      "sample_cat": "Coba contoh: kucing",
+      "stalled": "Unduhan model sepertinya macet: tidak ada data selama 15 detik. Periksa koneksimu, lalu mulai lagi."
+    },
+    "compress-image": {
+      "title": "Kompres Gambar",
+      "desc": "Perkecil ukuran file JPG, PNG, dan WebP tanpa penurunan kualitas yang terlihat.",
+      "metaTitle": "Kompres Foto JPG, PNG Online — Gratis & Privat",
+      "metaDesc": "Kompres gambar JPG, PNG, dan WebP di browser tanpa penurunan kualitas yang terlihat. Dukungan batch, tanpa unggah, tanpa daftar, gratis.",
+      "sub": "Perkecil file JPG, PNG, dan WebP di browser — satu atau seluruh batch. Tidak ada yang diunggah.",
+      "cta": "Pilih gambar",
+      "busy": "Mengompres…",
+      "download": "Unduh hasil kompres",
+      "howH2": "Cara mengompres gambar secara gratis",
+      "howP": "Pilih satu atau beberapa foto, geser slider kualitas, dan cutbg meng-encode ulang menjadi file yang lebih kecil secara instan, lengkap dengan ukuran sebelum/sesudah secara langsung. Lepas seluruh batch dan unduh semuanya sebagai zip.",
+      "privH2": "Apakah gambarku diunggah?",
+      "privP": "Tidak. Kompresi berjalan sepenuhnya di browser memakai web worker, jadi file tidak pernah keluar dari perangkatmu dan tidak ada waktu tunggu unggah."
+    },
+    "heic-to-jpg": {
+      "title": "Konverter HEIC ke JPG",
+      "desc": "Konversi foto HEIC iPhone ke JPG atau PNG — tidak ada yang diunggah.",
+      "metaTitle": "Konverter HEIC ke JPG — Gratis & Privat",
+      "metaDesc": "Konversi foto HEIC iPhone ke JPG atau PNG di browser. Dukungan batch, tidak ada yang diunggah, gratis.",
+      "sub": "Ubah foto HEIC iPhone menjadi JPG atau PNG — satu atau seluruh batch. Berjalan di browser, tidak ada yang diunggah.",
+      "cta": "Pilih file HEIC",
+      "busy": "Mengonversi…",
+      "download": "Unduh .{ext}",
+      "howH2": "Kenapa HEIC-ku tidak bisa dibuka?",
+      "howP": "HEIC adalah format foto default Apple, tapi banyak aplikasi dan Windows tidak mendukungnya. Mengonversi ke JPG membuat foto bisa dibuka di mana saja. Lepas seluruh galeri kamera dan dapatkan semuanya kembali sebagai zip.",
+      "privH2": "Apakah fotoku diunggah?",
+      "privP": "Tidak — proses decoding dan konversi terjadi di browser-mu; file tidak pernah keluar dari perangkatmu."
+    },
+    "convert-image": {
+      "title": "Konverter Gambar",
+      "desc": "Konversi antara PNG, JPG, WebP, dan lainnya, semua di perangkatmu.",
+      "metaTitle": "Konverter Gambar — PNG, JPG, WebP, AVIF",
+      "metaDesc": "Konversi gambar antara PNG, JPG, WebP, dan AVIF di browser. Dukungan batch, tidak ada yang diunggah, gratis.",
+      "sub": "Konversi antara PNG, JPG, WebP, dan AVIF di browser — satu atau seluruh batch. Tidak ada yang diunggah.",
+      "cta": "Pilih gambar",
+      "busy": "Mengonversi…",
+      "download": "Unduh .{ext}",
+      "howH2": "Cara mengonversi gambar",
+      "howP": "Unggah satu atau banyak gambar, pilih format keluaran, dan cutbg meng-encode ulang secara instan. WebP dan AVIF menghasilkan file terkecil, JPG didukung di mana-mana, PNG mempertahankan transparansi. Batch diunduh sebagai satu zip.",
+      "privH2": "Apakah privat?",
+      "privP": "Ya — konversi terjadi di browser-mu, file tidak pernah keluar dari perangkatmu."
+    },
+    "resize-image": {
+      "title": "Ubah Ukuran Gambar",
+      "desc": "Ubah ukuran foto ke dimensi persis, cepat dan gratis.",
+      "metaTitle": "Ubah Ukuran Gambar — Gratis & Privat",
+      "metaDesc": "Ubah ukuran gambar ke dimensi persis di browser. Tanpa unggah, tanpa daftar, gratis.",
+      "sub": "Ubah ukuran ke piksel persis di browser. Tidak ada yang diunggah.",
+      "cta": "Pilih gambar",
+      "busy": "Mengubah ukuran…",
+      "download": "Unduh hasil ubah ukuran",
+      "howH2": "Cara mengubah ukuran gambar",
+      "howP": "Unggah foto, ketik lebar atau tinggi (biarkan \"kunci rasio\" aktif agar tidak melar), tekan Ubah Ukuran, lalu unduh. Cocok untuk foto profil, thumbnail, dan batas unggah.",
+      "privH2": "Privat secara default",
+      "privP": "Pengubahan ukuran berjalan di browser-mu — gambar tidak pernah keluar dari perangkatmu."
+    },
+    "remove-metadata": {
+      "title": "Hapus Metadata Foto",
+      "desc": "Hapus data EXIF dan lokasi dari foto sebelum kamu bagikan.",
+      "metaTitle": "Hapus Metadata Foto (EXIF / GPS) — Gratis",
+      "metaDesc": "Hapus data EXIF, lokasi GPS, dan metadata lain dari foto sebelum kamu bagikan. Lihat persis apa yang ada di file. Berjalan di browser — tanpa unggah.",
+      "sub": "Lihat persis data EXIF, GPS, dan kamera apa yang ada di fotomu — lalu hapus. Berjalan di browser-mu.",
+      "cta": "Pilih gambar",
+      "busy": "Membersihkan…",
+      "download": "Unduh gambar bersih",
+      "howH2": "Kenapa harus menghapus metadata foto?",
+      "howP": "Foto dari ponsel sering menyematkan koordinat GPS, waktu persis, dan detail perangkat. Sebelum memposting gambar ke publik, menghapus metadata ini melindungi lokasi dan privasimu. Alat ini menunjukkan persis apa yang tersembunyi di file sebelum menghapusnya.",
+      "privH2": "Apakah file keluar dari perangkatku?",
+      "privP": "Tidak. Gambar dibaca dan di-encode ulang secara lokal di browser-mu — tidak ada yang diunggah, dan itu persis yang seharusnya dilakukan alat privasi."
+    },
+    "favicon-generator": {
+      "title": "Pembuat Favicon",
+      "desc": "Ubah gambar apa pun menjadi semua ukuran favicon plus web manifest.",
+      "metaTitle": "Pembuat Favicon — Semua Ukuran + Manifest",
+      "metaDesc": "Ubah gambar apa pun menjadi semua ukuran favicon plus web manifest dan tag HTML. Berjalan di browser, gratis.",
+      "sub": "Satu gambar → semua ukuran favicon, web manifest, dan cuplikan HTML. Di browser-mu.",
+      "cta": "Pilih gambar",
+      "busy": "Membuat…",
+      "download": "Unduh favicons.zip",
+      "howH2": "Cara membuat favicon",
+      "howP": "Unggah logomu, dan cutbg merendernya di setiap ukuran yang dibutuhkan browser dan ponsel — 16 hingga 512px, plus ikon Apple touch — dibundel dalam zip dengan web manifest siap pakai dan tag HTML persis untuk ditempel.",
+      "privH2": "Privat secara default",
+      "privP": "Semuanya dirender secara lokal di browser-mu; gambarmu tidak pernah diunggah."
+    },
+    "cartoonize": {
+      "title": "Foto ke Kartun",
+      "desc": "Ubah foto menjadi gambar bergaya kartun, diproses di browser-mu.",
+      "metaTitle": "Foto ke Kartun — Gratis & Privat",
+      "metaDesc": "Ubah foto menjadi gambar bergaya kartun di browser. Gratis, tanpa unggah, tanpa daftar.",
+      "sub": "Beri foto tampilan datar bergaya kartun. Berjalan di browser — tidak ada yang diunggah.",
+      "cta": "Pilih foto",
+      "busy": "Mengartunkan…",
+      "download": "Unduh kartun",
+      "howH2": "Cara kerja efek kartun",
+      "howP": "cutbg pertama-tama menghaluskan foto dengan filter yang mempertahankan tepi agar warna merata menjadi area yang bersih, meningkatkan saturasi, lalu menelusuri tepi asli dengan garis luar gelap yang lembut — tampilan kartun klasik. Gunakan Warna untuk mengatur berapa banyak nada yang dipertahankan dan Garis Luar untuk berapa banyak garis yang digambar.",
+      "privH2": "Apakah fotoku diunggah?",
+      "privP": "Tidak — efeknya berjalan sepenuhnya di browser-mu pada sebuah canvas; file tidak pernah keluar dari perangkatmu."
+    },
+    "image-to-pdf": {
+      "title": "Gambar ke PDF",
+      "desc": "Gabungkan gambar JPG atau PNG menjadi satu PDF — di browser-mu, tanpa unggah.",
+      "metaTitle": "Gambar ke PDF — Gratis & Privat",
+      "metaDesc": "Gabungkan gambar JPG dan PNG menjadi satu PDF langsung di browser-mu. Satu halaman per gambar. Tanpa unggah, tanpa daftar, privat.",
+      "sub": "Gabungkan gambar JPG dan PNG menjadi satu PDF — satu halaman per gambar. Berjalan di browser, tidak ada yang diunggah.",
+      "cta": "Pilih gambar",
+      "busy": "Membuat PDF…",
+      "download": "Unduh PDF",
+      "howH2": "Cara mengubah gambar menjadi PDF",
+      "howP": "Lepas satu atau banyak foto atau hasil scan dan cutbg menempatkan masing-masing di halamannya sendiri, lalu membundelnya menjadi satu PDF yang bisa kamu unduh — cocok untuk struk, dokumen, dan portofolio.",
+      "privH2": "Apakah gambarku diunggah?",
+      "privP": "Tidak — PDF dirakit sepenuhnya di browser-mu; gambar tidak pernah keluar dari perangkatmu."
+    },
+    "crop-image": {
+      "title": "Crop Foto",
+      "desc": "Pangkas ke ukuran atau rasio aspek apa pun — seret untuk memilih, langsung di browser-mu.",
+      "metaTitle": "Crop Foto Online — Pangkas Gambar Gratis",
+      "metaDesc": "Crop foto online gratis: pangkas gambar ke ukuran atau rasio apa pun (1:1, 4:3, 16:9) langsung di browser. Tanpa unggah, tanpa watermark.",
+      "sub": "Seret kotak untuk memilih, pilih rasio aspek, lalu pangkas — langsung di browser-mu.",
+      "cta": "Pilih gambar",
+      "busy": "Memangkas…",
+      "download": "Unduh hasil pangkas",
+      "howH2": "Cara memangkas gambar",
+      "howP": "Unggah foto, seret kotak hijau untuk membingkai bagian yang kamu mau, dan pilih rasio seperti 1:1 untuk avatar atau 16:9 untuk thumbnail. Tekan Pangkas lalu unduh — tanpa akun, tanpa watermark.",
+      "privH2": "Privat secara default",
+      "privP": "Pemangkasan berjalan pada canvas di browser-mu — gambar tidak pernah keluar dari perangkatmu."
+    },
+    "rotate-image": {
+      "title": "Putar & Balik Gambar",
+      "desc": "Putar 90° atau balik gambar secara horizontal atau vertikal — di browser-mu.",
+      "metaTitle": "Putar & Balik Gambar — Gratis & Privat",
+      "metaDesc": "Putar gambar 90°, 180°, atau 270° dan balik secara horizontal atau vertikal di browser. Tanpa unggah, tanpa daftar, gratis.",
+      "sub": "Putar 90°, atau balik secara horizontal dan vertikal — instan, di browser-mu.",
+      "cta": "Pilih gambar",
+      "busy": "Memproses…",
+      "download": "Unduh",
+      "howH2": "Cara memutar atau membalik gambar",
+      "howP": "Unggah foto dan ketuk Kiri atau Kanan untuk memutar per 90°, atau Balik H / Balik V untuk mencerminkannya. Pratinjau diperbarui secara instan dan kamu mengunduh hasilnya — tanpa akun, tanpa watermark.",
+      "privH2": "Privat secara default",
+      "privP": "Semuanya berjalan pada canvas di browser-mu — gambar tidak pernah keluar dari perangkatmu."
+    },
+    "color-picker": {
+      "title": "Pemilih Warna Gambar",
+      "desc": "Klik piksel mana pun untuk mengambil warna HEX dan RGB-nya — di browser-mu.",
+      "metaTitle": "Pemilih Warna Gambar — Gratis & Privat",
+      "metaDesc": "Pilih warna dari gambar apa pun dan dapatkan nilai HEX dan RGB. Klik di mana saja pada foto. Berjalan di browser, tanpa unggah.",
+      "sub": "Klik di mana saja pada gambarmu untuk mengambil warna HEX dan RGB-nya. Berjalan di browser-mu.",
+      "cta": "Pilih gambar",
+      "busy": "Memproses…",
+      "download": "Unduh",
+      "howH2": "Cara memilih warna dari gambar",
+      "howP": "Unggah foto atau tangkapan layar dan klik di mana saja pada gambar — cutbg membaca piksel persis itu dan menampilkan nilai HEX dan RGB, siap disalin ke alat desain atau CSS-mu. Setiap warna yang kamu pilih disimpan sebagai swatch di bawah.",
+      "privH2": "Privat secara default",
+      "privP": "Gambar dibaca pada canvas di browser-mu — tidak pernah keluar dari perangkatmu."
+    },
+    "image-to-base64": {
+      "title": "Gambar ke Base64",
+      "desc": "Enkode gambar apa pun menjadi data URI Base64 — siap salin-tempel, di browser kamu.",
+      "metaTitle": "Enkoder Gambar ke Base64 — Gratis & privat",
+      "metaDesc": "Konversi gambar apa pun menjadi data URI Base64 online. Siap ditempel ke CSS atau HTML. Gratis, di browser kamu, tanpa unggah.",
+      "sub": "Enkode gambar menjadi data URI Base64 — siap ditempel ke CSS atau HTML. Berjalan di browser kamu.",
+      "howH2": "Cara mengonversi gambar ke Base64",
+      "howP": "Jatuhkan gambar dan cutbg mengenkodenya menjadi data URI Base64 yang bisa kamu salin langsung ke background-image CSS, sebuah img src, atau payload JSON — tanpa unggah, semua di perangkatmu.",
+      "privH2": "Apakah gambarku diunggah?",
+      "privP": "Tidak — enkode terjadi di browser kamu; gambar tidak pernah meninggalkan perangkatmu."
+    },
+    "circle-crop": {
+      "title": "Potong Lingkaran",
+      "desc": "Potong gambar menjadi lingkaran dengan latar transparan — untuk avatar dan foto profil.",
+      "metaTitle": "Potong Gambar Lingkaran — Gratis & privat",
+      "metaDesc": "Potong gambar apa pun menjadi lingkaran sempurna dengan latar transparan. Bagus untuk avatar dan foto profil. Gratis, di browser kamu.",
+      "sub": "Potong gambar menjadi lingkaran dengan latar transparan — pas untuk avatar. Di browser kamu.",
+      "howH2": "Cara memotong gambar menjadi lingkaran",
+      "howP": "Jatuhkan foto dan cutbg memotongnya menjadi lingkaran di tengah pada latar transparan, siap sebagai PNG untuk foto profil, avatar, dan logo — gratis, tanpa unggah.",
+      "privH2": "Apakah fotoku diunggah?",
+      "privP": "Tidak — pemotongan berjalan di canvas di browser kamu; gambar tidak pernah meninggalkan perangkatmu."
+    },
+    "pixelate-image": {
+      "title": "Buramkan & Piksel Gambar",
+      "desc": "Buramkan atau pikselkan bagian foto — sembunyikan wajah, pelat nomor, dan info sensitif.",
+      "metaTitle": "Buramkan & Piksel Gambar — Gratis & privat",
+      "metaDesc": "Buramkan atau pikselkan bagian foto apa pun untuk menyembunyikan wajah, pelat nomor, atau info sensitif. Gratis, di browser kamu, tanpa unggah.",
+      "sub": "Seret kotak ke wajah, pelat nomor, atau detail pribadi lalu buramkan atau pikselkan — langsung di browser kamu.",
+      "howH2": "Cara memburamkan atau memikselkan bagian gambar",
+      "howP": "Unggah foto, seret kotak ke area yang ingin kamu sembunyikan — wajah, pelat nomor, alamat — dan pilih buramkan atau pikselkan. Unduh gambar yang disensor; tidak ada yang diunggah.",
+      "privH2": "Apakah fotoku diunggah?",
+      "privP": "Tidak — semuanya berjalan di canvas di browser kamu; gambar tidak pernah meninggalkan perangkatmu."
+    },
+    "merge-pdf": {
+      "title": "Gabungkan PDF",
+      "desc": "Gabungkan beberapa file PDF menjadi satu — di browser-mu, tidak ada yang diunggah.",
+      "metaTitle": "Gabungkan File PDF — Gratis & Privat",
+      "metaDesc": "Gabungkan beberapa PDF menjadi satu file secara gratis, langsung di browser-mu. Tanpa unggah, tanpa daftar, tanpa watermark — filemu tetap di perangkatmu.",
+      "sub": "Gabungkan beberapa PDF menjadi satu file, dalam urutan yang kamu pilih — langsung di browser-mu.",
+      "howH2": "Cara menggabungkan file PDF",
+      "howP": "Lepas dua PDF atau lebih dan cutbg menyatukannya menjadi satu file sesuai urutan daftar, sepenuhnya di perangkatmu. Unduh PDF hasil gabungan — gratis, tanpa unggah, tanpa daftar.",
+      "privH2": "Apakah PDF-ku diunggah?",
+      "privP": "Tidak — penggabungan berjalan sepenuhnya di browser-mu memakai pdf-lib; filemu tidak pernah keluar dari perangkatmu."
+    },
+    "split-pdf": {
+      "title": "Pisahkan PDF",
+      "desc": "Pisahkan PDF menjadi halaman tunggal atau ambil rentang halaman — langsung di browser-mu.",
+      "metaTitle": "Pisahkan PDF — Gratis & Privat",
+      "metaDesc": "Pisahkan PDF menjadi halaman terpisah atau ekstrak rentang halaman secara gratis, langsung di browser-mu. Tanpa unggah, tanpa daftar — filemu tetap di perangkatmu.",
+      "sub": "Pisahkan PDF menjadi halaman tunggal, atau ambil hanya halaman yang kamu butuhkan — di browser-mu.",
+      "howH2": "Cara memisahkan PDF",
+      "howP": "Lepas sebuah PDF, lalu simpan setiap halaman sebagai file-nya sendiri (dikembalikan sebagai zip) atau masukkan rentang seperti 1-3,5 untuk mengekstrak hanya halaman itu menjadi satu PDF baru. Semuanya berjalan di perangkatmu.",
+      "privH2": "Apakah PDF-ku diunggah?",
+      "privP": "Tidak — pemisahan berjalan sepenuhnya di browser-mu; file tidak pernah keluar dari perangkatmu."
+    },
+    "pdf-to-jpg": {
+      "title": "PDF ke JPG",
+      "desc": "Konversi setiap halaman PDF menjadi gambar JPG atau PNG — langsung di browser-mu, tanpa unggah.",
+      "metaTitle": "PDF ke JPG — Gratis & Privat",
+      "metaDesc": "Konversi halaman PDF menjadi gambar JPG atau PNG secara gratis, langsung di browser-mu. Setiap halaman menjadi gambar, batch sebagai zip. Tanpa unggah, tanpa daftar.",
+      "sub": "Ubah setiap halaman PDF menjadi gambar JPG atau PNG — di browser-mu, tidak ada yang diunggah.",
+      "howH2": "Cara mengonversi PDF ke JPG",
+      "howP": "Lepas sebuah PDF dan cutbg merender setiap halaman menjadi gambar di perangkatmu — pilih JPG atau PNG dan tingkat kualitas. Unduh satu gambar atau seluruh halaman bersama sebagai zip. Gratis, tanpa unggah, tanpa daftar.",
+      "privH2": "Apakah PDF-ku diunggah?",
+      "privP": "Tidak — halaman dirender pada canvas di browser-mu dengan pdf.js; filemu tidak pernah keluar dari perangkatmu."
+    },
+    "pdf-to-png": {
+      "title": "PDF ke PNG",
+      "desc": "Konversi halaman PDF menjadi gambar PNG lossless — teks tajam, di browser-mu.",
+      "metaTitle": "PDF ke PNG — Gratis & Privat",
+      "metaDesc": "Konversi halaman PDF menjadi gambar PNG lossless secara gratis, langsung di browser-mu. Teks dan diagram tetap tajam, batch sebagai zip. Tanpa unggah, tanpa daftar.",
+      "sub": "Ubah setiap halaman PDF menjadi gambar PNG lossless — teks tajam, di browser-mu.",
+      "howH2": "Cara mengonversi PDF ke PNG",
+      "howP": "Lepas sebuah PDF dan cutbg merender setiap halaman menjadi PNG lossless di perangkatmu — pas untuk dokumen, diagram, dan tangkapan layar yang teksnya harus tetap tajam. Unduh satu gambar atau seluruh halaman sebagai zip. Gratis, tanpa unggah.",
+      "privH2": "Apakah PDF-ku diunggah?",
+      "privP": "Tidak — halaman dirender pada canvas di browser-mu dengan pdf.js; filemu tidak pernah keluar dari perangkatmu."
+    },
+    "jpg-to-pdf": {
+      "title": "JPG ke PDF",
+      "desc": "Gabungkan foto JPG atau PNG menjadi satu PDF — di browser-mu, tidak ada yang diunggah.",
+      "metaTitle": "JPG ke PDF — Gratis & Privat",
+      "metaDesc": "Konversi gambar JPG atau PNG menjadi satu PDF secara gratis, langsung di browser-mu. Satu halaman per gambar, tanpa kompresi ulang. Tanpa unggah, tanpa daftar, tanpa watermark.",
+      "sub": "Gabungkan foto JPG atau PNG menjadi satu PDF, satu halaman per gambar — langsung di browser-mu.",
+      "howH2": "Cara mengonversi JPG ke PDF",
+      "howP": "Lepas satu atau beberapa gambar JPG atau PNG dan cutbg menaruh masing-masing di halamannya sendiri dalam satu PDF, sesuai urutan kamu menambahkannya — tanpa kompresi ulang, di perangkatmu. Unduh PDF secara gratis, tanpa unggah, tanpa daftar.",
+      "privH2": "Apakah gambarku diunggah?",
+      "privP": "Tidak — PDF dibuat di browser-mu dengan pdf-lib; gambarmu tidak pernah keluar dari perangkatmu."
+    },
+    "rotate-pdf": {
+      "title": "Putar PDF",
+      "desc": "Putar setiap halaman PDF dan simpan — langsung di browser-mu, tanpa unggah.",
+      "metaTitle": "Putar PDF — Gratis & Privat",
+      "metaDesc": "Putar halaman PDF 90, 180, atau 270 derajat dan simpan, gratis dan di browser-mu. Tanpa unggah, tanpa daftar, tanpa watermark.",
+      "sub": "Putar setiap halaman PDF dan simpan orientasi baru — di browser-mu, tidak ada yang diunggah.",
+      "howH2": "Cara memutar PDF",
+      "howP": "Lepas sebuah PDF, pilih seberapa jauh memutarnya — 90° kanan, 180°, atau 90° kiri — dan cutbg memutar setiap halaman lalu menyimpannya kembali ke dalam file di perangkatmu. Unduh gratis, tanpa unggah, tanpa daftar.",
+      "privH2": "Apakah PDF-ku diunggah?",
+      "privP": "Tidak — rotasi berjalan di browser-mu memakai pdf-lib; file tidak pernah keluar dari perangkatmu."
+    },
+    "sign-pdf": {
+      "title": "Tanda Tangani PDF",
+      "desc": "Gambar tanda tanganmu dan tempatkan di PDF — secara privat, di browser-mu.",
+      "metaTitle": "Tanda Tangani PDF — Gratis & Privat",
+      "metaDesc": "Gambar tanda tanganmu dan tempatkan di PDF mana pun secara gratis, langsung di browser-mu. Tidak ada yang diunggah — ideal untuk kontrak dan perjanjian. Tanpa daftar.",
+      "sub": "Gambar tanda tanganmu dan letakkan di PDF — secara privat, di browser-mu, tidak ada yang diunggah.",
+      "howH2": "Cara menandatangani PDF",
+      "howP": "Lepas sebuah PDF, gambar tanda tanganmu di kotak dengan mouse atau jari, lalu pilih halaman dan sudut untuk menempatkannya. cutbg membubuhkannya ke dokumen di perangkatmu. Unduh PDF yang sudah ditandatangani secara gratis, tanpa unggah.",
+      "privH2": "Apakah dokumenku diunggah?",
+      "privP": "Tidak — tanda tanganmu dan PDF digabungkan di browser-mu; file tidak pernah keluar dari perangkatmu, yang penting untuk kontrak dan perjanjian."
+    },
+    "delete-pdf-pages": {
+      "title": "Hapus Halaman PDF",
+      "desc": "Hapus halaman dari PDF dan simpan sisanya — langsung di browser Anda, tanpa unggah.",
+      "metaTitle": "Hapus Halaman dari PDF — Gratis dan Privat",
+      "metaDesc": "Hapus halaman dari PDF secara gratis, langsung di browser Anda. Ketik halaman yang ingin dihapus, simpan sisanya. Tanpa unggah, tanpa daftar, tanpa tanda air.",
+      "sub": "Hapus halaman yang tidak Anda butuhkan dan simpan sisanya — di browser Anda, tidak ada yang diunggah.",
+      "howH2": "Cara menghapus halaman dari PDF",
+      "howP": "Letakkan sebuah PDF dan ketik halaman atau rentang yang ingin dihapus, seperti 2,5-7. cutbg menyimpan setiap halaman lainnya dan membangun ulang PDF tanpa halaman tersebut, di perangkat Anda. Unduh gratis, tanpa unggah, tanpa daftar.",
+      "privH2": "Apakah PDF saya diunggah?",
+      "privP": "Tidak — halaman dihapus di browser Anda dengan pdf-lib; file tidak pernah meninggalkan perangkat Anda."
+    },
+    "add-page-numbers": {
+      "title": "Tambahkan Nomor Halaman ke PDF",
+      "desc": "Bubuhkan nomor halaman pada PDF — pilih posisinya, di browser Anda.",
+      "metaTitle": "Tambahkan Nomor Halaman ke PDF — Gratis dan Privat",
+      "metaDesc": "Tambahkan nomor halaman ke PDF secara gratis, langsung di browser Anda. Pilih posisi, nomor awal, dan format 1 / N. Tanpa unggah, tanpa daftar.",
+      "sub": "Tambahkan nomor halaman ke PDF — pilih posisi dan format, semuanya di browser Anda.",
+      "howH2": "Cara menambahkan nomor halaman ke PDF",
+      "howP": "Letakkan sebuah PDF, pilih di mana nomor ditempatkan, nomor mana yang menjadi awal, dan apakah ingin menampilkan total seperti 1 / 12. cutbg menggambar nomor ke setiap halaman di perangkat Anda. Unduh gratis, tanpa unggah, tanpa daftar.",
+      "privH2": "Apakah PDF saya diunggah?",
+      "privP": "Tidak — penomoran berjalan di browser Anda dengan pdf-lib; file tidak pernah meninggalkan perangkat Anda."
+    },
+    "qr-code-generator": {
+      "title": "Pembuat Kode QR",
+      "desc": "Buat kode QR untuk link, teks, Wi-Fi, kartu kontak, email, atau SMS — statis, tidak pernah kedaluwarsa.",
+      "metaTitle": "Pembuat Kode QR — Statis, Tanpa Kedaluwarsa, Tanpa Daftar",
+      "metaDesc": "Kode QR untuk link, teks, Wi-Fi, kontak vCard, email, dan SMS. Statis, tidak pernah kedaluwarsa. Warna dan logo sendiri, PNG atau SVG. Tanpa iklan, tanpa daftar.",
+      "sub": "Link, teks, Wi-Fi, kartu kontak, email, dan SMS. Kodenya statis — tidak pernah kedaluwarsa dan tidak lewat server siapa pun.",
+      "howH2": "Cara membuat kode QR",
+      "howP": "Pilih fungsi kodenya, isi kolom-kolomnya, dan lihat pratinjau berubah saat kamu mengetik. Atur warna, margin, dan koreksi kesalahan, tambahkan logo kalau mau, lalu unduh PNG untuk layar atau SVG untuk cetak.",
+      "privH2": "Apakah dataku dikirim ke mana-mana?",
+      "privP": "Tidak. Kode dibuat di browser-mu — kata sandi Wi-Fi, detail kontak, dan link tidak pernah keluar dari perangkatmu, dan tidak ada akun atau link pelacak di antaranya."
+    }
+  },
+  "faq": {
+    "instagram-grid": [
+      { "q": "Bagaimana cara memposting ubin agar tersusun rapi?", "a": "Unggah ke Instagram dalam urutan terbalik — ubin terakhir (kanan bawah) dulu, ubin pertama (kiri atas) terakhir — agar grid tersusun kembali dengan benar di feed kamu." },
+      { "q": "Bisakah aku membuat ukuran grid lain?", "a": "Ya — atur berapa pun jumlah baris dan kolom, bukan hanya 3×3. Aktifkan Pangkas agar pas supaya setiap ubin berukuran sama." },
+      { "q": "Apakah fotoku diunggah?", "a": "Tidak — gambar diiris pada canvas di browser kamu; gambar tidak pernah meninggalkan perangkatmu." }
+    ],
+    "exif-viewer": [
+      { "q": "Apa yang ditampilkannya?", "a": "Metadata tersembunyi dalam sebuah foto — kamera dan lensa, tanggal pengambilan, pengaturan pencahayaan, perangkat lunak, dan lokasi GPS mana pun, plus dimensi gambar." },
+      { "q": "Bisakah aku melihat di mana sebuah foto diambil?", "a": "Jika foto memuat data GPS, ya — koordinatnya ditampilkan dengan tautan untuk melihatnya di peta. Banyak foto memiliki data lokasi ini tertanam tanpa kamu sadari." },
+      { "q": "Apakah fotoku diunggah?", "a": "Tidak — metadata dibaca di browser kamu; gambar tidak pernah meninggalkan perangkatmu, yang penting saat foto mungkin memuat lokasimu." }
+    ],
+    "compress-pdf": [
+      {
+        "q": "PDF jenis apa yang paling bagus diperkecil dengan ini?",
+        "a": "Dokumen hasil pindaian dan PDF yang penuh gambar, di mana halaman-halamannya pada dasarnya berupa gambar. Setiap halaman dirender ulang sebagai gambar terkompresi, sehingga berkas-berkas itu bisa menyusut drastis ukurannya."
+      },
+      {
+        "q": "Apakah ini akan memperkecil PDF yang hanya berisi teks?",
+        "a": "Biasanya tidak — PDF teks sudah ringkas. Jika mengompres tidak akan membuat berkasnya lebih kecil, cutbg memberitahumu alih-alih mengembalikan berkas yang lebih besar. Pilih tingkat yang lebih kuat untuk penghematan lebih besar pada PDF gambar."
+      },
+      {
+        "q": "Apakah PDF-ku diunggah?",
+        "a": "Tidak — kompresi berjalan sepenuhnya di browser-mu dengan pdf.js dan pdf-lib; berkasnya tidak pernah meninggalkan perangkatmu."
+      }
+    ],
+    "watermark-image": [
+      {
+        "q": "Bisakah aku memberi watermark ke beberapa foto sekaligus?",
+        "a": "Ya — lepas seluruh batch, atur watermark sekali, dan cutbg menerapkan teks yang sama ke setiap gambar lalu mengembalikannya sebagai satu zip."
+      },
+      {
+        "q": "Bisakah aku membuat watermark berulang di seluruh gambar?",
+        "a": "Ya — aktifkan Ubin dan teks dibubuhkan secara diagonal di seluruh foto, yang jauh lebih sulit dipotong daripada satu tanda di sudut."
+      },
+      {
+        "q": "Apakah fotoku diunggah?",
+        "a": "Tidak — watermark digambar pada canvas di browser-mu; gambarmu tidak pernah keluar dari perangkatmu."
+      }
+    ],
+    "remove-background": [
+      {
+        "q": "Apakah penghapus latar belakang ini benar-benar gratis?",
+        "a": "Ya — tanpa batas, resolusi penuh, tanpa watermark, dan tanpa daftar. Berjalan di browser-mu, jadi tidak ada yang perlu dibayar."
+      },
+      {
+        "q": "Apakah fotoku diunggah ke server?",
+        "a": "Tidak. Jaringan saraf berjalan secara lokal di browser-mu lewat WebAssembly, jadi gambar tidak pernah keluar dari perangkatmu."
+      },
+      {
+        "q": "Format gambar apa saja yang didukung?",
+        "a": "JPG, PNG, dan WebP sebagai masukan. Hasilnya selalu PNG transparan yang bisa kamu taruh di atas latar belakang apa pun."
+      }
+    ],
+    "compress-image": [
+      {
+        "q": "Seberapa kecil gambarku bisa diperkecil?",
+        "a": "Biasanya 40 sampai 80% lebih kecil tanpa penurunan kualitas yang terlihat. Geser slider kualitas untuk menyeimbangkan ukuran dan ketajaman."
+      },
+      {
+        "q": "Apakah mendukung JPG, PNG, dan WebP?",
+        "a": "Ya, ketiganya. Slider kualitas paling berpengaruh pada JPG dan WebP; PNG diperkecil terutama dengan mengubah ukuran."
+      },
+      {
+        "q": "Apakah kompresinya privat?",
+        "a": "Ya — berjalan di browser-mu lewat web worker, jadi filemu tidak pernah diunggah."
+      }
+    ],
+    "heic-to-jpg": [
+      {
+        "q": "Kenapa file HEIC-ku tidak bisa dibuka?",
+        "a": "HEIC adalah format foto default Apple dan banyak aplikasi serta Windows tidak bisa membacanya. Mengonversi ke JPG membuat foto bisa dibuka di mana saja."
+      },
+      {
+        "q": "Bisakah aku mengonversi HEIC ke PNG juga?",
+        "a": "Ya — pilih JPG atau PNG sebagai format keluaran."
+      },
+      {
+        "q": "Apakah fotoku diunggah ke suatu tempat?",
+        "a": "Tidak. Proses decoding dan konversi terjadi sepenuhnya di browser-mu; file tidak pernah keluar dari perangkatmu."
+      }
+    ],
+    "convert-image": [
+      {
+        "q": "Antara format apa saja aku bisa mengonversi?",
+        "a": "PNG, JPG, dan WebP. WebP menghasilkan file terkecil, PNG mempertahankan transparansi, dan JPG berfungsi di mana saja."
+      },
+      {
+        "q": "Apakah ada batas ukuran file?",
+        "a": "Tidak ada batas tetap — pemrosesan berjalan lokal, hanya dibatasi oleh memori perangkatmu."
+      },
+      {
+        "q": "Apakah gambarku diunggah?",
+        "a": "Tidak — konversi berjalan pada canvas di browser-mu."
+      }
+    ],
+    "resize-image": [
+      {
+        "q": "Bisakah aku mempertahankan rasio aspek?",
+        "a": "Ya — biarkan \"kunci rasio\" aktif dan dimensi lainnya diperbarui otomatis agar gambar tidak melar."
+      },
+      {
+        "q": "Format apa yang dihasilkan?",
+        "a": "JPG dan PNG. Keluaran mempertahankan format asli gambarmu."
+      },
+      {
+        "q": "Apakah pengubahan ukuran dilakukan di server kalian?",
+        "a": "Tidak — berjalan pada canvas di browser-mu, jadi gambar tidak pernah keluar dari perangkatmu."
+      }
+    ],
+    "remove-metadata": [
+      {
+        "q": "Metadata apa saja yang dihapus?",
+        "a": "Data EXIF, termasuk lokasi GPS, model kamera, dan cap waktu — semua yang disematkan oleh ponsel atau kameramu."
+      },
+      {
+        "q": "Kenapa harus menghapus metadata foto?",
+        "a": "Untuk melindungi lokasi dan privasimu sebelum memposting foto; foto yang dibagikan sering masih memuat koordinat GPS yang persis."
+      },
+      {
+        "q": "Apakah alat ini benar-benar privat?",
+        "a": "Ya — berbeda dari alat yang mengunggah filemu, alat ini meng-encode ulang gambar secara lokal di browser-mu dan menghapus metadata di sana."
+      }
+    ],
+    "favicon-generator": [
+      {
+        "q": "Ukuran apa saja yang dihasilkan?",
+        "a": "Favicon 16, 32, dan 48px, ikon Apple touch 180px, serta ikon 192 dan 512px untuk Android dan PWA."
+      },
+      {
+        "q": "Apa yang aku unduh?",
+        "a": "Satu zip berisi setiap ukuran dalam PNG, site.webmanifest siap pakai, dan tag HTML persis untuk ditempel di bagian head halamanmu."
+      },
+      {
+        "q": "Apakah logoku diunggah?",
+        "a": "Tidak — setiap ukuran dihasilkan secara lokal di browser-mu."
+      }
+    ],
+    "image-to-pdf": [
+      {
+        "q": "Bisakah aku menggabungkan beberapa gambar menjadi satu PDF?",
+        "a": "Ya — lepas beberapa gambar JPG atau PNG dan cutbg menaruh masing-masing di halamannya sendiri dalam satu PDF, sesuai urutan kamu menambahkannya."
+      },
+      {
+        "q": "Format gambar apa saja yang didukung?",
+        "a": "JPG dan PNG disematkan langsung; format lain dikonversi otomatis sebelum ditambahkan."
+      },
+      {
+        "q": "Apakah gambarku diunggah?",
+        "a": "Tidak — PDF dibuat sepenuhnya di browser-mu; tidak ada yang keluar dari perangkatmu."
+      }
+    ],
+    "crop-image": [
+      {
+        "q": "Bisakah aku memangkas ke rasio aspek tertentu?",
+        "a": "Ya — pilih preset seperti 1:1, 4:3, 3:2, atau 16:9, atau biarkan Bebas untuk menyeret persegi panjang apa pun yang kamu mau."
+      },
+      {
+        "q": "Apakah memangkas menurunkan kualitas?",
+        "a": "Tidak — piksel asli di dalam pilihanmu dipertahankan pada resolusi penuh; hanya area di luar kotak yang dihapus."
+      },
+      {
+        "q": "Apakah fotoku diunggah?",
+        "a": "Tidak — pemangkasan berjalan pada canvas di browser-mu; gambar tidak pernah keluar dari perangkatmu."
+      }
+    ],
+    "rotate-image": [
+      {
+        "q": "Bisakah aku memutar ke sudut mana pun?",
+        "a": "Kamu bisa memutar per 90° (kiri atau kanan) dan membalik secara horizontal atau vertikal — perbaikan paling umum untuk foto ponsel yang miring."
+      },
+      {
+        "q": "Apakah memutar menurunkan kualitas?",
+        "a": "Rotasi 90° dan pembalikan tidak kehilangan piksel; menyimpan ulang JPG memakai kualitas tinggi, jadi perbedaannya tidak terlihat."
+      },
+      {
+        "q": "Apakah fotoku diunggah?",
+        "a": "Tidak — semuanya berjalan pada canvas di browser-mu; gambar tidak pernah keluar dari perangkatmu."
+      }
+    ],
+    "color-picker": [
+      {
+        "q": "Format warna apa yang aku dapatkan?",
+        "a": "Baik HEX (seperti #3ba55d) maupun nilai RGB dari setiap piksel yang kamu klik, siap ditempel ke CSS atau alat desain."
+      },
+      {
+        "q": "Bisakah aku memilih beberapa warna?",
+        "a": "Ya — setiap warna yang kamu klik disimpan sebagai swatch, jadi kamu bisa membuat palet kecil dari sebuah gambar."
+      },
+      {
+        "q": "Apakah gambarku diunggah?",
+        "a": "Tidak — pemilih membaca piksel dari canvas di browser-mu; gambar tidak pernah keluar dari perangkatmu."
+      }
+    ],
+    "image-to-base64": [
+      {
+        "q": "Apa itu data URI Base64?",
+        "a": "Enkode teks dari gambarmu yang bisa kamu tempel langsung ke CSS atau HTML, jadi gambar termuat tanpa file atau permintaan terpisah."
+      },
+      {
+        "q": "Format apa saja yang bisa dienkode?",
+        "a": "Gambar apa pun yang bisa dibaca browser — PNG, JPG, WebP, GIF, SVG, dan lainnya. Data URI mempertahankan format asli."
+      },
+      {
+        "q": "Apakah gambarku diunggah?",
+        "a": "Tidak — file dibaca dan dienkode secara lokal di browser kamu; tidak pernah meninggalkan perangkatmu."
+      }
+    ],
+    "circle-crop": [
+      {
+        "q": "Apakah lingkarannya berlatar transparan?",
+        "a": "Ya — area di luar lingkaran sepenuhnya transparan, jadi PNG jatuh bersih di atas warna atau bingkai avatar apa pun."
+      },
+      {
+        "q": "Bagus untuk apa?",
+        "a": "Foto profil, avatar, logo bulat, dan stiker — di mana pun kamu butuh gambar lingkaran."
+      },
+      {
+        "q": "Apakah fotoku diunggah?",
+        "a": "Tidak — pemotongan berjalan di canvas di browser kamu; gambar tidak pernah meninggalkan perangkatmu."
+      }
+    ],
+    "pixelate-image": [
+      {
+        "q": "Bisakah aku memburamkan atau memikselkan satu area saja?",
+        "a": "Ya — seret kotak ke area persis yang ingin kamu sembunyikan (wajah, pelat, atau detail) dan hanya area itu yang diburamkan atau dipikselkan."
+      },
+      {
+        "q": "Apakah bagian yang disembunyikan benar-benar hilang?",
+        "a": "Buram dan piksel menulis ulang piksel di area terpilih, jadi detail asli tidak bisa dipulihkan dari gambar yang diekspor."
+      },
+      {
+        "q": "Apakah fotoku diunggah?",
+        "a": "Tidak — semuanya berjalan di canvas di browser kamu; gambar tidak pernah meninggalkan perangkatmu."
+      }
+    ],
+    "merge-pdf": [
+      {
+        "q": "Dalam urutan apa PDF digabungkan?",
+        "a": "Sesuai urutan tampil setelah kamu menambahkannya — daftar menunjukkan urutan persis, dari atas ke bawah, yang akan diikuti file hasil gabungan."
+      },
+      {
+        "q": "Apakah ada batas berapa banyak PDF yang bisa aku gabungkan?",
+        "a": "Tidak ada batas tetap — gabungkan sebanyak yang kamu mau. Karena semuanya berjalan di browser-mu, file yang sangat besar hanya dibatasi oleh memori perangkatmu."
+      },
+      {
+        "q": "Apakah PDF-ku diunggah?",
+        "a": "Tidak — penggabungan terjadi sepenuhnya di browser-mu memakai pdf-lib; filemu tidak pernah keluar dari perangkatmu."
+      }
+    ],
+    "split-pdf": [
+      {
+        "q": "Bisakah aku mengambil hanya beberapa halaman?",
+        "a": "Ya — pilih Ekstrak halaman dan masukkan rentang seperti 1-3,5 untuk mendapatkan persis halaman itu sebagai satu PDF baru."
+      },
+      {
+        "q": "Bagaimana cara mendapatkan setiap halaman sebagai file-nya sendiri?",
+        "a": "Pilih Setiap halaman terpisah dan cutbg menyimpan tiap halaman sebagai PDF-nya sendiri, dikembalikan bersama dalam satu zip."
+      },
+      {
+        "q": "Apakah PDF-ku diunggah?",
+        "a": "Tidak — pemisahan berjalan sepenuhnya di browser-mu; file tidak pernah keluar dari perangkatmu."
+      }
+    ],
+    "pdf-to-jpg": [
+      {
+        "q": "Apakah setiap halaman dikonversi?",
+        "a": "Ya — setiap halaman PDF menjadi gambarnya sendiri. Satu halaman menghasilkan satu file; beberapa halaman dikembalikan bersama dalam satu zip."
+      },
+      {
+        "q": "JPG atau PNG, dan kualitas apa?",
+        "a": "Pilih salah satu format dan tingkat kualitas. JPG lebih kecil dan paling cocok untuk hasil scan dan foto; PNG lossless dan menjaga teks tetap tajam. Kualitas lebih tinggi merender setiap halaman pada ukuran yang lebih besar."
+      },
+      {
+        "q": "Apakah PDF-ku diunggah?",
+        "a": "Tidak — halaman dirender pada canvas di browser-mu dengan pdf.js; file tidak pernah keluar dari perangkatmu."
+      }
+    ],
+    "pdf-to-png": [
+      {
+        "q": "Kenapa memilih PNG daripada JPG?",
+        "a": "PNG bersifat lossless, jadi teks dan garis tajam tetap jelas tanpa artefak kompresi — ideal untuk dokumen, diagram, dan tangkapan layar. JPG lebih kecil tapi lebih lembut, lebih cocok untuk hasil scan yang banyak fotonya."
+      },
+      {
+        "q": "Apakah setiap halaman menjadi PNG terpisah?",
+        "a": "Ya — setiap halaman dirender menjadi PNG-nya sendiri. Satu halaman langsung diunduh; beberapa halaman dikembalikan bersama dalam satu zip."
+      },
+      {
+        "q": "Apakah PDF-ku diunggah?",
+        "a": "Tidak — halaman dirender pada canvas di browser-mu dengan pdf.js; file tidak pernah keluar dari perangkatmu."
+      }
+    ],
+    "jpg-to-pdf": [
+      {
+        "q": "Bisakah aku menggabungkan beberapa JPG menjadi satu PDF?",
+        "a": "Ya — lepas beberapa gambar JPG atau PNG dan cutbg menaruh masing-masing di halamannya sendiri dalam satu PDF, sesuai urutan kamu menambahkannya."
+      },
+      {
+        "q": "Apakah kualitas gambar berkurang?",
+        "a": "Tidak — JPG disematkan ke dalam PDF apa adanya, tanpa kompresi ulang, jadi halamannya tampak persis seperti aslinya."
+      },
+      {
+        "q": "Apakah gambarku diunggah?",
+        "a": "Tidak — PDF dibuat di browser-mu dengan pdf-lib; gambarmu tidak pernah keluar dari perangkatmu."
+      }
+    ],
+    "rotate-pdf": [
+      {
+        "q": "Apakah setiap halaman diputar?",
+        "a": "Ya — rotasi yang dipilih diterapkan ke semua halaman sekaligus, di atas rotasi yang sudah ada, lalu disimpan kembali ke dalam PDF."
+      },
+      {
+        "q": "Apakah rotasinya tetap saat aku membuka file lagi?",
+        "a": "Ya — orientasi baru ditulis ke dalam PDF itu sendiri, jadi tetap terputar di setiap penampil."
+      },
+      {
+        "q": "Apakah PDF-ku diunggah?",
+        "a": "Tidak — rotasi berjalan di browser-mu memakai pdf-lib; file tidak pernah keluar dari perangkatmu."
+      }
+    ],
+    "sign-pdf": [
+      {
+        "q": "Bagaimana cara menambahkan tanda tanganku?",
+        "a": "Gambar dengan mouse atau jari di kotak tanda tangan, lalu pilih halaman dan sudut untuk menempatkannya. cutbg membubuhkannya ke PDF untukmu."
+      },
+      {
+        "q": "Apakah ini tanda tangan elektronik yang mengikat secara hukum?",
+        "a": "Ini menempatkan tanda tangan gambar yang terlihat, yang cocok untuk kebanyakan dokumen sehari-hari. Ini tidak menambahkan sertifikat digital kriptografis, jadi untuk penandatanganan yang diatur secara hukum gunakan layanan berbasis sertifikat."
+      },
+      {
+        "q": "Apakah dokumenku diunggah?",
+        "a": "Tidak — tanda tanganmu dan PDF digabungkan di browser-mu; file tidak pernah keluar dari perangkatmu, yang penting untuk kontrak dan perjanjian."
+      }
+    ],
+    "delete-pdf-pages": [
+      {
+        "q": "Bagaimana cara memilih halaman yang akan dihapus?",
+        "a": "Ketik nomor halaman atau rentang yang ingin dihapus, seperti 2,5-7. cutbg menyimpan setiap halaman lainnya dan membangun ulang PDF tanpa halaman yang Anda daftarkan."
+      },
+      {
+        "q": "Bisakah saya menghapus halaman dari bagian tengah?",
+        "a": "Ya — halaman apa pun yang Anda daftarkan akan dihapus dan halaman yang tersisa merapat secara berurutan, jadi halaman 8 mengikuti halaman 4 tanpa celah."
+      },
+      {
+        "q": "Apakah PDF saya diunggah?",
+        "a": "Tidak — halaman dihapus di browser Anda dengan pdf-lib; file tidak pernah meninggalkan perangkat Anda."
+      }
+    ],
+    "add-page-numbers": [
+      {
+        "q": "Di mana nomor halaman ditempatkan?",
+        "a": "Di mana pun Anda pilih — salah satu dari enam sudut atau bagian tengah, atas atau bawah. Anda juga bisa mulai menghitung dari nomor mana pun dan menampilkan total seperti 1 / 12."
+      },
+      {
+        "q": "Apakah nomor tetap ada saat saya membagikan PDF?",
+        "a": "Ya — nomor digambar ke dalam PDF itu sendiri, jadi nomor muncul di setiap penampil dan tercetak dengan benar."
+      },
+      {
+        "q": "Apakah PDF saya diunggah?",
+        "a": "Tidak — penomoran berjalan di browser Anda dengan pdf-lib; file tidak pernah meninggalkan perangkat Anda."
+      }
+    ],
+    "qr-code-generator": [
+      {
+        "q": "Apakah kode QR ini bisa kedaluwarsa?",
+        "a": "Tidak. Kodenya statis: link atau teks ditulis langsung di dalam kode, bukan di link pendek di server orang lain. Kode berfungsi selama tujuannya masih berfungsi."
+      },
+      {
+        "q": "Bisakah aku mengubah tujuan kode setelah dicetak?",
+        "a": "Tidak — untuk itu butuh kode dinamis, yang mengalihkan lewat layanan yang membuatmu bergantung padanya. Dengan kode statis, kalau link berubah kamu buat kode baru, jadi tes dulu sebelum mencetak dalam jumlah banyak."
+      },
+      {
+        "q": "Apakah logo membuat kode tidak bisa dipindai?",
+        "a": "Dengan logo, koreksi kesalahan diatur ke H, yang tahan sekitar 30% bagian kode tertutup; logonya memakan 20% lebar kode. Pakai warna gelap di atas terang dan pindai hasil cetak percobaan dulu."
+      }
+    ]
+  },
+  "presetCompress": {
+    "metaTitle": "Kompres Foto {size} Online (JPG, PNG) — Gratis",
+    "metaDesc": "Kompres JPG, PNG atau WebP ke {size} atau kurang — {use}. Gratis di browser: tanpa unggah, tanpa watermark.",
+    "h1": "Kompres Foto ke {size}",
+    "sub": "Perkecil JPG atau PNG apa pun hingga sekitar {size} — instan, di browser Anda. Tidak ada yang diunggah.",
+    "howH2": "Cara mengompres gambar ke {size}",
+    "howP": "Letakkan satu atau beberapa gambar dan cutbg mengompres ulang masing-masing di perangkat Anda hingga mendekati {size}, mempertahankan kualitas sebaik mungkin. Unduh gratis — tanpa watermark, tanpa daftar.",
+    "privH2": "Apakah file saya diunggah?",
+    "privP": "Tidak — kompresi berjalan sepenuhnya di browser Anda; gambar Anda tidak pernah meninggalkan perangkat.",
+    "faq1q": "Apakah mengompres ke {size} gratis?",
+    "faq1a": "Ya — tanpa batas, tanpa watermark, dan tanpa daftar. Berjalan di browser Anda, jadi tidak ada yang perlu dibayar.",
+    "faq2q": "Apakah gambar akan tepat {size}?",
+    "faq2a": "cutbg mendekati {size} sebisa mungkin tanpa merusak kualitas. File akhir berada pas di atau sedikit di bawah target.",
+    "faq3q": "Apakah Anda mengunggah gambar saya?",
+    "faq3a": "Tidak. Semuanya terjadi di perangkat Anda; file Anda tidak pernah dikirim ke server.",
+    "related": "Ukuran target lainnya",
+    "target": "Ukuran target",
+    "result": "Dikompres ke",
+    "unitKB": "KB",
+    "unitMB": "MB"
+  },
+  "presetResize": {
+    "metaTitle": "Ubah Ukuran Gambar ke {dims} ({name}) — Gratis & Privat",
+    "metaDesc": "Ubah ukuran foto apa pun tepat ke {dims} px untuk {name}: isi (dipotong) atau pas (tanpa potong). Gratis, di browser, tanpa unggah.",
+    "h1": "Ubah Ukuran Gambar ke {dims} ({name})",
+    "sub": "Ubah ukuran foto apa pun ke {dims} px untuk {name} — instan, di browser Anda. Tidak ada yang diunggah.",
+    "howH2": "Cara mengubah ukuran gambar ke {dims}",
+    "howP": "Letakkan sebuah gambar dan cutbg menskalakannya ke {dims} px di perangkat Anda. Pilih Isi untuk memotong ke ukuran persis, atau Muat untuk mempertahankan seluruh gambar dengan padding. Unduh gratis — tanpa watermark.",
+    "privH2": "Apakah file saya diunggah?",
+    "privP": "Tidak — pengubahan ukuran berjalan sepenuhnya di browser Anda pada sebuah canvas; gambar Anda tidak pernah meninggalkan perangkat.",
+    "faq1q": "Apakah mengubah ukuran ke {dims} gratis?",
+    "faq1a": "Ya — tanpa batas, tanpa watermark, dan tanpa daftar. Berjalan di browser Anda.",
+    "faq2q": "Isi atau Muat — apa bedanya?",
+    "faq2a": "Isi menskalakan dan memotong di tengah tepat ke {dims} px. Muat menskalakan seluruh gambar agar pas di dalam {dims} px dan menambahkan padding pada sisanya, jadi tidak ada yang terpotong.",
+    "faq3q": "Apakah Anda mengunggah gambar saya?",
+    "faq3a": "Tidak. Semuanya terjadi di perangkat Anda; file Anda tidak pernah dikirim ke server.",
+    "related": "Ukuran lainnya",
+    "fill": "Isi (potong)",
+    "fit": "Muat (tanpa potong)",
+    "photoMetaTitle": "Pas Foto {phys} ({dims} px) Online — Gratis",
+    "photoMetaDesc": "Buat pas foto {phys} 300 DPI ({dims} px) untuk kartu identitas, visa, dan formulir pendaftaran. Gratis, di browser: tanpa unggah, tanpa watermark.",
+    "photoName": "pas foto {phys}",
+    "unitCm": "cm",
+    "unitMm": "mm",
+    "underLimit": "JPEG di bawah {size} — sesuai batas formulir"
+  },
+  "blog": {
+    "title": "Blog",
+    "sub": "Panduan dan tips untuk mengedit gambar di browser-mu — gratis dan privat.",
+    "metaTitle": "Blog — Tips & Panduan Gambar Gratis",
+    "metaDesc": "Panduan dan tips tentang menghapus latar belakang, mengompres, mengonversi, dan mengedit gambar — gratis, privat, langsung di browser-mu.",
+    "ctaSub": "Berjalan di browser Anda: gratis, tanpa unggah, tanpa watermark.",
+    "ctaButton": "Buka alat"
+  },
+  "presetNotes": {
+    "10kb": "10 KB sangat ringan — pas untuk tanda tangan email, favicon, dan avatar forum yang menghitung setiap kilobyte. cutbg memangkas file sekecil ini sambil menjaganya tetap setajam yang diizinkan format.",
+    "20kb": "20 KB cocok untuk thumbnail kecil, ikon, dan footer email yang harus tetap mungil. Cukup kecil untuk termuat seketika namun masih bagus untuk grafik sederhana.",
+    "100kb": "100 KB adalah batas unggah yang sering ditemukan di forum, webmail lama, dan banyak portal pemerintah atau lamaran kerja. Menyisakan ruang untuk foto berkualitas layak tanpa menabrak batas.",
+    "250kb": "250 KB memenuhi kebanyakan aturan unggah sistem manajemen konten dan marketplace sambil mempertahankan detail yang terlihat.",
+    "1mb": "1 MB adalah batas lampiran atau unggah formulir yang umum dan menyisakan banyak ruang untuk detail, jadi kehilangan kualitas sangat kecil.",
+    "2mb": "2 MB adalah batas yang sering dipakai untuk unggahan formulir, aplikasi, dan portal dokumen, dengan nyaman memuat foto beresolusi tinggi.",
+    "5mb": "5 MB mencakup kebanyakan batas lampiran email dan unggahan foto beresolusi tinggi, jadi kamu jarang mengorbankan kualitas yang terlihat.",
+    "instagram-post": "1080×1080 adalah postingan feed Instagram persegi klasik — ukuran serbaguna paling aman yang selalu tampak pas di grid.",
+    "instagram-story": "1080×1920 adalah ukuran layar penuh 9:16 untuk Instagram dan Facebook Stories serta sampul Reels.",
+    "1920x1080": "1920×1080 adalah Full HD (1080p) — standar untuk wallpaper, latar slide, dan frame video.",
+    "512x512": "512×512 adalah ukuran ikon dan avatar standar serta ukuran input umum untuk model gambar AI.",
+    "linkedin-post": "1200×627 adalah ukuran yang disarankan untuk gambar tautan bagikan dan postingan LinkedIn.",
+    "passport-photo": "600×600 sesuai dengan foto paspor dan visa AS 2×2 inci pada 300 DPI. Foto di depan dinding polos berwarna terang: kantor paspor menolak foto dengan latar yang diedit. Hasilnya selalu JPEG di bawah 240 KB, batas formulir visa AS DS-160.",
+    "whatsapp-dp": "500×500 adalah persegi bersih untuk foto profil WhatsApp (DP) yang tetap tajam saat dipotong menjadi lingkaran.",
+    "4k": "3840×2160 adalah 4K UHD, untuk layar besar, wallpaper, dan ekspor beresolusi tinggi.",
+    "3x4-cm": "354×472 px adalah pas foto 3x4 cm pada 300 DPI — ukuran umum untuk dokumen dan pendaftaran. Dicetak pada 300 DPI hasilnya tepat 3x4 cm; cek aturan warna latar dan ukuran file di formulir yang Anda isi.",
+    "4x6-cm": "472×709 px adalah pas foto 4x6 cm pada 300 DPI, dipakai untuk banyak kartu, ijazah, dan formulir pendaftaran. Dicetak pada 300 DPI hasilnya tepat 4x6 cm; cek aturan warna latar dan ukuran file di formulirnya."
+  },
+  "ui": {
+    "pdf": {
+      "common": {
+        "choosePdf": "Pilih PDF",
+        "choosePdfs": "Pilih PDF",
+        "changePdf": "Ganti PDF",
+        "changePdfs": "Ganti PDF",
+        "chooseImages": "Pilih gambar",
+        "downloadPdf": "Unduh PDF",
+        "pageCount": "{n} halaman",
+        "page": "Halaman",
+        "loadingEngine": "Memuat mesin…",
+        "positions": {
+          "bottomCenter": "bawah tengah",
+          "bottomRight": "kanan bawah",
+          "bottomLeft": "kiri bawah",
+          "topCenter": "atas tengah",
+          "topRight": "kanan atas",
+          "topLeft": "kiri atas"
+        }
+      },
+      "errors": {
+        "encrypted": "PDF ini dilindungi kata sandi atau terenkripsi. Hapus dulu perlindungannya (buka lalu simpan atau cetak sebagai PDF baru), kemudian coba lagi.",
+        "inFile": "“{name}”: {msg}",
+        "renderPage": "Halaman {n} tidak dapat dirender — mungkin terlalu besar untuk perangkat ini.",
+        "imageTooLarge": "Gambar ini terlalu besar untuk dikonversi di perangkat ini.",
+        "notPdf": "Silakan pilih file PDF.",
+        "notPdfs": "Silakan pilih file PDF.",
+        "invalidRange": "Rentang tidak valid: “{part}”",
+        "outOfRange": "Halaman {p} di luar rentang (1–{n}).",
+        "merge": "File ini tidak dapat digabungkan. Pastikan semuanya PDF yang valid dan tidak terkunci.",
+        "split": "PDF ini tidak dapat dipisah. Pastikan PDF-nya valid dan tidak terkunci.",
+        "convert": "PDF ini tidak dapat dikonversi. Pastikan PDF-nya valid dan tidak terkunci.",
+        "compress": "PDF ini tidak dapat dikompres. Pastikan PDF-nya valid dan tidak terkunci.",
+        "rotate": "PDF ini tidak dapat diputar. Pastikan PDF-nya valid dan tidak terkunci.",
+        "sign": "PDF ini tidak dapat ditandatangani. Pastikan PDF-nya valid dan tidak terkunci.",
+        "number": "PDF ini tidak dapat diberi nomor. Pastikan PDF-nya valid dan tidak terkunci.",
+        "edit": "PDF ini tidak dapat diedit. Pastikan PDF-nya valid dan tidak terkunci.",
+        "build": "PDF tidak dapat dibuat. Coba gambar lain.",
+        "buildShort": "PDF tidak dapat dibuat."
+      },
+      "merge": {
+        "busy": "Menggabungkan…",
+        "selected": "{n} PDF dipilih — digabung sesuai urutan yang ditampilkan",
+        "resultFrom": "{n} PDF",
+        "resultTo": "1 PDF, {n} halaman",
+        "download": "Unduh PDF gabungan"
+      },
+      "split": {
+        "busy": "Memisahkan…",
+        "each": "Setiap halaman terpisah",
+        "range": "Ambil halaman",
+        "pages": "Halaman",
+        "placeholder": "mis. 1-3,5",
+        "splitBtn": "Pisah per halaman",
+        "extractBtn": "Ambil halaman",
+        "result": "{count} diambil",
+        "resultPages": "{n} halaman",
+        "needPages": "Masukkan minimal satu halaman, mis. 1-3,5"
+      },
+      "toImage": {
+        "busy": "Mengonversi…",
+        "format": "Format",
+        "quality": "Kualitas",
+        "standard": "Standar",
+        "high": "Tinggi",
+        "max": "Maksimal",
+        "rendering": "Merender halaman {i} dari {n}…",
+        "result": "{n} halaman",
+        "download": "Unduh {fmt}"
+      },
+      "fromImages": {
+        "busy": "Membuat PDF…",
+        "selected": "{n} gambar — masing-masing satu halaman, sesuai urutan",
+        "pageSize": "Ukuran halaman",
+        "letter": "US Letter",
+        "sameAsImage": "Sama dengan gambar",
+        "result": "{n} gambar"
+      },
+      "rotate": {
+        "busy": "Memutar…",
+        "rotate": "Putar",
+        "right": "90° ke kanan",
+        "left": "90° ke kiri",
+        "result": "Semua {n} halaman diputar {angle}"
+      },
+      "sign": {
+        "busy": "Menandatangani…",
+        "draw": "Gambar tanda tanganmu",
+        "clear": "Hapus",
+        "where": "Posisi",
+        "size": "Ukuran",
+        "place": "Tempatkan tanda tangan",
+        "result": "Tanda tangan ditambahkan ke halaman {page}",
+        "download": "Unduh PDF bertanda tangan"
+      },
+      "compress": {
+        "busy": "Mengompres…",
+        "level": "Kompresi",
+        "less": "Rendah (kualitas lebih baik)",
+        "recommended": "Disarankan",
+        "more": "Tinggi",
+        "extreme": "Ekstrem",
+        "stage": "Mengompres halaman {i} dari {n}…",
+        "alreadyCompact": "PDF ini sudah ringkas — kemungkinan berbasis teks, dan merasterisasinya tidak akan membuatnya lebih kecil. Alat ini memperkecil PDF hasil pindaian dan yang penuh gambar.",
+        "original": "Asli",
+        "compressed": "Terkompres",
+        "saved": "Hemat",
+        "rasterWarning": "Halaman disimpan sebagai gambar: teks di PDF terkompres tidak bisa lagi dipilih, dicari, atau disalin, dan tautan tidak berfungsi.",
+        "download": "Unduh PDF terkompres"
+      },
+      "delete": {
+        "busy": "Mengedit…",
+        "label": "Hapus halaman",
+        "placeholder": "mis. 2,5-7",
+        "button": "Hapus halaman",
+        "result": "Tersisa {num} halaman",
+        "needPages": "Masukkan halaman yang ingin dihapus, mis. 2,5-7",
+        "cannotDeleteAll": "Kamu tidak bisa menghapus semua halaman."
+      },
+      "numbers": {
+        "busy": "Memberi nomor…",
+        "position": "Posisi",
+        "startAt": "Mulai dari",
+        "showTotal": "Tampilkan total (1 / N)",
+        "result": "Nomor halaman ditambahkan ke {n} halaman"
+      }
+    },
+    "img": {
+      "common": {
+        "chooseImage": "Pilih gambar",
+        "chooseImages": "Pilih gambar",
+        "chooseAnother": "Pilih yang lain",
+        "working": "Memproses…",
+        "download": "Unduh",
+        "downloadPng": "Unduh PNG",
+        "copy": "Salin",
+        "copied": "Tersalin!",
+        "convertTo": "Ubah ke",
+        "convertedTo": "Diubah ke {fmt}",
+        "downscaledMany": "Beberapa gambar besar diperkecil agar muat dalam batas canvas browser 16,7 MP.",
+        "errRead": "Gambar ini tidak bisa dibaca.",
+        "errProcess": "Gambar ini tidak bisa diproses.",
+        "errGeneric": "Terjadi kesalahan.",
+        "metaRemoved": "Data EXIF dan GPS dihapus"
+      },
+      "err": {
+        "svg": "File SVG ini tidak bisa dibaca.",
+        "decode": "Gambar ini tidak bisa dibaca — file mungkin rusak atau formatnya tidak didukung.",
+        "encode": "Gambar tidak bisa dienkode — mungkin terlalu besar untuk browser ini.",
+        "unsupportedEncode": "Browser Anda tidak bisa membuat gambar {fmt}. Coba format lain, atau browser lain (Chrome, Firefox).",
+        "scaled": "Gambar besar: diperkecil dari {ow}×{oh} menjadi {w}×{h} px — browser (terutama Safari di iPhone) tidak bisa menggambar apa pun di atas 16,7 megapiksel.",
+        "heicEmpty": "Tidak ada gambar di dalam file HEIC ini.",
+        "heicDecode": "File HEIC ini tidak bisa didekode."
+      },
+      "compress": {
+        "quality": "Kualitas",
+        "target": "Target",
+        "maxSide": "Sisi maks. (px)",
+        "original": "asli",
+        "missedOne": "Gambar ini tidak bisa dibuat di bawah {limit} bahkan dalam ukuran sangat kecil — hasilnya adalah yang terkecil yang bisa kami buat.",
+        "missedMany": "{n} gambar tidak bisa dibuat di bawah {limit} bahkan dalam ukuran sangat kecil — hasilnya adalah yang terkecil yang bisa kami buat.",
+        "savedTotal": "{n} gambar · hemat {pct} total",
+        "originalLabel": "Asli",
+        "compressed": "Terkompresi",
+        "saved": "Hemat",
+        "fromSize": "(dari {size}, −{pct}%)",
+        "presetsHeading": "Kompres ke ukuran target",
+        "errFailed": "Kompresi gagal. Coba gambar lain."
+      },
+      "convert": {
+        "notSupported": "{fmt} (tidak didukung browser ini)",
+        "transparencyLong": "{fmt} mempertahankan transparansi. Beberapa aplikasi (Telegram, galeri ponsel) menampilkan area transparan sebagai hitam — filenya baik-baik saja. Ubah ke JPG jika ingin latar putih polos.",
+        "transparencyShort": ".{ext} mempertahankan transparansi. Beberapa aplikasi menampilkan area transparan sebagai hitam — filenya baik-baik saja.",
+        "downscaledN": "{n} gambar besar diperkecil agar muat dalam batas canvas browser 16,7 MP.",
+        "imagesTo": "{n} gambar → {fmt}",
+        "errConvert": "Gambar ini tidak bisa diubah.",
+        "errConvertMany": "File-file ini tidak bisa diubah."
+      },
+      "resize": {
+        "original": "asli {w}×{h}",
+        "target": "target {dims} px",
+        "w": "L",
+        "h": "T",
+        "lockRatio": "kunci rasio",
+        "scale": "Skala",
+        "resize": "Ubah ukuran",
+        "presetsHeading": "Ubah ke ukuran preset",
+        "errMinSize": "Masukkan lebar dan tinggi minimal 1 px.",
+        "overLimit": "{w}×{h} melebihi batas 16,7 megapiksel yang bisa digambar browser — diubah menjadi {fw}×{fh}.",
+        "errResize": "Ukuran gambar ini tidak bisa diubah."
+      },
+      "crop": {
+        "free": "Bebas",
+        "selection": "pilihan {w}×{h} px",
+        "crop": "Pangkas",
+        "errCrop": "Gambar ini tidak bisa dipangkas."
+      },
+      "rotate": {
+        "left": "Kiri",
+        "right": "Kanan",
+        "flipH": "Balik H",
+        "flipV": "Balik V"
+      },
+      "pixelate": {
+        "pixelate": "Pikselkan",
+        "blur": "Buramkan",
+        "strength": "Kekuatan",
+        "apply": "Terapkan"
+      },
+      "watermark": {
+        "changeImages": "Ganti gambar",
+        "rendering": "Membuat…",
+        "text": "Teks",
+        "placeholder": "Watermark Anda",
+        "size": "Ukuran",
+        "opacity": "Opasitas",
+        "color": "Warna",
+        "position": "Posisi",
+        "pos": {
+          "topLeft": "kiri atas",
+          "topCenter": "tengah atas",
+          "topRight": "kanan atas",
+          "centerLeft": "kiri tengah",
+          "center": "tengah",
+          "centerRight": "kanan tengah",
+          "bottomLeft": "kiri bawah",
+          "bottomCenter": "tengah bawah",
+          "bottomRight": "kanan bawah"
+        },
+        "tile": "Ulangi di seluruh gambar",
+        "preview": "Pratinjau",
+        "previewOf": "Pratinjau · 1 dari {n} (pengaturan berlaku untuk semua)",
+        "applyZip": "Terapkan ke {n} & unduh .zip"
+      },
+      "grid": {
+        "slicing": "Memotong…",
+        "rows": "Baris",
+        "columns": "Kolom",
+        "cropFit": "Pangkas agar pas",
+        "split": "Potong",
+        "ready": "{n} potongan siap — unggah dari potongan terakhir ke pertama agar grid-nya rapi.",
+        "errTooSmall": "Gambar terlalu kecil untuk potongan sebanyak ini.",
+        "errSplit": "Gambar ini tidak bisa dipotong."
+      },
+      "favicon": {
+        "hint": "Logo persegi paling bagus (ideal PNG transparan)",
+        "appleBg": "Latar ikon Apple touch",
+        "includes": "Berisi 6 ukuran PNG, site.webmanifest, dan cuplikan HTML.",
+        "errGenerate": "Favicon tidak bisa dibuat."
+      },
+      "color": {
+        "recent": "Terbaru"
+      },
+      "base64": {
+        "encoding": "Mengenkode…",
+        "errRead": "File ini tidak bisa dibaca."
+      },
+      "heic": {
+        "photosTo": "{n} foto → {fmt}",
+        "errConvert": "Tidak bisa diubah — apakah ini benar file HEIC?"
+      },
+      "meta": {
+        "reading": "Membaca…",
+        "hint": "JPG atau PNG — menampilkan & menghapus GPS, EXIF, data kamera",
+        "dimensions": "Dimensi",
+        "camera": "Kamera",
+        "lens": "Lensa",
+        "dateTaken": "Tanggal diambil",
+        "exposure": "Eksposur",
+        "software": "Perangkat lunak",
+        "orientation": "Orientasi",
+        "author": "Pembuat / Hak cipta",
+        "gps": "Lokasi GPS",
+        "viewMap": "Lihat di peta",
+        "noExif": "Tidak ditemukan metadata EXIF yang terbaca — gambar ini tidak berisi data kamera, tanggal, atau GPS.",
+        "stripHint": "Ingin menghapusnya sebelum dibagikan? Gunakan {link}.",
+        "removeLink": "Hapus Metadata",
+        "found": "Ditemukan {n} tag metadata — ini data sensitif yang tersemat:",
+        "foundPlain": "Ditemukan {n} tag metadata (tanpa GPS atau detail kamera) — semuanya dihapus.",
+        "removed": "dihapus",
+        "alreadyClean": "Tidak ditemukan metadata EXIF/GPS yang terbaca — gambar ini sudah bersih. Tetap dienkode ulang agar aman.",
+        "verified": "Terverifikasi: gambar yang diunduh berisi {n} tag metadata yang terbaca."
+      }
+    },
+    "site": {
+      "nav": {
+        "about": "Tentang",
+        "privacy": "Privasi",
+        "contact": "Kontak",
+        "freeAltTo": "Alternatif gratis untuk",
+        "donate": "Donasi"
+      },
+      "language": "Bahasa",
+      "theme": {
+        "toLight": "Beralih ke mode terang",
+        "toDark": "Beralih ke mode gelap"
+      },
+      "dropzone": {
+        "cta": "Pilih gambar",
+        "busy": "Memproses…",
+        "change": "Pilih yang lain"
+      },
+      "browseAll": "Lihat semua alat",
+      "soon": {
+        "badge": "segera",
+        "metaTitle": "{title} — Gratis & Privat",
+        "title": "Alat ini segera hadir.",
+        "body": "Alat ini akan berjalan sepenuhnya di browser kamu, seperti yang lain — tanpa unggah, tanpa daftar."
+      },
+      "error": {
+        "metaTitle": "Halaman tidak ditemukan — cutbg",
+        "title": "Halaman ini tidak ada",
+        "body": "Alat atau halaman yang kamu cari tidak ada di sini.",
+        "back": "Kembali ke semua alat"
+      },
+      "about": {
+        "metaTitle": "Tentang cutbg — Alat Gambar Gratis, Privat, di Browser",
+        "metaDesc": "cutbg adalah kumpulan alat gambar gratis yang berjalan sepenuhnya di browser kamu — tanpa unggah, tanpa daftar, tanpa watermark. Pelajari apa itu cutbg dan mengapa ia ada.",
+        "h1": "Tentang cutbg",
+        "intro": "{name} adalah kumpulan alat gambar gratis — hapus latar belakang, kompres, konversi, ubah ukuran, potong, hapus metadata, dan lainnya — yang berjalan {inBrowser}. Gambar kamu tidak pernah diunggah ke server.",
+        "inBrowser": "sepenuhnya di browser kamu",
+        "whyTitle": "Mengapa ada",
+        "whyBody": "Sebagian besar alat gambar online mengunggah foto kamu ke server mereka untuk diproses. Artinya, foto pribadi, tangkapan layar, dan dokumen kamu berpindah ke komputer orang lain. cutbg dibuat untuk melakukan sebaliknya: setiap alat berjalan di perangkat kamu sendiri menggunakan API browser modern, jadi file kamu tidak pernah meninggalkannya. Lebih cepat, tanpa antrean unggah, dan tanpa mengorbankan privasi.",
+        "freeTitle": "Mengapa gratis",
+        "freeBody": "Karena pemrosesan terjadi di perangkat kamu, tidak ada tagihan server yang harus ditanggung. Itulah mengapa cutbg bisa tetap benar-benar gratis — tanpa watermark, tanpa daftar, tanpa tembok berbayar. Situs ini didukung oleh iklan yang tidak mengganggu.",
+        "whoTitle": "Siapa pembuatnya",
+        "whoBody": "cutbg dibuat dan dikelola oleh seorang pengembang independen. Ini proyek kecil yang fokus — jika ada alat yang kurang atau sesuatu rusak, cara tercepat untuk menghubungi adalah melalui {link}.",
+        "contactLink": "halaman kontak",
+        "ready": "Siap mencobanya?"
+      },
+      "privacy": {
+        "metaTitle": "Kebijakan Privasi — cutbg",
+        "metaDesc": "Cara cutbg menangani data kamu: gambar diproses di browser kamu dan tidak pernah diunggah. Detail tentang cookie dan analitik.",
+        "h1": "Kebijakan Privasi",
+        "intro": "Privasi kamu adalah inti dari cutbg. Halaman ini menjelaskan, dengan bahasa sederhana, apa yang terjadi pada data kamu.",
+        "uploadTitle": "Gambar kamu tidak pernah diunggah",
+        "uploadBody": "Setiap alat di cutbg berjalan sepenuhnya di dalam browser web kamu. Saat kamu membuka, mengedit, atau mengonversi gambar, file tersebut diproses di perangkat kamu sendiri dan {never}. Kami tidak pernah melihat gambar kamu. Kamu bisa memeriksanya sendiri di tab Network browser, atau dengan menggunakan alat-alat ini saat koneksi dimatikan setelah halaman dimuat.",
+        "never": "tidak pernah dikirim, diunggah, atau disimpan di server mana pun",
+        "accountsTitle": "Kami tidak meminta akun",
+        "accountsBody": "Tidak perlu mendaftar, masuk, atau memberikan informasi pribadi untuk menggunakan cutbg. Kami tidak mengumpulkan nama, email, atau data akun apa pun.",
+        "analyticsTitle": "Analitik",
+        "analyticsBody": "Kami memakai Umami, alat analitik tanpa cookie yang kami jalankan sendiri di server di Jerman, untuk memahami alat mana yang dipakai dan bagaimana kinerja situs. Umami menghitung tampilan halaman dan peristiwa interaksi anonim (misalnya, alat mana yang dipakai), beserta situs perujuk, browser, jenis perangkat, dan negara. Umami tidak menyimpan alamat IP, tidak memasang cookie, dan datanya tidak dibagikan kepada siapa pun. Kami tidak memakai Google Analytics atau analitik pihak ketiga lainnya. Umami tidak pernah menerima gambar atau isi file kamu.",
+        "cookiesTitle": "Cookie",
+        "cookiesBody": "cutbg tidak memasang cookie. Beberapa preferensi, seperti tema terang/gelap dan bahasa terakhirmu, disimpan di penyimpanan lokal browser di perangkatmu dan tidak pernah dikirim ke kami. Kamu bisa menghapusnya kapan saja dengan membersihkan data situs di browser.",
+        "adsTitle": "Iklan",
+        "adsBody": "Saat ini cutbg tidak menampilkan iklan. Jika nanti kami menambahkan iklan untuk mendukung alat gratis ini, kami akan memperbarui halaman ini lebih dulu, dan cookie iklan hanya akan dipasang dengan persetujuanmu.",
+        "contactTitle": "Kontak",
+        "contactBody": "Ada pertanyaan tentang privasi? Hubungi kami melalui {link}. Kebijakan ini dapat diperbarui sesekali; versi terbaru selalu ada di sini.",
+        "contactLink": "halaman kontak"
+      },
+      "contact": {
+        "metaTitle": "Kontak — cutbg",
+        "metaDesc": "Hubungi cutbg — masukan, laporan bug, permintaan alat, atau pertanyaan privasi.",
+        "h1": "Kontak",
+        "intro": "Punya masukan, menemukan bug, atau ingin alat baru ditambahkan? Saya sungguh ingin mendengarnya — cutbg adalah proyek independen kecil dan setiap pesan membantu membentuknya.",
+        "emailTitle": "Email",
+        "emailBody": "Kirim email ke {email} untuk masukan, laporan bug, permintaan alat, atau pertanyaan privasi. Saya membaca semuanya.",
+        "includeTitle": "Apa yang perlu disertakan",
+        "includeBug": "Untuk bug: alat yang mana, browser kamu, dan apa yang terjadi dibandingkan dengan yang kamu harapkan.",
+        "includeRequest": "Untuk permintaan: alat atau fitur apa yang kamu inginkan dan untuk apa kamu akan menggunakannya.",
+        "rather": "Lebih suka langsung bekerja?"
+      },
+      "alt": {
+        "metaTitle": "Alternatif {competitor} Gratis — Privat & Tanpa Batas",
+        "metaDesc": "Mencari alternatif {competitor} yang gratis? cutbg melakukannya di browser kamu — tanpa unggah, tanpa daftar, tanpa batas. Lihat perbandingan jujur berdampingan.",
+        "eyebrow": "Alternatif gratis",
+        "h1": "Alternatif {competitor} yang gratis dan privat",
+        "tryFree": "Coba {tool} gratis",
+        "vs": "cutbg vs {competitor}",
+        "whyTitle": "Mengapa memilih cutbg",
+        "theyWinTitle": "Di mana {competitor} masih lebih unggul",
+        "ready": "Siap mencoba pilihan yang gratis dan privat?",
+        "open": "Buka {tool}",
+        "faq": "FAQ"
+      },
+      "alts": {
+        "remove-bg": {
+          "toolLabel": "Hapus Latar Belakang",
+          "intro": "remove.bg mempopulerkan penghapusan latar belakang sekali klik, tetapi hasil gratis di situsnya dibatasi 0,25 megapiksel (sekitar 625 × 400), dan situs mandiri serta API swalayannya tutup pada 1 Desember 2026 karena layanannya pindah ke Canva. cutbg menjalankan pemotongan AI sepenuhnya di browser kamu: hingga 16 megapiksel, gratis, tanpa unggah, tanpa daftar, dan tanpa kredit.",
+          "introClosed": "remove.bg mempopulerkan penghapusan latar belakang sekali klik, tetapi hasil gratis di situsnya dibatasi 0,25 megapiksel (sekitar 625 × 400), dan situs mandiri serta API swalayannya sudah tutup pada 1 Desember 2026 karena layanannya pindah ke Canva. cutbg menjalankan pemotongan AI sepenuhnya di browser kamu: hingga 16 megapiksel, gratis, tanpa unggah, tanpa daftar, dan tanpa kredit.",
+          "rows": [
+            {
+              "label": "Harga",
+              "cutbg": "Gratis, tanpa batas",
+              "them": "Gratis hingga 0,25 MP, di atasnya kredit berbayar"
+            },
+            {
+              "label": "Resolusi hasil",
+              "cutbg": "Hingga 16 MP, gratis",
+              "them": "0,25 MP gratis, hingga 50 MP berbayar"
+            },
+            {
+              "label": "File diunggah ke server",
+              "cutbg": "Tidak — berjalan di browser kamu",
+              "them": "Ya"
+            },
+            {
+              "label": "Wajib daftar",
+              "cutbg": "Tidak",
+              "them": "Untuk kredit, API, dan aplikasi"
+            },
+            {
+              "label": "Latar belakang kustom",
+              "cutbg": "Ya",
+              "them": "Ya"
+            },
+            {
+              "label": "API untuk pengembang",
+              "cutbg": "Tidak",
+              "them": "Sampai 1 Des 2026, lalu lewat Leonardo.Ai"
+            }
+          ],
+          "whyUs": [
+            "Potongan hingga 16 megapiksel secara gratis, tanpa sistem kredit",
+            "Foto kamu tidak pernah meninggalkan perangkat — modelnya berjalan secara lokal",
+            "Tanpa akun, tanpa watermark, tanpa batas harian",
+            "Langsung pilih latar transparan, putih, hitam, atau kustom setelahnya"
+          ],
+          "theyWin": "remove.bg berbayar mendukung hingga 50 megapiksel (cutbg mengecilkan apa pun di atas 16 MP) serta punya pemrosesan massal dan API. Mulai 1 Desember 2026, fitur itu berlanjut di Canva (penghapusan massal) dan Leonardo.Ai (API) — untuk pemrosesan otomatis di sisi server dalam skala besar, keduanya lebih cocok.",
+          "faq": [
+            {
+              "q": "Apakah cutbg benar-benar gratis untuk gambar resolusi tinggi?",
+              "a": "Ya. Tidak ada kredit: potongan dikembalikan dalam ukuran penuh gambar kamu hingga 16 megapiksel dan 4096 px di sisi panjang; foto yang lebih besar dikecilkan ke ukuran itu, gratis. Hasil gratis remove.bg hanya 0,25 MP."
+            },
+            {
+              "q": "Apakah cutbg mengunggah foto saya seperti remove.bg?",
+              "a": "Tidak. Model penghapus latar belakang berjalan sepenuhnya di browser kamu, jadi gambar tidak pernah meninggalkan perangkat kamu."
+            }
+          ]
+        },
+        "tinypng": {
+          "toolLabel": "Kompres Gambar",
+          "intro": "TinyPNG adalah pilihan utama untuk mengecilkan file PNG dan JPG, tetapi ia mengunggah gambar kamu ke servernya dan alat web gratisnya membatasi kamu pada 20 gambar masing-masing 5 MB. cutbg mengompres di browser kamu tanpa unggah, tanpa batas jumlah, dan memungkinkan kamu menargetkan ukuran file yang tepat seperti 100 KB.",
+          "rows": [
+            {
+              "label": "Harga",
+              "cutbg": "Gratis, tanpa batas",
+              "them": "Gratis hingga 20 file / masing-masing 5 MB"
+            },
+            {
+              "label": "File diunggah ke server",
+              "cutbg": "Tidak — berjalan di browser kamu",
+              "them": "Ya, disimpan hingga 48 jam"
+            },
+            {
+              "label": "Kompres ke ukuran target yang tepat",
+              "cutbg": "Ya",
+              "them": "Tidak"
+            },
+            {
+              "label": "Kompresi massal",
+              "cutbg": "Ya",
+              "them": "20 gambar sekaligus di alat web gratis"
+            },
+            {
+              "label": "Wajib daftar",
+              "cutbg": "Tidak",
+              "them": "Untuk API / batas lebih tinggi"
+            },
+            {
+              "label": "API & plugin CMS",
+              "cutbg": "Tidak",
+              "them": "Ya"
+            }
+          ],
+          "whyUs": [
+            "Tanpa batas 20 gambar atau 5 MB — kompres sebanyak yang kamu mau",
+            "Targetkan ukuran yang tepat (10 KB … 5 MB) agar sesuai dengan batas unggah apa pun",
+            "Gambar dikompres secara lokal dan tidak pernah diunggah",
+            "Gratis, tanpa akun, tanpa watermark"
+          ],
+          "theyWin": "TinyPNG mengubah PNG menjadi gambar palet 8-bit (256 warna), kompresi yang lebih agresif untuk logo dan grafis datar dibanding mode PNG cutbg, yang mempertahankan ribuan warna di pengaturan bawaan; ia juga bisa menghasilkan AVIF dan JPEG XL. API-nya (500 kompresi gratis per bulan) dan plugin WordPress resminya lebih cocok untuk langkah build otomatis dan situs web dibanding alat di browser.",
+          "faq": [
+            {
+              "q": "Bisakah cutbg mengompres ke ukuran KB tertentu seperti TinyPNG?",
+              "a": "Bisa — cutbg punya halaman khusus untuk mengompres ke 100 KB, 200 KB, 1 MB, dan lainnya, yang tidak ditawarkan alat gratis TinyPNG."
+            },
+            {
+              "q": "Apakah ada batas unggah seperti 20 file di TinyPNG?",
+              "a": "Tidak. Karena kompresi berjalan di browser kamu, tidak ada batas jumlah atau ukuran file per batch."
+            }
+          ]
+        },
+        "ilovepdf": {
+          "toolLabel": "alat PDF",
+          "intro": "iLovePDF adalah paket PDF lengkap, tetapi setiap tugas mengunggah dokumen kamu ke servernya, dan paket gratisnya membatasi setiap tugas (misalnya 25 file per penggabungan) serta menyimpan OCR untuk Premium. Untuk pekerjaan umum — menggabungkan, memisahkan, mengompres, menandatangani, dan mengonversi PDF ke gambar — cutbg bekerja sepenuhnya di browser kamu, sehingga dokumen sensitif tidak pernah meninggalkan perangkat kamu.",
+          "rows": [
+            {
+              "label": "Harga",
+              "cutbg": "Gratis, tanpa batas",
+              "them": "Gratis dengan batas, Premium mulai $4/bulan"
+            },
+            {
+              "label": "File diunggah ke server",
+              "cutbg": "Tidak — berjalan di browser kamu",
+              "them": "Ya, dihapus dalam 2 jam"
+            },
+            {
+              "label": "Gabung / pisah / PDF↔gambar",
+              "cutbg": "Ya",
+              "them": "Ya"
+            },
+            {
+              "label": "Wajib daftar",
+              "cutbg": "Tidak",
+              "them": "Tidak untuk alat gratis; batas tergantung akun"
+            },
+            {
+              "label": "Batas paket gratis",
+              "cutbg": "Tidak ada (memori perangkat kamu)",
+              "them": "Per tugas, mis. 25 file / 100 MB per penggabungan"
+            },
+            {
+              "label": "OCR & PDF ke Word",
+              "cutbg": "Tidak tersedia",
+              "them": "Ya (OCR khusus Premium)"
+            }
+          ],
+          "whyUs": [
+            "Gabungkan, pisahkan, dan konversi PDF tanpa mengunggahnya — privasi nyata untuk kontrak, kartu identitas, dan rekening koran",
+            "Tanpa batas tugas harian dan tanpa akun",
+            "Gratis, tanpa watermark pada hasil",
+            "Setelah halaman dimuat, prosesnya tidak butuh koneksi — coba saja dalam mode pesawat"
+          ],
+          "theyWin": "iLovePDF adalah paket yang jauh lebih luas — PDF ke Word/Excel/PowerPoint, OCR, penyensoran, PDF/A, tanda tangan elektronik lewat iLoveSign, serta aplikasi desktop dan seluler. Jika kamu butuh file Word yang bisa diedit dari PDF atau teks yang bisa dicari dari hasil pindaian, ia bisa melakukan apa yang tidak bisa dilakukan cutbg.",
+          "faq": [
+            {
+              "q": "Apakah cutbg alternatif privat untuk iLovePDF?",
+              "a": "Ya — tugas PDF yang didukungnya berjalan sepenuhnya di browser kamu, jadi dokumen kamu tidak pernah diunggah, tidak seperti iLovePDF."
+            },
+            {
+              "q": "Alat PDF apa saja yang dimiliki cutbg?",
+              "a": "Gabungkan, pisahkan, kompres, putar, dan tanda tangani PDF, hapus halaman, tambahkan nomor halaman, PDF ke JPG/PNG, serta JPG atau gambar lain ke PDF — semuanya gratis dan di sisi klien."
+            }
+          ]
+        },
+        "smallpdf": {
+          "toolLabel": "alat PDF",
+          "intro": "Smallpdf tampil rapi, tetapi paket gratisnya memberi batas unduhan harian di sebagian besar alat dan setiap file dikirim ke servernya. cutbg menangani pekerjaan PDF sehari-hari — pisah, gabung, kompres, tanda tangan, dan PDF ke gambar — di browser kamu tanpa batas harian dan tanpa mengunggah apa pun.",
+          "rows": [
+            {
+              "label": "Harga",
+              "cutbg": "Gratis, tanpa batas",
+              "them": "Gratis dengan batas harian, Pro berbayar"
+            },
+            {
+              "label": "File diunggah ke server",
+              "cutbg": "Tidak — berjalan di browser kamu",
+              "them": "Ya, dihapus setelah 1 jam"
+            },
+            {
+              "label": "Batas tugas harian",
+              "cutbg": "Tidak ada",
+              "them": "Batas unduhan harian di paket gratis"
+            },
+            {
+              "label": "Wajib daftar",
+              "cutbg": "Tidak",
+              "them": "Untuk uji coba Pro dan penyimpanan"
+            },
+            {
+              "label": "Pisah / gabung / PDF↔gambar",
+              "cutbg": "Ya",
+              "them": "Ya"
+            },
+            {
+              "label": "OCR, kompresi, tanda tangan elektronik",
+              "cutbg": "Kompresi dan tanda tangan gambar tangan; tanpa OCR",
+              "them": "Ya (kompresi kuat khusus Pro)"
+            }
+          ],
+          "whyUs": [
+            "Tanpa tembok batas unduhan harian — gunakan sesuka kamu",
+            "Dokumen diproses secara lokal dan tidak pernah diunggah",
+            "Gratis, tanpa akun, tanpa watermark",
+            "Cepat — tanpa bolak-balik unggah/unduh ke server"
+          ],
+          "theyWin": "Smallpdf punya OCR, pengeditan teks langsung di PDF, konversi Office, kompresi kuat, permintaan tanda tangan lewat Sign.com, dan penyimpanan cloud. Untuk fitur-fitur tersebut dan konversi dokumen yang berat, paket berbayarnya lebih lengkap.",
+          "faq": [
+            {
+              "q": "Apakah cutbg punya batas harian seperti Smallpdf?",
+              "a": "Tidak. Karena semuanya berjalan di browser kamu, tidak ada batas tugas per hari."
+            },
+            {
+              "q": "Apakah PDF saya diunggah seperti di Smallpdf?",
+              "a": "Tidak — PDF diproses di perangkat kamu dan tidak pernah dikirim ke server."
+            }
+          ]
+        },
+        "iloveimg": {
+          "toolLabel": "alat gambar",
+          "intro": "iLoveIMG menggabungkan ubah ukuran, kompres, potong, dan konversi, tetapi ia mengunggah gambar kamu dan membatasi paket gratisnya (30 gambar per batch, 6 MB per foto untuk hapus latar belakang). cutbg menawarkan alat gambar sehari-hari yang sama — plus hapus metadata, penampil EXIF, dan alat PDF — yang berjalan sepenuhnya di browser kamu tanpa unggah dan tanpa daftar.",
+          "rows": [
+            {
+              "label": "Harga",
+              "cutbg": "Gratis, tanpa batas",
+              "them": "Gratis dengan batas, Premium mulai $4/bulan"
+            },
+            {
+              "label": "File diunggah ke server",
+              "cutbg": "Tidak — berjalan di browser kamu",
+              "them": "Ya, dihapus dalam 2 jam"
+            },
+            {
+              "label": "Ubah ukuran / kompres / potong / konversi",
+              "cutbg": "Ya",
+              "them": "Ya"
+            },
+            {
+              "label": "Penghapusan latar belakang",
+              "cutbg": "Ya, tanpa batas ukuran file",
+              "them": "Ya, 6 MB per file"
+            },
+            {
+              "label": "Wajib daftar",
+              "cutbg": "Tidak",
+              "them": "Tidak untuk alat gratis; batas tergantung akun"
+            },
+            {
+              "label": "Jumlah alat",
+              "cutbg": "27 (gambar + PDF)",
+              "them": "13 alat gambar"
+            }
+          ],
+          "whyUs": [
+            "Alat inti yang sama ditambah penghapusan latar belakang, penghapusan metadata, dan alat PDF",
+            "Tidak ada yang diunggah — setiap alat berjalan di perangkat kamu",
+            "Gratis, tanpa akun, tanpa watermark, tanpa batas harian",
+            "27 alat gambar dan PDF di satu tempat, semuanya di sisi klien"
+          ],
+          "theyWin": "iLoveIMG punya alat yang tidak dimiliki cutbg: upscaler AI, editor foto, pembuat meme, dan HTML ke gambar. Ia bisa mengimpor dari Google Drive dan Dropbox, dan Premium menaikkan batch dari 30 menjadi 120 gambar per tugas.",
+          "faq": [
+            {
+              "q": "Apakah cutbg alternatif gratis untuk iLoveIMG?",
+              "a": "Ya — cutbg mencakup ubah ukuran, kompres, potong, konversi, dan lainnya, gratis dan tanpa mengunggah gambar kamu."
+            },
+            {
+              "q": "Apakah cutbg bisa menghapus latar belakang seperti iLoveIMG?",
+              "a": "Bisa, gratis — pemotongan berjalan di browser kamu, tanpa batas file 6 MB. Foto di atas 16 megapiksel dikecilkan ke ukuran itu terlebih dahulu."
+            }
+          ]
+        }
+      },
+      "donate": {
+        "metaTitle": "Donasi — cutbg",
+        "metaDesc": "Dukung cutbg dengan kripto: USDT, Bitcoin, Ethereum, atau Litecoin. Alatnya tetap gratis, tanpa daftar.",
+        "h1": "Dukung cutbg",
+        "intro": "Kalau cutbg menghemat waktumu, kamu bisa mendukungnya dengan kripto: pindai kode dengan dompetmu atau salin alamatnya. Terima kasih — alatnya tetap gratis apa pun pilihanmu.",
+        "network": "Kirim hanya koin dan jaringan yang tertulis di kartu. Koin yang dikirim lewat jaringan lain bisa hilang.",
+        "qrAlt": "Kode QR alamat {name}"
+      }
+    },
+    "qr": {
+      "typeLabel": "Jenis kode QR",
+      "types": {
+        "url": "Link",
+        "text": "Teks",
+        "wifi": "Wi-Fi",
+        "vcard": "Kontak",
+        "email": "Email",
+        "sms": "SMS"
+      },
+      "url": "Alamat situs",
+      "text": "Teks",
+      "textPh": "Teks apa pun — catatan, nomor seri, pesan singkat",
+      "ssid": "Nama jaringan (SSID)",
+      "password": "Kata sandi",
+      "security": "Keamanan",
+      "secNone": "Tidak ada (jaringan terbuka)",
+      "hidden": "Jaringan tersembunyi",
+      "firstName": "Nama depan",
+      "lastName": "Nama belakang",
+      "phone": "Telepon",
+      "email": "Email",
+      "company": "Perusahaan",
+      "jobTitle": "Jabatan",
+      "website": "Situs web",
+      "address": "Alamat",
+      "to": "Kirim ke (alamat email)",
+      "subject": "Subjek",
+      "body": "Pesan",
+      "message": "Pesan",
+      "empty": "Isi kolomnya — kode akan muncul di sini",
+      "previewAlt": "Pratinjau kode QR",
+      "tooLong": "Datanya terlalu banyak untuk satu kode QR. Persingkat teks atau turunkan koreksi kesalahan.",
+      "warnInverted": "Kode lebih terang dari latar — banyak pemindai tidak bisa membacanya. Pakai kode gelap di latar terang.",
+      "warnLow": "Kontras antara kode dan latar rendah — mungkin tidak bisa dipindai, terutama saat dicetak.",
+      "static": "Kode statis: berfungsi selama isinya masih berfungsi",
+      "style": "Gaya",
+      "fg": "Warna kode",
+      "bg": "Latar",
+      "margin": "Margin",
+      "ecc": "Koreksi kesalahan",
+      "eccLogo": "diatur ke H karena ada logo",
+      "logo": "Logo",
+      "logoAdd": "Tambah logo",
+      "logoChange": "Ganti logo",
+      "logoRemove": "Hapus",
+      "logoError": "Gambar ini tidak bisa dibaca."
+    },
+    "search": {
+      "label": "Cari alat",
+      "placeholder": "Cari alat…",
+      "open": "Cari alat",
+      "close": "Tutup pencarian",
+      "noResults": "Tidak ada alat yang cocok dengan “{q}”.",
+      "count": "Alat ditemukan: {n}",
+      "kw": {
+        "remove-background": "latar, background, hapus latar, hapus background, potong, transparan, bening, latar putih, remove bg",
+        "compress-image": "kompres, kecilkan, perkecil, ukuran file, kurangi ukuran, ringan, optimasi, kompres foto",
+        "heic-to-jpg": "heic, ubah heic, foto iphone, konversi, buka heic, format iphone",
+        "convert-image": "ubah format, konversi, ganti format, png ke jpg, jpg ke png, konverter foto",
+        "resize-image": "ubah ukuran, ukuran foto, dimensi, piksel, lebar, tinggi, perbesar, perkecil, pas foto, 3x4, 4x6",
+        "remove-metadata": "hapus metadata, hapus exif, hapus lokasi, privasi, bersihkan, data foto",
+        "favicon-generator": "ikon situs, ikon web, ikon, logo situs, buat favicon, ikon tab",
+        "image-to-pdf": "foto ke pdf, gambar ke pdf, buat pdf, satukan gambar, dokumen, konversi",
+        "crop-image": "crop, potong, pangkas, potong foto, rasio, persegi, kotak",
+        "rotate-image": "putar, rotasi, balik, cermin, mirror, terbalik, miring",
+        "color-picker": "warna, kode warna, ambil warna, pipet, hex, palet warna",
+        "image-to-base64": "enkode, kode, data uri, konversi, html, embed gambar",
+        "circle-crop": "bulat, lingkaran, foto bulat, foto profil, avatar, pp, crop bulat",
+        "pixelate-image": "blur, buram, sensor, mosaik, samarkan, tutupi wajah, plat nomor, piksel",
+        "watermark-image": "watermark, tanda air, teks di foto, cap, hak cipta, lindungi foto, nama di foto",
+        "merge-pdf": "gabung, gabungkan, satukan, menyatukan pdf, gabung file, combine",
+        "split-pdf": "pisah, pisahkan, bagi, pecah pdf, ambil halaman, potong pdf",
+        "pdf-to-jpg": "pdf ke gambar, pdf ke foto, ubah pdf, konversi pdf, halaman jadi gambar",
+        "pdf-to-png": "pdf ke gambar, ubah pdf, konversi pdf, halaman jadi gambar, png transparan",
+        "jpg-to-pdf": "foto ke pdf, gambar ke pdf, jpeg ke pdf, buat pdf, scan ke pdf, konversi",
+        "rotate-pdf": "putar pdf, rotasi, balik halaman, halaman miring, landscape, portrait",
+        "sign-pdf": "tanda tangan, ttd, tanda tangan digital, tanda tangan online, tanda tangani dokumen, paraf",
+        "compress-pdf": "kompres pdf, kecilkan pdf, perkecil pdf, ukuran pdf, pdf ringan, kurangi ukuran",
+        "delete-pdf-pages": "hapus halaman, buang halaman, hilangkan halaman, kurangi halaman, edit pdf",
+        "add-page-numbers": "nomor halaman, penomoran, halaman, beri nomor, nomor pdf",
+        "instagram-grid": "grid, puzzle, feed instagram, ig, potong foto, kotak-kotak, 9 foto",
+        "exif-viewer": "lihat exif, lihat metadata, info foto, data kamera, tanggal foto, lokasi foto",
+        "qr-code-generator": "kode qr, buat qr, barcode, qr wifi, kartu nama, link, scan"
+      }
+    }
+  },
+  "presetUse": {
+    "10kb": "untuk scan tanda tangan dan avatar mini",
+    "20kb": "untuk unggah tanda tangan dan ikon kecil",
+    "100kb": "untuk scan KTP CPNS, formulir ujian, dan pendaftaran",
+    "250kb": "untuk unggahan portal dan marketplace",
+    "1mb": "untuk unggahan formulir dan lampiran email",
+    "2mb": "untuk portal dokumen dan pendaftaran",
+    "5mb": "untuk lampiran email tanpa turun kualitas"
+  },
+  "pwa": {
+    "install": "Instal aplikasi",
+    "iosTitle": "Instal cutbg",
+    "iosSteps": "Di Safari, ketuk Bagikan, lalu “Tambah ke Layar Utama”. cutbg akan terbuka seperti aplikasi, dan halaman yang pernah dibuka tetap bisa dipakai offline.",
+    "gotIt": "Mengerti",
+    "share": {
+      "title": "Dibagikan ke cutbg",
+      "received": "File diterima: {n}",
+      "none": "Tidak ada file yang dibagikan. Bagikan foto atau PDF dari galeri ke cutbg, atau pilih alat.",
+      "images": "Alat gambar",
+      "pdfs": "Alat PDF"
+    }
+  }
+}

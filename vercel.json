@@ -1,0 +1,33 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "headers": [
+    {
+      "source": "/bg-model/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+    }
+  ],
+  "redirects": [
+    {"source": "/donate", "has": [{ "type": "host", "value": "qrafty.cutbg.org" }], "destination": "https://www.cutbg.org/donate", "statusCode": 301},
+    {"source": "/blog", "has": [{ "type": "host", "value": "qrafty.cutbg.org" }], "destination": "https://www.cutbg.org/blog", "statusCode": 301},
+    {"source": "/blog/:path*", "has": [{ "type": "host", "value": "qrafty.cutbg.org" }], "destination": "https://www.cutbg.org/qr-code-generator", "statusCode": 301},
+    {"source": "/wifi-qr-code-generator", "has": [{ "type": "host", "value": "qrafty.cutbg.org" }], "destination": "https://www.cutbg.org/qr-code-generator?type=wifi", "statusCode": 301},
+    {"source": "/vcard-qr-code-generator", "has": [{ "type": "host", "value": "qrafty.cutbg.org" }], "destination": "https://www.cutbg.org/qr-code-generator?type=vcard", "statusCode": 301},
+    {"source": "/text-qr-code-generator", "has": [{ "type": "host", "value": "qrafty.cutbg.org" }], "destination": "https://www.cutbg.org/qr-code-generator?type=text", "statusCode": 301},
+    {"source": "/email-qr-code-generator", "has": [{ "type": "host", "value": "qrafty.cutbg.org" }], "destination": "https://www.cutbg.org/qr-code-generator?type=email", "statusCode": 301},
+    {"source": "/sms-qr-code-generator", "has": [{ "type": "host", "value": "qrafty.cutbg.org" }], "destination": "https://www.cutbg.org/qr-code-generator?type=sms", "statusCode": 301},
+    {"source": "/", "has": [{ "type": "host", "value": "qrafty.cutbg.org" }], "destination": "https://www.cutbg.org/qr-code-generator", "statusCode": 301},
+    {"source": "/(.*)", "has": [{ "type": "host", "value": "qrafty.cutbg.org" }], "destination": "https://www.cutbg.org/qr-code-generator", "statusCode": 301},
+    {
+      "source": "/((?!sw\\.js$|sw-guard\\.js$|sw-share\\.js$|workbox-[^/]*\\.js$).*)",
+      "has": [{ "type": "host", "value": "cutbg.org" }],
+      "destination": "https://www.cutbg.org/$1",
+      "permanent": true
+    },
+    {"source": "/compress-image-to-:target(30kb|40kb|50kb|150kb|200kb|300kb|500kb|3mb)", "destination": "/compress-image", "statusCode": 301},
+    {"source": "/:locale(es|pt|fr|de|it|ru|tr|id|hi|ja|pl|nl|vi|th|ko|zh)/compress-image-to-:target(30kb|40kb|50kb|150kb|200kb|300kb|500kb|3mb)", "destination": "/:locale/compress-image", "statusCode": 301},
+    {"source": "/resize-image-:preset(youtube-thumbnail|twitter-header|facebook-cover|1024x1024|linkedin-banner|pinterest-pin|profile-picture|discord-emoji|twitter-post|facebook-post|youtube-banner|instagram-portrait|a4|35x45-mm)", "destination": "/resize-image", "statusCode": 301},
+    {"source": "/:locale(es|pt|fr|de|it|ru|tr|id|hi|ja|pl|nl|vi|th|ko|zh)/resize-image-:preset(youtube-thumbnail|twitter-header|facebook-cover|1024x1024|linkedin-banner|pinterest-pin|profile-picture|discord-emoji|twitter-post|facebook-post|youtube-banner|instagram-portrait|a4|35x45-mm)", "destination": "/:locale/resize-image", "statusCode": 301},
+    {"source": "/convert/:pair(png-to-jpg|jpg-to-png|webp-to-png|webp-to-jpg|png-to-webp|jpg-to-webp|avif-to-jpg|avif-to-png)", "destination": "/convert-image", "statusCode": 301},
+    {"source": "/:locale(es|pt|fr|de|it|ru|tr|id|hi|ja|pl|nl|vi|th|ko|zh)/convert/:pair(png-to-jpg|jpg-to-png|webp-to-png|webp-to-jpg|png-to-webp|jpg-to-webp|avif-to-jpg|avif-to-png)", "destination": "/:locale/convert-image", "statusCode": 301}
+  ]
+}

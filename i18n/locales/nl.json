@@ -1,0 +1,1662 @@
+{
+  "nav": {
+    "removeBg": "Achtergrond verwijderen",
+    "compress": "Comprimeren",
+    "heic": "HEIC→JPG"
+  },
+  "categories": {
+    "background": "Achtergrond en privacy",
+    "crop": "Bijsnijden en formaat",
+    "convert": "Converteren en comprimeren",
+    "pdf": "PDF-tools",
+    "utilities": "Hulpmiddelen"
+  },
+  "hero": {
+    "titleA": "Maak foto's en pdf's",
+    "titleB": "passend voor elk uploadformulier",
+    "subtitle": "Comprimeer tot een exacte grootte, pas het formaat aan voor paspoort of ID, zet iPhone-HEIC om naar JPG, voeg pdf's samen of onderteken ze. Alles draait op je eigen apparaat: er wordt niets geüpload.",
+    "cta": "Comprimeren tot grootte",
+    "ctaPassport": "Pasfoto",
+    "ctaBg": "Achtergrond verwijderen"
+  },
+  "trust": {
+    "noUpload": "Geen upload",
+    "inBrowser": "In je browser",
+    "free": "Voor altijd gratis",
+    "noWatermark": "Geen watermerk",
+    "offline": "Check het zelf: zet vliegtuigmodus aan en voeg je foto toe. Het werkt nog steeds."
+  },
+  "home": {
+    "popularTitle": "Populaire formaten",
+    "metaTitle": "cutbg — Gratis afbeeldingstools in je browser (geen upload)",
+    "metaDesc": "Gratis afbeeldingstools die volledig in je browser draaien: achtergrond verwijderen, comprimeren, HEIC converteren, formaat wijzigen en meer. Geen upload, geen registratie, privé.",
+    "whyTitle": "Waarom afbeeldingstools in je browser?",
+    "whyBody": "De meeste online tools uploaden je foto's naar een server om ze te verwerken. cutbg doet het tegenovergestelde: elke tool draait volledig op je eigen apparaat met moderne browser-API's, dus je afbeeldingen verlaten nooit je computer of telefoon. Dat betekent echte privacy, geen wachtrijen op bestandsgrootte en resultaten in seconden.",
+    "freeTitle": "Gratis, voor altijd, zonder addertje",
+    "freeBody": "Geen registratie, geen watermerk en geen betaalmuur. Omdat het zware werk in je browser gebeurt, is er geen serverrekening om te dekken, dus kunnen de tools echt gratis blijven. Zet de tools die je gebruikt bij je bladwijzers en ze werken offline zodra ze zijn geladen."
+  },
+  "related": "Gerelateerde tools",
+  "faqHeading": "Veelgestelde vragen",
+  "footer": {
+    "allTools": "Alle tools",
+    "tagline": "Gratis afbeeldingstools in je browser. Je bestanden verlaten nooit je apparaat: alles draait lokaal."
+  },
+  "dropzone": {
+    "orDrag": "of sleep en zet neer",
+    "orPaste": "of plak ({key})"
+  },
+  "common": {
+    "loading": "Tool laden…",
+    "changeImage": "Afbeelding wijzigen",
+    "downloadZip": "Alles downloaden als .zip"
+  },
+  "tools": {
+    "remove-background": {
+      "title": "Achtergrond van afbeelding verwijderen",
+      "desc": "Knip de achtergrond uit elke foto: gratis, onbeperkt, direct in je browser.",
+      "metaTitle": "Achtergrond van afbeelding verwijderen — Gratis en privé",
+      "metaDesc": "Verwijder de achtergrond van elke afbeelding gratis. Draait volledig in je browser: geen upload, geen registratie, geen watermerk. Download een transparante PNG.",
+      "sub": "Gratis en onbeperkt. Draait in je browser: je foto verlaat nooit je apparaat.",
+      "cta": "Kies een afbeelding",
+      "busy": "Bezig…",
+      "download": "PNG downloaden",
+      "howH2": "Zo verwijder je gratis een achtergrond",
+      "howP": "Upload een foto en cutbg herkent het onderwerp en knipt de achtergrond automatisch weg, zonder langs de randen te klikken. Het resultaat is een transparante PNG die je op elke kleur of elk ontwerp kunt plaatsen.",
+      "privH2": "Is het echt privé?",
+      "privP": "Ja. Het hele proces draait als een neuraal netwerk in je browser. Je afbeelding wordt nooit naar een server geüpload, dus er is geen privacyconcessie en geen wachttijd voor uploaden.",
+      "loadingEngine": "Engine laden (eenmalig)…",
+      "removing": "Achtergrond verwijderen…",
+      "hint": "JPG, PNG, WebP, HEIC en meer · de eerste keer wordt eenmalig een engine van ~56 MB geladen",
+      "original": "Origineel",
+      "result": "Achtergrond verwijderd",
+      "bgLabel": "Achtergrond:",
+      "bgTransparent": "Transparant",
+      "bgWhite": "Wit",
+      "bgBlack": "Zwart",
+      "bgCustom": "Eigen kleur",
+      "transparentNote": "De PNG is transparant. Sommige apps (Telegram, sommige fotogalerijen op telefoons) tonen transparantie als zwart — het bestand is nog steeds transparant. Kies hierboven Wit als je een effen achtergrond wilt.",
+      "errGeneric": "Er ging iets mis. Probeer een kleinere afbeelding.",
+      "errEngine": "De engine voor het verwijderen van de achtergrond kon niet worden geladen. Controleer je verbinding en probeer het opnieuw.",
+      "errDownload": "Het model voor het verwijderen van de achtergrond (ongeveer 56 MB) kon niet worden gedownload. Controleer je verbinding, VPN of contentblocker en probeer het opnieuw.",
+      "errFormat": "Dit bestand kon niet als afbeelding worden gelezen. Probeer een JPG, PNG of WebP.",
+      "errPdf": "Dit is een pdf, geen afbeelding. Zet de pagina's eerst om naar JPG en verwijder daarna de achtergrond.",
+      "pdfToJpg": "PDF omzetten naar JPG",
+      "retry": "Opnieuw proberen",
+      "samples": "Geen foto bij de hand? Probeer er een van deze:",
+      "sample_person": "Voorbeeld proberen: portret",
+      "sample_dog": "Voorbeeld proberen: hond",
+      "sample_cat": "Voorbeeld proberen: kat",
+      "stalled": "Het downloaden van het model lijkt vast te zitten: al 15 seconden komt er geen data binnen. Controleer je verbinding en start opnieuw."
+    },
+    "compress-image": {
+      "title": "Afbeelding comprimeren",
+      "desc": "Verklein de bestandsgrootte van JPG, PNG en WebP zonder zichtbaar kwaliteitsverlies.",
+      "metaTitle": "Afbeelding comprimeren — Gratis en privé",
+      "metaDesc": "Comprimeer JPG-, PNG- en WebP-afbeeldingen in je browser zonder zichtbaar kwaliteitsverlies. Ondersteunt batches, geen upload, geen registratie, gratis.",
+      "sub": "Verklein JPG-, PNG- en WebP-bestanden in je browser: één of een hele batch. Er wordt niets geüpload.",
+      "cta": "Kies afbeeldingen",
+      "busy": "Comprimeren…",
+      "download": "Gecomprimeerd downloaden",
+      "howH2": "Zo comprimeer je gratis een afbeelding",
+      "howP": "Kies één of meerdere foto's, sleep de kwaliteitsschuif en cutbg codeert ze direct opnieuw naar kleinere bestanden, met een live weergave van de grootte voor en na. Zet een hele batch neer en download ze allemaal als zip.",
+      "privH2": "Wordt mijn afbeelding geüpload?",
+      "privP": "Nee. Het comprimeren draait volledig in je browser met een web worker, dus de bestanden verlaten nooit je apparaat en er is geen wachttijd voor uploaden."
+    },
+    "heic-to-jpg": {
+      "title": "HEIC naar JPG-converter",
+      "desc": "Converteer HEIC-foto's van je iPhone naar JPG of PNG — er wordt niets geüpload.",
+      "metaTitle": "HEIC naar JPG-converter — Gratis en privé",
+      "metaDesc": "Converteer HEIC-foto's van je iPhone naar JPG of PNG in je browser. Ondersteunt batches, er wordt niets geüpload, gratis.",
+      "sub": "Zet HEIC-foto's van je iPhone om naar JPG of PNG: één of een hele batch. Draait in je browser, er wordt niets geüpload.",
+      "cta": "Kies HEIC-bestanden",
+      "busy": "Converteren…",
+      "download": "Download .{ext}",
+      "howH2": "Waarom opent mijn HEIC niet?",
+      "howP": "HEIC is Apple's standaard fotoformaat, maar veel apps en Windows ondersteunen het niet. Door naar JPG te converteren werkt de foto overal. Zet je hele fotorol neer en krijg ze allemaal terug als zip.",
+      "privH2": "Worden mijn foto's geüpload?",
+      "privP": "Nee: het decoderen en converteren gebeurt in je browser; de bestanden verlaten nooit je apparaat."
+    },
+    "convert-image": {
+      "title": "Afbeeldingsconverter",
+      "desc": "Converteer tussen PNG, JPG, WebP en meer, allemaal op je eigen apparaat.",
+      "metaTitle": "Afbeeldingsconverter — PNG, JPG, WebP, AVIF",
+      "metaDesc": "Converteer afbeeldingen tussen PNG, JPG, WebP en AVIF in je browser. Ondersteunt batches, er wordt niets geüpload, gratis.",
+      "sub": "Converteer tussen PNG, JPG, WebP en AVIF in je browser: één of een hele batch. Er wordt niets geüpload.",
+      "cta": "Kies afbeeldingen",
+      "busy": "Converteren…",
+      "download": "Download .{ext}",
+      "howH2": "Zo converteer je een afbeelding",
+      "howP": "Upload één of meerdere afbeeldingen, kies het uitvoerformaat en cutbg codeert ze direct opnieuw. WebP en AVIF geven de kleinste bestanden, JPG wordt overal ondersteund en PNG behoudt de transparantie. Batches worden gedownload als één zip.",
+      "privH2": "Is het privé?",
+      "privP": "Ja: het converteren gebeurt in je browser, de bestanden verlaten nooit je apparaat."
+    },
+    "resize-image": {
+      "title": "Afbeeldingsformaat wijzigen",
+      "desc": "Wijzig het formaat van foto's naar exacte afmetingen, snel en gratis.",
+      "metaTitle": "Foto formaat aanpassen — gratis en privé",
+      "metaDesc": "Wijzig het formaat van afbeeldingen naar exacte afmetingen in je browser. Geen upload, geen registratie, gratis.",
+      "sub": "Wijzig het formaat naar exacte pixels in je browser. Er wordt niets geüpload.",
+      "cta": "Kies een afbeelding",
+      "busy": "Formaat wijzigen…",
+      "download": "Gewijzigde afbeelding downloaden",
+      "howH2": "Zo wijzig je het formaat van een afbeelding",
+      "howP": "Upload een foto, typ de breedte of hoogte (laat \"verhouding vergrendelen\" aan om vervorming te voorkomen), klik op Formaat wijzigen en download. Ideaal voor profielfoto's, miniaturen en uploadlimieten.",
+      "privH2": "Privé als standaard",
+      "privP": "Het wijzigen van het formaat draait in je browser: de afbeelding verlaat nooit je apparaat."
+    },
+    "remove-metadata": {
+      "title": "Metadata van afbeelding verwijderen",
+      "desc": "Wis EXIF- en locatiegegevens uit foto's voordat je ze deelt.",
+      "metaTitle": "Metadata van afbeelding verwijderen (EXIF / GPS) — Gratis",
+      "metaDesc": "Wis EXIF, GPS-locatie en andere metadata uit foto's voordat je ze deelt. Zie precies wat er in het bestand zat. Draait in je browser: geen upload.",
+      "sub": "Zie precies welke EXIF-, GPS- en cameragegevens in je foto zitten, en wis ze. Draait in je browser.",
+      "cta": "Kies een afbeelding",
+      "busy": "Opschonen…",
+      "download": "Schone afbeelding downloaden",
+      "howH2": "Waarom foto-metadata verwijderen?",
+      "howP": "Foto's van telefoons bevatten vaak GPS-coördinaten, het exacte tijdstip en apparaatgegevens. Door deze metadata te wissen voordat je een foto publiceert, bescherm je je locatie en privacy. Deze tool laat je precies zien wat er in het bestand verborgen zat voordat je het verwijdert.",
+      "privH2": "Verlaat het bestand mijn apparaat?",
+      "privP": "Nee. De afbeelding wordt lokaal in je browser gelezen en opnieuw gecodeerd: er wordt niets geüpload, precies wat een privacytool hoort te doen."
+    },
+    "favicon-generator": {
+      "title": "Favicon-generator",
+      "desc": "Zet elke afbeelding om naar alle favicon-formaten plus een web manifest.",
+      "metaTitle": "Favicon-generator — Alle formaten + Manifest",
+      "metaDesc": "Zet elke afbeelding om naar alle favicon-formaten plus een web manifest en HTML-tags. Draait in je browser, gratis.",
+      "sub": "Eén afbeelding → alle favicon-formaten, een web manifest en het HTML-fragment. In je browser.",
+      "cta": "Kies een afbeelding",
+      "busy": "Genereren…",
+      "download": "favicons.zip downloaden",
+      "howH2": "Zo maak je een favicon",
+      "howP": "Upload je logo en cutbg genereert het in elk formaat dat browsers en telefoons nodig hebben — van 16 tot 512px, plus het Apple touch-icoon — gebundeld in een zip met een kant-en-klaar web manifest en de exacte HTML-tags om te plakken.",
+      "privH2": "Privé als standaard",
+      "privP": "Alles wordt lokaal in je browser gegenereerd; je afbeelding wordt nooit geüpload."
+    },
+    "cartoonize": {
+      "title": "Foto naar cartoon",
+      "desc": "Zet een foto om naar een afbeelding in cartoonstijl, verwerkt in je browser.",
+      "metaTitle": "Foto naar cartoon — Gratis en privé",
+      "metaDesc": "Zet een foto om naar een afbeelding in cartoonstijl in je browser. Gratis, geen upload, geen registratie.",
+      "sub": "Geef een foto een vlakke look in cartoonstijl. Draait in je browser: er wordt niets geüpload.",
+      "cta": "Kies een foto",
+      "busy": "Cartooniseren…",
+      "download": "Cartoon downloaden",
+      "howH2": "Hoe het cartooneffect werkt",
+      "howP": "cutbg maakt de foto eerst glad met een randbehoudend filter zodat de kleuren afvlakken tot schone vlakken, verhoogt de verzadiging en trekt daarna de echte randen na met zachte donkere contouren: de klassieke cartoonlook. Gebruik Kleuren voor hoeveel tinten je wilt behouden en Contour voor hoeveel lijnen er getekend worden.",
+      "privH2": "Wordt mijn foto geüpload?",
+      "privP": "Nee: het effect draait volledig in je browser op een canvas; het bestand verlaat nooit je apparaat."
+    },
+    "image-to-pdf": {
+      "title": "Afbeelding naar PDF",
+      "desc": "Voeg JPG- of PNG-afbeeldingen samen tot één PDF — in je browser, geen upload.",
+      "metaTitle": "Afbeelding naar PDF — Gratis en privé",
+      "metaDesc": "Voeg JPG- en PNG-afbeeldingen samen tot één PDF direct in je browser. Eén pagina per afbeelding. Geen upload, geen registratie, privé.",
+      "sub": "Voeg JPG- en PNG-afbeeldingen samen tot één PDF: een pagina per afbeelding. Draait in je browser, er wordt niets geüpload.",
+      "cta": "Kies afbeeldingen",
+      "busy": "PDF maken…",
+      "download": "PDF downloaden",
+      "howH2": "Zo maak je van afbeeldingen een PDF",
+      "howP": "Zet één of meerdere foto's of scans neer en cutbg plaatst elk op een eigen pagina en bundelt ze vervolgens in één PDF die je kunt downloaden: perfect voor bonnen, documenten en portfolio's.",
+      "privH2": "Worden mijn afbeeldingen geüpload?",
+      "privP": "Nee: de PDF wordt volledig in je browser samengesteld; de afbeeldingen verlaten nooit je apparaat."
+    },
+    "crop-image": {
+      "title": "Afbeelding bijsnijden",
+      "desc": "Snijd bij naar elk formaat of elke verhouding — sleep om te selecteren, direct in je browser.",
+      "metaTitle": "Afbeelding bijsnijden online — vrije vorm, gratis",
+      "metaDesc": "Snijd een afbeelding online bij in vrije vorm of een vaste verhouding (1:1, 4:3, 16:9), direct in je browser. Gratis, geen upload, geen watermerk.",
+      "sub": "Sleep het kader om te selecteren, kies een beeldverhouding en snijd bij, direct in je browser.",
+      "cta": "Kies een afbeelding",
+      "busy": "Bijsnijden…",
+      "download": "Bijgesneden downloaden",
+      "howH2": "Zo snijd je een afbeelding bij",
+      "howP": "Upload een foto, sleep het groene kader om het gewenste deel in beeld te brengen en kies een verhouding zoals 1:1 voor avatars of 16:9 voor miniaturen. Klik op Bijsnijden en download: geen account, geen watermerk.",
+      "privH2": "Privé als standaard",
+      "privP": "Het bijsnijden draait op een canvas in je browser: de afbeelding verlaat nooit je apparaat."
+    },
+    "rotate-image": {
+      "title": "Afbeelding draaien en spiegelen",
+      "desc": "Draai 90° of spiegel een afbeelding horizontaal of verticaal — in je browser.",
+      "metaTitle": "Afbeelding draaien en spiegelen — Gratis en privé",
+      "metaDesc": "Draai een afbeelding 90°, 180° of 270° en spiegel hem horizontaal of verticaal in je browser. Geen upload, geen registratie, gratis.",
+      "sub": "Draai in stappen van 90° of spiegel horizontaal en verticaal, direct in je browser.",
+      "cta": "Kies een afbeelding",
+      "busy": "Bezig…",
+      "download": "Downloaden",
+      "howH2": "Zo draai of spiegel je een afbeelding",
+      "howP": "Upload een foto en klik op Links of Rechts om in stappen van 90° te draaien, of Spiegel H / Spiegel V om hem te spiegelen. De voorbeeldweergave wordt direct bijgewerkt en je downloadt het resultaat: geen account, geen watermerk.",
+      "privH2": "Privé als standaard",
+      "privP": "Alles draait op een canvas in je browser: de afbeelding verlaat nooit je apparaat."
+    },
+    "color-picker": {
+      "title": "Kleurenkiezer voor afbeeldingen",
+      "desc": "Klik op elke pixel om de HEX- en RGB-kleur te pakken — in je browser.",
+      "metaTitle": "Kleurenkiezer voor afbeeldingen — Gratis en privé",
+      "metaDesc": "Kies kleuren uit elke afbeelding en krijg de HEX- en RGB-waarden. Klik ergens op de foto. Draait in je browser, geen upload.",
+      "sub": "Klik ergens op je afbeelding om de HEX- en RGB-kleur te pakken. Draait in je browser.",
+      "cta": "Kies een afbeelding",
+      "busy": "Bezig…",
+      "download": "Downloaden",
+      "howH2": "Zo kies je een kleur uit een afbeelding",
+      "howP": "Upload een foto of schermafbeelding en klik er ergens op: cutbg leest die exacte pixel en toont de HEX- en RGB-waarde, klaar om te kopiëren naar je ontwerptool of CSS. Elke kleur die je kiest wordt hieronder als staal bewaard.",
+      "privH2": "Privé als standaard",
+      "privP": "De afbeelding wordt op een canvas in je browser gelezen: hij verlaat nooit je apparaat."
+    },
+    "image-to-base64": {
+      "title": "Afbeelding naar Base64",
+      "desc": "Codeer elke afbeelding naar een Base64 data URI — klaar om te kopiëren en plakken, in je browser.",
+      "metaTitle": "Afbeelding naar Base64 encoder — Gratis en privé",
+      "metaDesc": "Zet elke afbeelding online om naar een Base64 data URI. Klaar om te plakken in CSS of HTML. Gratis, in je browser, geen upload.",
+      "sub": "Codeer een afbeelding naar een Base64 data URI — klaar om te plakken in CSS of HTML. Draait in je browser.",
+      "howH2": "Een afbeelding naar Base64 converteren",
+      "howP": "Sleep een afbeelding en cutbg codeert die naar een Base64 data URI die je direct kunt kopiëren in je CSS background-image, een img src of een JSON — geen upload, alles op je apparaat.",
+      "privH2": "Wordt mijn afbeelding geüpload?",
+      "privP": "Nee — het coderen gebeurt in je browser; de afbeelding verlaat nooit je apparaat."
+    },
+    "circle-crop": {
+      "title": "Rond bijsnijden",
+      "desc": "Snijd een afbeelding rond bij met een transparante achtergrond — voor avatars en profielfoto's.",
+      "metaTitle": "Afbeelding rond bijsnijden — Gratis en privé",
+      "metaDesc": "Snijd elke afbeelding bij tot een perfecte cirkel met transparante achtergrond. Ideaal voor avatars en profielfoto's. Gratis, in je browser.",
+      "sub": "Snijd een afbeelding rond bij met een transparante achtergrond — perfect voor avatars. In je browser.",
+      "howH2": "Een afbeelding rond bijsnijden",
+      "howP": "Sleep een foto en cutbg snijdt die uit tot een gecentreerde cirkel op een transparante achtergrond, klaar als PNG voor profielfoto's, avatars en logo's — gratis, geen upload.",
+      "privH2": "Wordt mijn foto geüpload?",
+      "privP": "Nee — het bijsnijden draait op een canvas in je browser; de afbeelding verlaat nooit je apparaat."
+    },
+    "pixelate-image": {
+      "title": "Afbeelding vervagen & pixelen",
+      "desc": "Vervaag of pixel een deel van een foto — verberg gezichten, kentekens en gevoelige info.",
+      "metaTitle": "Afbeelding vervagen & pixelen — Gratis en privé",
+      "metaDesc": "Vervaag of pixel een deel van elke foto om gezichten, kentekens of gevoelige info te verbergen. Gratis, in je browser, geen upload.",
+      "sub": "Sleep een kader over een gezicht, kenteken of privédetail en vervaag of pixel het — direct in je browser.",
+      "howH2": "Een deel van een afbeelding vervagen of pixelen",
+      "howP": "Upload een foto, sleep een kader over het gebied dat je wilt verbergen — een gezicht, een kenteken, een adres — en kies vervagen of pixelen. Download de gecensureerde afbeelding; niets wordt geüpload.",
+      "privH2": "Wordt mijn foto geüpload?",
+      "privP": "Nee — alles draait op een canvas in je browser; de afbeelding verlaat nooit je apparaat."
+    },
+    "watermark-image": {
+      "title": "Watermerk toevoegen",
+      "desc": "Stempel tekst over je foto's om ze te beschermen — positie, tegelen, kleur en dekking.",
+      "metaTitle": "Watermerk toevoegen aan foto — Gratis en privé",
+      "metaDesc": "Voeg gratis een tekstwatermerk toe aan je foto's, direct in je browser. Positie, tegelen, kleur en dekking — batchondersteuning, geen upload, geen registratie.",
+      "sub": "Stempel een tekstwatermerk over je foto's — kies de positie of tegel het over de hele afbeelding. In je browser.",
+      "howH2": "Zo voeg je een watermerk toe aan een foto",
+      "howP": "Zet één of meerdere foto's neer, typ je watermerktekst en stel vervolgens de grootte, kleur, dekking en positie in — of tegel het diagonaal over de hele afbeelding. Download één afbeelding of een hele batch als zip — gratis, geen upload.",
+      "privH2": "Worden mijn foto's geüpload?",
+      "privP": "Nee — het watermerk wordt op een canvas in je browser getekend; je afbeeldingen verlaten nooit je apparaat."
+    },
+    "merge-pdf": {
+      "title": "PDF samenvoegen",
+      "desc": "Voeg meerdere PDF-bestanden samen tot één — in je browser, er wordt niets geüpload.",
+      "metaTitle": "PDF samenvoegen — Gratis en privé",
+      "metaDesc": "Voeg meerdere PDF's gratis samen tot één bestand, direct in je browser. Geen upload, geen registratie, geen watermerk — je bestanden blijven op je apparaat.",
+      "sub": "Voeg meerdere PDF's samen tot één bestand, in de volgorde die je kiest — direct in je browser.",
+      "howH2": "Zo voeg je PDF-bestanden samen",
+      "howP": "Zet twee of meer PDF's neer en cutbg voegt ze samen tot één bestand in de vermelde volgorde, volledig op je apparaat. Download de samengevoegde PDF — gratis, geen upload, geen registratie.",
+      "privH2": "Worden mijn PDF's geüpload?",
+      "privP": "Nee — het samenvoegen draait volledig in je browser met pdf-lib; je bestanden verlaten nooit je apparaat."
+    },
+    "split-pdf": {
+      "title": "PDF splitsen",
+      "desc": "Splits een PDF in losse pagina's of haal een paginabereik eruit — direct in je browser.",
+      "metaTitle": "PDF splitsen — Gratis en privé",
+      "metaDesc": "Splits een PDF gratis in aparte pagina's of haal een paginabereik eruit, direct in je browser. Geen upload, geen registratie — je bestand blijft op je apparaat.",
+      "sub": "Splits een PDF in losse pagina's, of haal alleen de pagina's eruit die je nodig hebt — in je browser.",
+      "howH2": "Zo splits je een PDF",
+      "howP": "Zet een PDF neer en sla vervolgens elke pagina op als een eigen bestand (teruggegeven als zip) of voer een bereik in zoals 1-3,5 om alleen die pagina's naar één nieuwe PDF te halen. Alles draait op je apparaat.",
+      "privH2": "Worden mijn PDF's geüpload?",
+      "privP": "Nee — het splitsen draait volledig in je browser; het bestand verlaat nooit je apparaat."
+    },
+    "pdf-to-jpg": {
+      "title": "PDF naar JPG",
+      "desc": "Zet elke PDF-pagina om naar een JPG- of PNG-afbeelding — direct in je browser, geen upload.",
+      "metaTitle": "PDF naar JPG — Gratis en privé",
+      "metaDesc": "Zet PDF-pagina's gratis om naar JPG- of PNG-afbeeldingen, direct in je browser. Elke pagina wordt een afbeelding, een hele batch als zip. Geen upload, geen registratie.",
+      "sub": "Zet elke pagina van een PDF om naar een JPG- of PNG-afbeelding — in je browser, er wordt niets geüpload.",
+      "howH2": "Zo converteer je een PDF naar JPG",
+      "howP": "Zet een PDF neer en cutbg rendert elke pagina op je apparaat naar een afbeelding — kies JPG of PNG en een kwaliteitsniveau. Download één afbeelding of alle pagina's samen als zip. Gratis, geen upload, geen registratie.",
+      "privH2": "Worden mijn PDF's geüpload?",
+      "privP": "Nee — de pagina's worden op een canvas in je browser gerenderd met pdf.js; je bestand verlaat nooit je apparaat."
+    },
+    "pdf-to-png": {
+      "title": "PDF naar PNG",
+      "desc": "Zet PDF-pagina's om naar verliesvrije PNG-afbeeldingen — scherpe tekst, in je browser.",
+      "metaTitle": "PDF naar PNG — Gratis en privé",
+      "metaDesc": "Zet PDF-pagina's gratis om naar verliesvrije PNG-afbeeldingen, direct in je browser. Scherpe tekst en diagrammen, een hele batch als zip. Geen upload, geen registratie.",
+      "sub": "Zet elke pagina van een PDF om naar een verliesvrije PNG-afbeelding — scherpe tekst, in je browser.",
+      "howH2": "Zo converteer je een PDF naar PNG",
+      "howP": "Zet een PDF neer en cutbg rendert elke pagina op je apparaat naar een verliesvrije PNG — perfect voor documenten, diagrammen en schermafbeeldingen waar de tekst scherp moet blijven. Download één afbeelding of alle pagina's als zip. Gratis, geen upload.",
+      "privH2": "Worden mijn PDF's geüpload?",
+      "privP": "Nee — de pagina's worden op een canvas in je browser gerenderd met pdf.js; je bestand verlaat nooit je apparaat."
+    },
+    "jpg-to-pdf": {
+      "title": "JPG naar PDF",
+      "desc": "Voeg JPG- of PNG-foto's samen tot één PDF — in je browser, er wordt niets geüpload.",
+      "metaTitle": "JPG naar PDF — Gratis en privé",
+      "metaDesc": "Zet JPG- of PNG-afbeeldingen gratis om naar één PDF, direct in je browser. Eén pagina per afbeelding, geen hercompressie. Geen upload, geen registratie, geen watermerk.",
+      "sub": "Voeg JPG- of PNG-foto's samen tot één PDF, een pagina per afbeelding — direct in je browser.",
+      "howH2": "Zo converteer je JPG naar PDF",
+      "howP": "Zet één of meerdere JPG- of PNG-afbeeldingen neer en cutbg plaatst elk op een eigen pagina in één PDF, in de volgorde waarin je ze toevoegde — geen hercompressie, op je apparaat. Download de PDF gratis, geen upload, geen registratie.",
+      "privH2": "Worden mijn afbeeldingen geüpload?",
+      "privP": "Nee — de PDF wordt in je browser samengesteld met pdf-lib; je afbeeldingen verlaten nooit je apparaat."
+    },
+    "rotate-pdf": {
+      "title": "PDF draaien",
+      "desc": "Draai elke pagina van een PDF en sla hem op — direct in je browser, geen upload.",
+      "metaTitle": "PDF draaien — Gratis en privé",
+      "metaDesc": "Draai de pagina's van een PDF 90, 180 of 270 graden en sla hem op, gratis en in je browser. Geen upload, geen registratie, geen watermerk.",
+      "sub": "Draai elke pagina van een PDF en bewaar de nieuwe oriëntatie — in je browser, er wordt niets geüpload.",
+      "howH2": "Zo draai je een PDF",
+      "howP": "Zet een PDF neer, kies hoe ver je hem wilt draaien — 90° rechtsom, 180° of 90° linksom — en cutbg draait elke pagina en slaat hem terug op in het bestand op je apparaat. Download hem gratis, geen upload, geen registratie.",
+      "privH2": "Worden mijn PDF's geüpload?",
+      "privP": "Nee — het draaien gebeurt in je browser met pdf-lib; het bestand verlaat nooit je apparaat."
+    },
+    "sign-pdf": {
+      "title": "PDF ondertekenen",
+      "desc": "Teken je handtekening en plaats hem op een PDF — privé, in je browser.",
+      "metaTitle": "PDF ondertekenen — Gratis en privé",
+      "metaDesc": "Teken je handtekening en plaats hem gratis op elke PDF, direct in je browser. Er wordt niets geüpload — ideaal voor contracten en overeenkomsten. Geen registratie.",
+      "sub": "Teken je handtekening en zet hem op een PDF — privé, in je browser, er wordt niets geüpload.",
+      "howH2": "Zo onderteken je een PDF",
+      "howP": "Zet een PDF neer, teken je handtekening in het vak met je muis of vinger en kies vervolgens de pagina en hoek om hem te plaatsen. cutbg stempelt hem op het document op je apparaat. Download de ondertekende PDF gratis, geen upload.",
+      "privH2": "Wordt mijn document geüpload?",
+      "privP": "Nee — je handtekening en de PDF worden in je browser samengevoegd; het bestand verlaat nooit je apparaat, wat belangrijk is voor contracten en overeenkomsten."
+    },
+    "compress-pdf": {
+      "title": "PDF comprimeren",
+      "desc": "Verklein gescande en afbeeldingsrijke PDF's — direct in je browser, niets wordt geüpload.",
+      "metaTitle": "PDF comprimeren — Gratis & privé",
+      "metaDesc": "Comprimeer gescande en afbeeldingsrijke PDF's gratis, direct in je browser. Kies een compressieniveau, geen upload, geen registratie, geen watermerk.",
+      "sub": "Verklein een gescande of afbeeldingsrijke PDF — kies een compressieniveau, helemaal in je browser.",
+      "howH2": "Hoe comprimeer je een PDF",
+      "howP": "Sleep een PDF erin en kies een compressieniveau. cutbg rendert elke pagina opnieuw als een gecomprimeerde afbeelding op je apparaat, wat gescande en fotorijke PDF's flink verkleint. Als een bestand al compact is (tekstgebaseerd), zegt cutbg dat in plaats van het groter te maken. Download het gratis, geen upload.",
+      "privH2": "Wordt mijn PDF geüpload?",
+      "privP": "Nee — de compressie draait volledig in je browser met pdf.js en pdf-lib; het bestand verlaat je apparaat nooit."
+    },
+    "delete-pdf-pages": {
+      "title": "PDF-pagina's verwijderen",
+      "desc": "Verwijder pagina's uit een PDF en behoud de rest — direct in je browser, geen upload.",
+      "metaTitle": "Pagina's uit PDF verwijderen — Gratis en privé",
+      "metaDesc": "Verwijder gratis pagina's uit een PDF, direct in je browser. Typ de pagina's die weg moeten en behoud de rest. Geen upload, geen registratie, geen watermerk.",
+      "sub": "Verwijder de pagina's die je niet nodig hebt en behoud de rest — in je browser, er wordt niets geüpload.",
+      "howH2": "Zo verwijder je pagina's uit een PDF",
+      "howP": "Zet een PDF neer en typ de pagina's of bereiken die je wilt verwijderen, zoals 2,5-7. cutbg behoudt elke andere pagina en bouwt de PDF zonder die pagina's opnieuw op, op je apparaat. Download hem gratis, geen upload, geen registratie.",
+      "privH2": "Worden mijn PDF's geüpload?",
+      "privP": "Nee — de pagina's worden in je browser verwijderd met pdf-lib; het bestand verlaat nooit je apparaat."
+    },
+    "add-page-numbers": {
+      "title": "Paginanummers toevoegen aan PDF",
+      "desc": "Stempel paginanummers op een PDF — kies de positie, in je browser.",
+      "metaTitle": "Paginanummers toevoegen aan PDF — Gratis en privé",
+      "metaDesc": "Voeg gratis paginanummers toe aan een PDF, direct in je browser. Kies de positie, het startnummer en het formaat 1 / N. Geen upload, geen registratie.",
+      "sub": "Voeg paginanummers toe aan een PDF — kies de positie en het formaat, allemaal in je browser.",
+      "howH2": "Zo voeg je paginanummers toe aan een PDF",
+      "howP": "Zet een PDF neer, kies waar de nummers komen, met welk nummer je begint en of je een totaal zoals 1 / 12 wilt tonen. cutbg tekent de nummers op elke pagina op je apparaat. Download hem gratis, geen upload, geen registratie.",
+      "privH2": "Worden mijn PDF's geüpload?",
+      "privP": "Nee — het nummeren draait in je browser met pdf-lib; het bestand verlaat nooit je apparaat."
+    },
+    "instagram-grid": {
+      "title": "Instagram-rastermaker",
+      "desc": "Verdeel een foto in een 3×3-raster voor een Instagram-puzzelfeed — in je browser.",
+      "metaTitle": "Instagram-rastermaker — Gratis en privé",
+      "metaDesc": "Verdeel een foto in een 3×3-raster (of elk formaat) voor een Instagram-puzzelfeed, gratis en in je browser. Geen upload, geen registratie, geen watermerk.",
+      "sub": "Snijd een foto in een raster voor een Instagram-puzzelfeed — kies het formaat, in je browser.",
+      "howH2": "Zo maak je een Instagram-raster",
+      "howP": "Zet een foto neer, kies het aantal rijen en kolommen (standaard 3×3) en cutbg snijdt de foto op je apparaat in tegels, teruggegeven als zip. Plaats ze op Instagram van de laatste tegel naar de eerste zodat het raster netjes uitlijnt. Gratis, geen upload.",
+      "privH2": "Wordt mijn foto geüpload?",
+      "privP": "Nee — de afbeelding wordt op een canvas in je browser gesneden; hij verlaat nooit je apparaat."
+    },
+    "exif-viewer": {
+      "title": "EXIF-gegevens bekijken",
+      "desc": "Bekijk de camera-, datum- en GPS-gegevens die in een foto verborgen zitten — er wordt niets geüpload.",
+      "metaTitle": "EXIF-viewer — Bekijk de verborgen gegevens van een foto",
+      "metaDesc": "Bekijk de EXIF-metadata in een foto — camera, lens, datum, belichting en GPS-locatie — gratis en in je browser. Er wordt niets geüpload.",
+      "sub": "Bekijk de camera, datum, instellingen en GPS-locatie die in een foto verborgen zitten — in je browser.",
+      "howH2": "Zo bekijk je de EXIF-gegevens van een foto",
+      "howP": "Zet een foto neer en cutbg leest de EXIF-metadata op je apparaat — camera en lens, opnamedatum, belichting, software en een eventuele GPS-locatie, plus de afmetingen. Er wordt niets geüpload, wat belangrijk is als de foto je locatie bevat.",
+      "privH2": "Wordt mijn foto geüpload?",
+      "privP": "Nee — de metadata wordt in je browser gelezen; de afbeelding verlaat nooit je apparaat."
+    },
+    "qr-code-generator": {
+      "title": "QR-codegenerator",
+      "desc": "Maak een QR-code voor een link, tekst, wifi, contactkaart, e-mail of sms — statisch, verloopt nooit.",
+      "metaTitle": "QR-code maken — statisch, verloopt nooit, zonder account",
+      "metaDesc": "Maak QR-codes voor links, tekst, wifi, vCard, e-mail en sms. Statisch en verloopt nooit, eigen kleuren en logo, PNG of SVG. Geen advertenties, geen account.",
+      "sub": "Links, tekst, wifi, contactkaarten, e-mail en sms. De code is statisch: hij verloopt nooit en gaat niet via iemands server.",
+      "howH2": "Zo maak je een QR-code",
+      "howP": "Kies wat de code moet doen, vul de velden in en zie de preview meteen bijwerken terwijl je typt. Pas de kleuren, de marge en de foutcorrectie aan, voeg eventueel een logo toe en download dan een PNG voor schermen of een SVG voor drukwerk.",
+      "privH2": "Gaan mijn gegevens ergens heen?",
+      "privP": "Nee. De code wordt in je browser gemaakt: wifi-wachtwoorden, contactgegevens en links verlaten je apparaat niet, en er zit geen account of trackinglink tussen."
+    }
+  },
+  "faq": {
+    "remove-background": [
+      {
+        "q": "Is de achtergrondverwijderaar echt gratis?",
+        "a": "Ja: onbeperkt, op volledige resolutie, zonder watermerk en zonder registratie. Draait in je browser, dus er valt niets te betalen."
+      },
+      {
+        "q": "Wordt mijn foto naar een server geüpload?",
+        "a": "Nee. Een neuraal netwerk draait lokaal in je browser via WebAssembly, dus de afbeelding verlaat nooit je apparaat."
+      },
+      {
+        "q": "Welke afbeeldingsformaten worden ondersteund?",
+        "a": "JPG, PNG en WebP als invoer. Het resultaat is altijd een transparante PNG die je op elke achtergrond kunt plaatsen."
+      }
+    ],
+    "compress-image": [
+      {
+        "q": "Hoeveel kan mijn afbeelding kleiner worden?",
+        "a": "Meestal 40 tot 80% kleiner zonder zichtbaar kwaliteitsverlies. Sleep de kwaliteitsschuif om grootte en scherpte in balans te brengen."
+      },
+      {
+        "q": "Worden JPG, PNG en WebP ondersteund?",
+        "a": "Ja, alle drie. De kwaliteitsschuif heeft het meeste effect op JPG en WebP; PNG wordt vooral kleiner door het formaat te wijzigen."
+      },
+      {
+        "q": "Is het comprimeren privé?",
+        "a": "Ja: het draait in je browser via een web worker, dus je bestand wordt nooit geüpload."
+      }
+    ],
+    "heic-to-jpg": [
+      {
+        "q": "Waarom opent mijn HEIC-bestand niet?",
+        "a": "HEIC is Apple's standaard fotoformaat en veel apps en Windows kunnen het niet lezen. Door naar JPG te converteren werkt de foto overal."
+      },
+      {
+        "q": "Kan ik HEIC ook naar PNG converteren?",
+        "a": "Ja: kies JPG of PNG als uitvoerformaat."
+      },
+      {
+        "q": "Worden mijn foto's ergens geüpload?",
+        "a": "Nee. Het decoderen en converteren gebeurt volledig in je browser; de bestanden verlaten nooit je apparaat."
+      }
+    ],
+    "convert-image": [
+      {
+        "q": "Tussen welke formaten kan ik converteren?",
+        "a": "PNG, JPG en WebP. WebP geeft de kleinste bestanden, PNG behoudt de transparantie en JPG werkt overal."
+      },
+      {
+        "q": "Is er een limiet op de bestandsgrootte?",
+        "a": "Er is geen vaste limiet: de verwerking is lokaal, alleen beperkt door het geheugen van je apparaat."
+      },
+      {
+        "q": "Wordt mijn afbeelding geüpload?",
+        "a": "Nee: het converteren draait op een canvas in je browser."
+      }
+    ],
+    "resize-image": [
+      {
+        "q": "Kan ik de verhouding behouden?",
+        "a": "Ja: laat \"verhouding vergrendelen\" aan en de andere afmeting wordt automatisch aangepast zodat de afbeelding niet wordt uitgerekt."
+      },
+      {
+        "q": "Welke formaten worden gegenereerd?",
+        "a": "JPG en PNG. De uitvoer behoudt het oorspronkelijke formaat van je afbeelding."
+      },
+      {
+        "q": "Wordt het formaat op jullie servers gewijzigd?",
+        "a": "Nee: het draait op een canvas in je browser, dus de afbeelding verlaat nooit je apparaat."
+      }
+    ],
+    "remove-metadata": [
+      {
+        "q": "Welke metadata worden verwijderd?",
+        "a": "De EXIF-gegevens, inclusief GPS-locatie, cameramodel en tijdstempels: alles wat je telefoon of camera insluit."
+      },
+      {
+        "q": "Waarom foto-metadata verwijderen?",
+        "a": "Om je locatie en privacy te beschermen voordat je een foto publiceert; gedeelde foto's bevatten vaak nog de exacte GPS-coördinaten."
+      },
+      {
+        "q": "Is deze tool echt privé?",
+        "a": "Ja: in tegenstelling tot tools die je bestand uploaden, codeert deze de afbeelding lokaal in je browser opnieuw en verwijdert de metadata daar."
+      }
+    ],
+    "favicon-generator": [
+      {
+        "q": "Welke formaten worden gegenereerd?",
+        "a": "Favicons van 16, 32 en 48px, een Apple touch-icoon van 180px en iconen van 192 en 512px voor Android en PWA's."
+      },
+      {
+        "q": "Wat download ik?",
+        "a": "Eén zip met elk formaat als PNG, een kant-en-klare site.webmanifest en de exacte HTML-tags om in de head van je pagina te plakken."
+      },
+      {
+        "q": "Wordt mijn logo geüpload?",
+        "a": "Nee: elk formaat wordt lokaal in je browser gegenereerd."
+      }
+    ],
+    "image-to-pdf": [
+      {
+        "q": "Kan ik meerdere afbeeldingen in één PDF samenvoegen?",
+        "a": "Ja: zet meerdere JPG- of PNG-afbeeldingen neer en cutbg plaatst elk op een eigen pagina in één PDF, in de volgorde waarin je ze toevoegde."
+      },
+      {
+        "q": "Welke afbeeldingsformaten worden ondersteund?",
+        "a": "JPG en PNG worden direct ingesloten; andere formaten worden automatisch geconverteerd voordat ze worden toegevoegd."
+      },
+      {
+        "q": "Worden mijn afbeeldingen geüpload?",
+        "a": "Nee: de PDF wordt volledig in je browser gemaakt; er verlaat niets je apparaat."
+      }
+    ],
+    "crop-image": [
+      {
+        "q": "Kan ik bijsnijden op een specifieke verhouding?",
+        "a": "Ja: kies een voorinstelling zoals 1:1, 4:3, 3:2 of 16:9, of laat het op Vrij staan om elk gewenst rechthoek te slepen."
+      },
+      {
+        "q": "Vermindert bijsnijden de kwaliteit?",
+        "a": "Nee: de originele pixels binnen je selectie blijven op volledige resolutie behouden; alleen het gebied buiten het kader wordt verwijderd."
+      },
+      {
+        "q": "Wordt mijn foto geüpload?",
+        "a": "Nee: het bijsnijden draait op een canvas in je browser; de afbeelding verlaat nooit je apparaat."
+      }
+    ],
+    "rotate-image": [
+      {
+        "q": "Kan ik naar elke hoek draaien?",
+        "a": "Je kunt draaien in stappen van 90° (links of rechts) en horizontaal of verticaal spiegelen: de meest voorkomende correcties voor gedraaide telefoonfoto's."
+      },
+      {
+        "q": "Verliest draaien kwaliteit?",
+        "a": "Draaiingen van 90° en spiegelingen verliezen geen pixels; een JPG opnieuw opslaan gebeurt op hoge kwaliteit, dus het verschil is niet te zien."
+      },
+      {
+        "q": "Wordt mijn foto geüpload?",
+        "a": "Nee: alles draait op een canvas in je browser; de afbeelding verlaat nooit je apparaat."
+      }
+    ],
+    "color-picker": [
+      {
+        "q": "Welke kleurformaten krijg ik?",
+        "a": "Zowel HEX (zoals #3ba55d) als RGB-waarden van elke pixel waarop je klikt, klaar om in CSS of een ontwerptool te plakken."
+      },
+      {
+        "q": "Kan ik meerdere kleuren kiezen?",
+        "a": "Ja: elke kleur waarop je klikt wordt als staal bewaard, zodat je een klein palet uit een afbeelding kunt samenstellen."
+      },
+      {
+        "q": "Wordt mijn afbeelding geüpload?",
+        "a": "Nee: de kiezer leest de pixels van een canvas in je browser; de afbeelding verlaat nooit je apparaat."
+      }
+    ],
+    "image-to-base64": [
+      {
+        "q": "Wat is een Base64 data URI?",
+        "a": "Een tekstcodering van je afbeelding die je direct in CSS of HTML plakt, zodat de afbeelding laadt zonder apart bestand of verzoek."
+      },
+      {
+        "q": "Welke formaten kan ik coderen?",
+        "a": "Elke afbeelding die de browser kan lezen — PNG, JPG, WebP, GIF, SVG en meer. De data URI behoudt het originele formaat."
+      },
+      {
+        "q": "Wordt mijn afbeelding geüpload?",
+        "a": "Nee — het bestand wordt lokaal in je browser gelezen en gecodeerd; het verlaat nooit je apparaat."
+      }
+    ],
+    "circle-crop": [
+      {
+        "q": "Heeft de cirkel een transparante achtergrond?",
+        "a": "Ja — het gebied buiten de cirkel is volledig transparant, dus de PNG valt schoon op elke kleur of avatarframe."
+      },
+      {
+        "q": "Waar is het goed voor?",
+        "a": "Profielfoto's, avatars, ronde logo's en stickers — overal waar je een ronde afbeelding nodig hebt."
+      },
+      {
+        "q": "Wordt mijn foto geüpload?",
+        "a": "Nee — het bijsnijden draait op een canvas in je browser; de afbeelding verlaat nooit je apparaat."
+      }
+    ],
+    "pixelate-image": [
+      {
+        "q": "Kan ik maar één gebied vervagen of pixelen?",
+        "a": "Ja — sleep een kader over precies het gebied dat je wilt verbergen (een gezicht, kenteken of detail) en alleen dat deel wordt vervaagd of gepixeld."
+      },
+      {
+        "q": "Is het verborgen deel echt weg?",
+        "a": "Vervagen en pixelen herschrijven de pixels in het geselecteerde gebied, dus het originele detail is niet te herstellen uit de geëxporteerde afbeelding."
+      },
+      {
+        "q": "Wordt mijn foto geüpload?",
+        "a": "Nee — alles draait op een canvas in je browser; de afbeelding verlaat nooit je apparaat."
+      }
+    ],
+    "watermark-image": [
+      {
+        "q": "Kan ik meerdere foto's tegelijk van een watermerk voorzien?",
+        "a": "Ja — zet een hele batch neer, stel het watermerk één keer in en cutbg zet dezelfde tekst op elke afbeelding en geeft ze terug als één zip."
+      },
+      {
+        "q": "Kan ik het watermerk over de hele afbeelding laten herhalen?",
+        "a": "Ja — zet Tegelen aan en de tekst wordt diagonaal over de hele foto gestempeld, wat veel moeilijker weg te snijden is dan een enkel hoekmerk."
+      },
+      {
+        "q": "Wordt mijn foto geüpload?",
+        "a": "Nee — het watermerk wordt op een canvas in je browser getekend; je afbeeldingen verlaten nooit je apparaat."
+      }
+    ],
+    "merge-pdf": [
+      {
+        "q": "In welke volgorde worden de PDF's samengevoegd?",
+        "a": "In de volgorde waarin ze staan nadat je ze hebt toegevoegd — de lijst toont precies de volgorde, van boven naar beneden, die het samengevoegde bestand aanhoudt."
+      },
+      {
+        "q": "Is er een limiet op hoeveel PDF's ik kan samenvoegen?",
+        "a": "Geen vaste limiet — voeg er zoveel samen als je wilt. Omdat alles in je browser draait, worden heel grote bestanden alleen begrensd door het geheugen van je apparaat."
+      },
+      {
+        "q": "Worden mijn PDF's geüpload?",
+        "a": "Nee — het samenvoegen gebeurt volledig in je browser met pdf-lib; je bestanden verlaten nooit je apparaat."
+      }
+    ],
+    "split-pdf": [
+      {
+        "q": "Kan ik er maar een paar pagina's uithalen?",
+        "a": "Ja — kies Pagina's extraheren en voer een bereik in zoals 1-3,5 om precies die pagina's als één nieuwe PDF te krijgen."
+      },
+      {
+        "q": "Hoe krijg ik elke pagina als een eigen bestand?",
+        "a": "Kies Elke pagina apart en cutbg slaat elke pagina op als een eigen PDF, samen teruggegeven in één zip."
+      },
+      {
+        "q": "Worden mijn PDF's geüpload?",
+        "a": "Nee — het splitsen draait volledig in je browser; het bestand verlaat nooit je apparaat."
+      }
+    ],
+    "pdf-to-jpg": [
+      {
+        "q": "Wordt elke pagina geconverteerd?",
+        "a": "Ja — elke pagina van de PDF wordt een eigen afbeelding. Eén pagina geeft je een enkel bestand; meerdere pagina's krijg je samen terug in een zip."
+      },
+      {
+        "q": "JPG of PNG, en welke kwaliteit?",
+        "a": "Kies een van beide formaten en een kwaliteitsniveau. JPG is kleiner en het best voor scans en foto's; PNG is verliesvrij en houdt tekst scherp. Een hogere kwaliteit rendert elke pagina op een groter formaat."
+      },
+      {
+        "q": "Worden mijn PDF's geüpload?",
+        "a": "Nee — de pagina's worden op een canvas in je browser gerenderd met pdf.js; het bestand verlaat nooit je apparaat."
+      }
+    ],
+    "pdf-to-png": [
+      {
+        "q": "Waarom PNG kiezen in plaats van JPG?",
+        "a": "PNG is verliesvrij, dus tekst en scherpe lijnen blijven strak zonder compressie-artefacten — ideaal voor documenten, diagrammen en schermafbeeldingen. JPG is kleiner maar zachter, beter voor scans met veel foto's."
+      },
+      {
+        "q": "Wordt elke pagina een aparte PNG?",
+        "a": "Ja — elke pagina wordt naar een eigen PNG gerenderd. Eén pagina wordt direct gedownload; meerdere pagina's krijg je samen terug in een zip."
+      },
+      {
+        "q": "Worden mijn PDF's geüpload?",
+        "a": "Nee — de pagina's worden op een canvas in je browser gerenderd met pdf.js; het bestand verlaat nooit je apparaat."
+      }
+    ],
+    "jpg-to-pdf": [
+      {
+        "q": "Kan ik meerdere JPG's samenvoegen tot één PDF?",
+        "a": "Ja — zet meerdere JPG- of PNG-afbeeldingen neer en cutbg plaatst elk op een eigen pagina in één PDF, in de volgorde waarin je ze toevoegde."
+      },
+      {
+        "q": "Vermindert het de beeldkwaliteit?",
+        "a": "Nee — JPG's worden zonder hercompressie in de PDF ingesloten, dus de pagina's zien er precies zo uit als je originelen."
+      },
+      {
+        "q": "Worden mijn afbeeldingen geüpload?",
+        "a": "Nee — de PDF wordt in je browser samengesteld met pdf-lib; je afbeeldingen verlaten nooit je apparaat."
+      }
+    ],
+    "rotate-pdf": [
+      {
+        "q": "Draait het elke pagina?",
+        "a": "Ja — de gekozen draaiing wordt in één keer op alle pagina's toegepast, bovenop de draaiing die ze al hebben, en teruggeschreven in de PDF."
+      },
+      {
+        "q": "Blijft de draaiing behouden als ik het bestand opnieuw open?",
+        "a": "Ja — de nieuwe oriëntatie wordt in de PDF zelf weggeschreven, dus hij blijft gedraaid in elke viewer."
+      },
+      {
+        "q": "Worden mijn PDF's geüpload?",
+        "a": "Nee — het draaien gebeurt in je browser met pdf-lib; het bestand verlaat nooit je apparaat."
+      }
+    ],
+    "sign-pdf": [
+      {
+        "q": "Hoe voeg ik mijn handtekening toe?",
+        "a": "Teken hem met je muis of vinger in het handtekeningvak en kies vervolgens de pagina en hoek om hem te plaatsen. cutbg stempelt hem voor je op de PDF."
+      },
+      {
+        "q": "Is dit een juridisch bindende e-handtekening?",
+        "a": "Het plaatst een zichtbare getekende handtekening, wat prima is voor de meeste alledaagse documenten. Het voegt geen cryptografisch digitaal certificaat toe, dus gebruik voor wettelijk gereguleerde ondertekening een dienst met certificaat."
+      },
+      {
+        "q": "Wordt mijn document geüpload?",
+        "a": "Nee — je handtekening en de PDF worden in je browser samengevoegd; het bestand verlaat nooit je apparaat, wat belangrijk is voor contracten en overeenkomsten."
+      }
+    ],
+    "compress-pdf": [
+      {
+        "q": "Welke soort PDF's worden hiermee het best verkleind?",
+        "a": "Gescande documenten en afbeeldingsrijke PDF's, waarbij de pagina's in wezen plaatjes zijn. Elke pagina wordt opnieuw gerenderd als een gecomprimeerde afbeelding, dus die bestanden kunnen enorm in grootte afnemen."
+      },
+      {
+        "q": "Verkleint het ook een PDF met alleen tekst?",
+        "a": "Meestal niet — tekst-PDF's zijn al compact. Als comprimeren het bestand niet kleiner zou maken, zegt cutbg dat in plaats van een groter bestand terug te geven. Kies een sterker niveau voor meer besparing op afbeeldings-PDF's."
+      },
+      {
+        "q": "Wordt mijn PDF geüpload?",
+        "a": "Nee — de compressie draait volledig in je browser met pdf.js en pdf-lib; het bestand verlaat je apparaat nooit."
+      }
+    ],
+    "delete-pdf-pages": [
+      {
+        "q": "Hoe kies ik welke pagina's ik verwijder?",
+        "a": "Typ de paginanummers of bereiken die je wilt verwijderen, zoals 2,5-7. cutbg behoudt elke andere pagina en bouwt de PDF zonder de door jou opgegeven pagina's opnieuw op."
+      },
+      {
+        "q": "Kan ik pagina's uit het midden verwijderen?",
+        "a": "Ja — alle pagina's die je opgeeft worden verwijderd en de resterende pagina's sluiten op volgorde aan, zodat pagina 8 zonder gat op pagina 4 volgt."
+      },
+      {
+        "q": "Worden mijn PDF's geüpload?",
+        "a": "Nee — de pagina's worden in je browser verwijderd met pdf-lib; het bestand verlaat nooit je apparaat."
+      }
+    ],
+    "add-page-numbers": [
+      {
+        "q": "Waar worden de paginanummers geplaatst?",
+        "a": "Waar je maar wilt — in elk van de zes hoeken of in het midden, boven of onder. Je kunt ook vanaf elk nummer beginnen te tellen en een totaal zoals 1 / 12 tonen."
+      },
+      {
+        "q": "Blijven de nummers staan als ik de PDF deel?",
+        "a": "Ja — de nummers worden in de PDF zelf getekend, dus ze verschijnen in elke viewer en worden correct afgedrukt."
+      },
+      {
+        "q": "Worden mijn PDF's geüpload?",
+        "a": "Nee — het nummeren draait in je browser met pdf-lib; het bestand verlaat nooit je apparaat."
+      }
+    ],
+    "instagram-grid": [
+      {
+        "q": "Hoe plaats ik de tegels zodat ze uitlijnen?",
+        "a": "Upload ze in omgekeerde volgorde naar Instagram — eerst de laatste tegel (rechtsonder), als laatste de eerste tegel (linksboven) — zodat het raster in je feed correct wordt opgebouwd."
+      },
+      {
+        "q": "Kan ik andere rasterformaten maken?",
+        "a": "Ja — stel elk aantal rijen en kolommen in, niet alleen 3×3. Zet Bijsnijden op maat aan zodat elke tegel even groot is."
+      },
+      {
+        "q": "Wordt mijn foto geüpload?",
+        "a": "Nee — de afbeelding wordt op een canvas in je browser gesneden; hij verlaat nooit je apparaat."
+      }
+    ],
+    "exif-viewer": [
+      {
+        "q": "Wat laat het zien?",
+        "a": "De verborgen metadata in een foto — camera en lens, opnamedatum, belichtingsinstellingen, software en een eventuele GPS-locatie, plus de afmetingen van de afbeelding."
+      },
+      {
+        "q": "Kan ik zien waar een foto is gemaakt?",
+        "a": "Als de foto GPS-gegevens bevat, ja — de coördinaten worden getoond met een link om ze op een kaart te bekijken. Veel foto's hebben deze locatiegegevens ingebakken zonder dat je het doorhebt."
+      },
+      {
+        "q": "Wordt mijn foto geüpload?",
+        "a": "Nee — de metadata wordt in je browser gelezen; de afbeelding verlaat nooit je apparaat, wat belangrijk is als hij je locatie kan bevatten."
+      }
+    ],
+    "qr-code-generator": [
+      {
+        "q": "Verlopen deze QR-codes?",
+        "a": "Nee. Ze zijn statisch: de link of tekst staat in de code zelf, niet in een korte link op iemands server. De code werkt zolang datgene waarnaar hij verwijst werkt."
+      },
+      {
+        "q": "Kan ik na het printen veranderen waar de code naartoe leidt?",
+        "a": "Nee — daarvoor heb je een dynamische code nodig, die doorstuurt via een dienst waarvan je afhankelijk bent. Met een statische code maak je een nieuwe als de link verandert, dus test hem voordat je een grote oplage print."
+      },
+      {
+        "q": "Zorgt een logo ervoor dat de code niet meer scant?",
+        "a": "Met een logo staat de foutcorrectie op H, die het overleeft als ongeveer 30% van de code bedekt is; het logo neemt 20% van de breedte in. Houd de kleuren donker op licht en scan eerst een proefafdruk."
+      }
+    ]
+  },
+  "presetCompress": {
+    "metaTitle": "Foto/afbeelding verkleinen naar {size} — gratis",
+    "metaDesc": "Maak een JPG, PNG of WebP kleiner tot {size} of minder — {use}. Gratis in je browser, geen upload of watermerk.",
+    "h1": "Afbeelding comprimeren naar {size}",
+    "sub": "Verklein elke JPG of PNG naar ongeveer {size} — direct, in je browser. Er wordt niets geüpload.",
+    "howH2": "Hoe je een afbeelding comprimeert naar {size}",
+    "howP": "Sleep één of meerdere afbeeldingen erin en cutbg comprimeert elke afbeelding opnieuw op je apparaat tot ze dicht bij {size} komt, met behoud van zo veel mogelijk kwaliteit. Download ze gratis — geen watermerk, geen registratie.",
+    "privH2": "Worden mijn bestanden geüpload?",
+    "privP": "Nee — de compressie draait volledig in je browser; je afbeeldingen verlaten nooit je apparaat.",
+    "faq1q": "Is comprimeren naar {size} gratis?",
+    "faq1a": "Ja — onbeperkt, zonder watermerk en zonder registratie. Het draait in je browser, dus er valt niets te betalen.",
+    "faq2q": "Wordt de afbeelding precies {size}?",
+    "faq2a": "cutbg komt zo dicht mogelijk bij {size} zonder de kwaliteit te verpesten. Het uiteindelijke bestand blijft op of net onder de doelgrootte.",
+    "faq3q": "Uploaden jullie mijn afbeeldingen?",
+    "faq3a": "Nee. Alles gebeurt op je apparaat; je bestanden worden nooit naar een server verstuurd.",
+    "related": "Andere doelgroottes",
+    "target": "Doelgrootte",
+    "result": "Gecomprimeerd naar",
+    "unitKB": "KB",
+    "unitMB": "MB"
+  },
+  "presetResize": {
+    "metaTitle": "Afbeelding vergroten of verkleinen naar {dims} ({name}) — Gratis en privé",
+    "metaDesc": "Pas een foto aan naar precies {dims} px voor {name}: vullen (bijsnijden) of passen. Gratis, in je browser, geen upload.",
+    "h1": "Afbeelding aanpassen naar {dims} ({name})",
+    "sub": "Pas elke foto aan naar {dims} px voor {name} — direct, in je browser. Er wordt niets geüpload.",
+    "howH2": "Hoe je een afbeelding aanpast naar {dims}",
+    "howP": "Sleep een afbeelding erin en cutbg schaalt ze op je apparaat naar {dims} px. Kies Vullen om precies op maat bij te snijden, of Passen om de hele afbeelding met opvulling te behouden. Download ze gratis — geen watermerk.",
+    "privH2": "Worden mijn bestanden geüpload?",
+    "privP": "Nee — het aanpassen draait volledig in je browser op een canvas; je afbeeldingen verlaten nooit je apparaat.",
+    "faq1q": "Is aanpassen naar {dims} gratis?",
+    "faq1a": "Ja — onbeperkt, zonder watermerk en zonder registratie. Het draait in je browser.",
+    "faq2q": "Vullen of Passen — wat is het verschil?",
+    "faq2a": "Vullen schaalt en snijdt in het midden bij tot precies {dims} px. Passen schaalt de hele afbeelding zodat ze binnen {dims} px past en vult de rest op, zodat er niets wordt afgesneden.",
+    "faq3q": "Uploaden jullie mijn afbeeldingen?",
+    "faq3a": "Nee. Alles gebeurt op je apparaat; je bestanden worden nooit naar een server verstuurd.",
+    "related": "Andere formaten",
+    "fill": "Vullen (bijsnijden)",
+    "fit": "Passen (niet bijsnijden)",
+    "photoMetaTitle": "Pasfoto {phys} ({dims} px) — gratis, online",
+    "photoMetaDesc": "Maak een foto van {phys} op 300 DPI ({dims} px) voor id-kaarten, visa en aanvragen. Gratis, in je browser: geen upload, geen watermerk.",
+    "photoName": "foto {phys}",
+    "unitCm": "cm",
+    "unitMm": "mm",
+    "underLimit": "JPEG onder {size} — past binnen de limiet van het formulier"
+  },
+  "blog": {
+    "title": "Blog",
+    "sub": "Handleidingen en tips om afbeeldingen in je browser te bewerken — gratis en privé.",
+    "metaTitle": "Blog — Gratis afbeeldingstips en handleidingen",
+    "metaDesc": "Handleidingen en tips over achtergronden verwijderen, comprimeren, converteren en afbeeldingen bewerken — gratis, privé, direct in je browser.",
+    "ctaSub": "Werkt in je browser: gratis, geen upload, geen watermerk.",
+    "ctaButton": "Open de tool"
+  },
+  "presetNotes": {
+    "10kb": "10 KB is superlicht — ideaal voor e-mailhandtekeningen, favicons en forumavatars waar elke kilobyte telt. cutbg brengt het bestand zo klein terug terwijl het zo scherp blijft als het formaat toelaat.",
+    "20kb": "20 KB is geschikt voor kleine miniaturen, iconen en e-mailvoetteksten die klein moeten blijven. Klein genoeg om direct te laden en toch prima voor eenvoudige afbeeldingen.",
+    "100kb": "100 KB is een veelgebruikte uploadlimiet op forums, oudere webmail en veel overheids- of sollicitatieportalen. Het laat ruimte voor een foto van behoorlijke kwaliteit zonder de limiet te raken.",
+    "250kb": "250 KB voldoet aan de meeste uploadregels van contentmanagementsystemen en marktplaatsen terwijl zichtbaar detail behouden blijft.",
+    "1mb": "1 MB is een typische limiet voor bijlagen of formulieruploads en laat volop ruimte voor detail, zodat het kwaliteitsverlies minimaal is.",
+    "2mb": "2 MB is een veelvoorkomend maximum voor formulieruploads, aanvragen en documentportalen en past comfortabel foto's met hoge resolutie.",
+    "5mb": "5 MB dekt de meeste limieten voor e-mailbijlagen en uploads van foto's met hoge resolutie, zodat je zelden zichtbare kwaliteit opgeeft.",
+    "instagram-post": "1080×1080 is de klassieke vierkante Instagram-feedpost — het veiligste allroundformaat dat er in het raster altijd goed uitziet.",
+    "instagram-story": "1080×1920 is het schermvullende 9:16-formaat voor Instagram- en Facebook-Stories en Reels-covers.",
+    "1920x1080": "1920×1080 is Full HD (1080p) — de standaard voor wallpapers, dia-achtergronden en videoframes.",
+    "512x512": "512×512 is een standaardformaat voor iconen en avatars en een veelgebruikte invoergrootte voor AI-beeldmodellen.",
+    "linkedin-post": "1200×627 is het aanbevolen formaat voor gedeelde links en postafbeeldingen op LinkedIn.",
+    "passport-photo": "600×600 komt overeen met de Amerikaanse paspoort- en visumfoto van 2×2 inch bij 300 DPI. Maak de foto voor een effen, lichte muur: paspoortinstanties weigeren foto's met een bewerkte achtergrond. Het resultaat is altijd een JPEG onder 240 KB, de limiet van het Amerikaanse visumformulier DS-160.",
+    "whatsapp-dp": "500×500 is een net vierkant voor een WhatsApp-profielfoto (DP) die scherp blijft wanneer hij tot een cirkel wordt bijgesneden.",
+    "4k": "3840×2160 is 4K UHD, voor grote schermen, wallpapers en exports met hoge resolutie.",
+    "3x4-cm": "354×472 px is een foto van 3x4 cm op 300 DPI — een gangbaar formaat voor documenten en aanvragen. Afgedrukt op 300 DPI is hij precies 3x4 cm; controleer in het formulier de regels voor achtergrond en bestandsgrootte.",
+    "4x6-cm": "472×709 px is een foto van 4x6 cm op 300 DPI, gebruikt voor veel pasjes, certificaten en aanvragen. Afgedrukt op 300 DPI is hij precies 4x6 cm; controleer de regels voor achtergrond en bestandsgrootte in het formulier."
+  },
+  "ui": {
+    "pdf": {
+      "common": {
+        "choosePdf": "Kies een PDF",
+        "choosePdfs": "Kies PDF's",
+        "changePdf": "Andere PDF",
+        "changePdfs": "Andere PDF's",
+        "chooseImages": "Kies afbeeldingen",
+        "downloadPdf": "PDF downloaden",
+        "pageCount": "{n} pagina's",
+        "page": "Pagina",
+        "loadingEngine": "Engine laden…",
+        "positions": {
+          "bottomCenter": "onder midden",
+          "bottomRight": "rechtsonder",
+          "bottomLeft": "linksonder",
+          "topCenter": "boven midden",
+          "topRight": "rechtsboven",
+          "topLeft": "linksboven"
+        }
+      },
+      "errors": {
+        "encrypted": "Deze PDF is beveiligd met een wachtwoord of versleuteld. Verwijder eerst de beveiliging (open hem en sla hem op of druk hem af als nieuwe PDF) en probeer het opnieuw.",
+        "inFile": "‘{name}’: {msg}",
+        "renderPage": "Pagina {n} kon niet worden weergegeven — mogelijk is hij te groot voor dit apparaat.",
+        "imageTooLarge": "Deze afbeelding is te groot om op dit apparaat te converteren.",
+        "notPdf": "Kies een PDF-bestand.",
+        "notPdfs": "Kies PDF-bestanden.",
+        "invalidRange": "Ongeldig bereik: ‘{part}’",
+        "outOfRange": "Pagina {p} valt buiten het bereik (1–{n}).",
+        "merge": "Deze bestanden konden niet worden samengevoegd. Controleer of het geldige, niet-vergrendelde PDF's zijn.",
+        "split": "Deze PDF kon niet worden gesplitst. Controleer of het een geldige, niet-vergrendelde PDF is.",
+        "convert": "Deze PDF kon niet worden geconverteerd. Controleer of het een geldige, niet-vergrendelde PDF is.",
+        "compress": "Deze PDF kon niet worden gecomprimeerd. Controleer of het een geldige, niet-vergrendelde PDF is.",
+        "rotate": "Deze PDF kon niet worden gedraaid. Controleer of het een geldige, niet-vergrendelde PDF is.",
+        "sign": "Deze PDF kon niet worden ondertekend. Controleer of het een geldige, niet-vergrendelde PDF is.",
+        "number": "Deze PDF kon niet worden genummerd. Controleer of het een geldige, niet-vergrendelde PDF is.",
+        "edit": "Deze PDF kon niet worden bewerkt. Controleer of het een geldige, niet-vergrendelde PDF is.",
+        "build": "De PDF kon niet worden gemaakt. Probeer andere afbeeldingen.",
+        "buildShort": "De PDF kon niet worden gemaakt."
+      },
+      "merge": {
+        "busy": "Samenvoegen…",
+        "selected": "{n} PDF geselecteerd — samengevoegd in de getoonde volgorde | {n} PDF's geselecteerd — samengevoegd in de getoonde volgorde",
+        "resultFrom": "{n} PDF's",
+        "resultTo": "1 PDF, {n} pagina's",
+        "download": "Samengevoegde PDF downloaden"
+      },
+      "split": {
+        "busy": "Splitsen…",
+        "each": "Elke pagina apart",
+        "range": "Pagina's extraheren",
+        "pages": "Pagina's",
+        "placeholder": "bijv. 1-3,5",
+        "splitBtn": "Splitsen in pagina's",
+        "extractBtn": "Pagina's extraheren",
+        "result": "{count} geëxtraheerd",
+        "resultPages": "{n} pagina | {n} pagina's",
+        "needPages": "Vul minstens één pagina in, bijv. 1-3,5"
+      },
+      "toImage": {
+        "busy": "Converteren…",
+        "format": "Formaat",
+        "quality": "Kwaliteit",
+        "standard": "Standaard",
+        "high": "Hoog",
+        "max": "Maximaal",
+        "rendering": "Pagina {i} van {n} weergeven…",
+        "result": "{n} pagina | {n} pagina's",
+        "download": "{fmt} downloaden"
+      },
+      "fromImages": {
+        "busy": "PDF maken…",
+        "selected": "{n} afbeelding — één pagina per afbeelding, op volgorde | {n} afbeeldingen — één pagina per afbeelding, op volgorde",
+        "pageSize": "Paginaformaat",
+        "letter": "US Letter",
+        "sameAsImage": "Zelfde als afbeelding",
+        "result": "{n} afbeelding | {n} afbeeldingen"
+      },
+      "rotate": {
+        "busy": "Draaien…",
+        "rotate": "Draaien",
+        "right": "90° rechtsom",
+        "left": "90° linksom",
+        "result": "Alle {n} pagina's {angle} gedraaid"
+      },
+      "sign": {
+        "busy": "Ondertekenen…",
+        "draw": "Teken je handtekening",
+        "clear": "Wissen",
+        "where": "Waar",
+        "size": "Grootte",
+        "place": "Handtekening plaatsen",
+        "result": "Handtekening toegevoegd op pagina {page}",
+        "download": "Ondertekende PDF downloaden"
+      },
+      "compress": {
+        "busy": "Comprimeren…",
+        "level": "Compressie",
+        "less": "Minder (betere kwaliteit)",
+        "recommended": "Aanbevolen",
+        "more": "Meer",
+        "extreme": "Extreem",
+        "stage": "Pagina {i} van {n} comprimeren…",
+        "alreadyCompact": "Deze PDF is al compact — waarschijnlijk bestaat hij uit tekst, en rasteren zou hem niet kleiner maken. Deze tool verkleint gescande PDF's en PDF's met veel afbeeldingen.",
+        "original": "Origineel",
+        "compressed": "Gecomprimeerd",
+        "saved": "Bespaard",
+        "rasterWarning": "Pagina's worden als afbeeldingen opgeslagen: tekst in de gecomprimeerde PDF kun je niet meer selecteren, doorzoeken of kopiëren, en links werken niet meer.",
+        "download": "Gecomprimeerde PDF downloaden"
+      },
+      "delete": {
+        "busy": "Bewerken…",
+        "label": "Pagina's verwijderen",
+        "placeholder": "bijv. 2,5-7",
+        "button": "Pagina's verwijderen",
+        "result": "{num} pagina over | {num} pagina's over",
+        "needPages": "Geef aan welke pagina's je wilt verwijderen, bijv. 2,5-7",
+        "cannotDeleteAll": "Je kunt niet alle pagina's verwijderen."
+      },
+      "numbers": {
+        "busy": "Nummeren…",
+        "position": "Positie",
+        "startAt": "Beginnen bij",
+        "showTotal": "Totaal tonen (1 / N)",
+        "result": "Paginanummers toegevoegd aan {n} pagina's"
+      }
+    },
+    "img": {
+      "common": {
+        "chooseImage": "Kies een afbeelding",
+        "chooseImages": "Kies afbeeldingen",
+        "chooseAnother": "Kies andere",
+        "working": "Bezig…",
+        "download": "Downloaden",
+        "downloadPng": "PNG downloaden",
+        "copy": "Kopiëren",
+        "copied": "Gekopieerd!",
+        "convertTo": "Omzetten naar",
+        "convertedTo": "Omgezet naar {fmt}",
+        "downscaledMany": "Sommige grote afbeeldingen zijn verkleind om binnen de canvaslimiet van 16,7 MP van de browser te passen.",
+        "errRead": "Deze afbeelding kon niet worden gelezen.",
+        "errProcess": "Deze afbeelding kon niet worden verwerkt.",
+        "errGeneric": "Er ging iets mis.",
+        "metaRemoved": "EXIF- en GPS-gegevens verwijderd"
+      },
+      "err": {
+        "svg": "Dit SVG-bestand kon niet worden gelezen.",
+        "decode": "Deze afbeelding kon niet worden gelezen — het bestand is mogelijk beschadigd of heeft een niet-ondersteund formaat.",
+        "encode": "De afbeelding kon niet worden gecodeerd — mogelijk is ze te groot voor deze browser.",
+        "unsupportedEncode": "Je browser kan geen {fmt}-afbeeldingen maken. Probeer een ander formaat of een andere browser (Chrome, Firefox).",
+        "scaled": "Grote afbeelding: verkleind van {ow}×{oh} naar {w}×{h} px — browsers (vooral Safari op de iPhone) kunnen niets boven 16,7 megapixel tekenen.",
+        "heicEmpty": "Dit HEIC-bestand bevat geen afbeelding.",
+        "heicDecode": "Dit HEIC-bestand kon niet worden gedecodeerd."
+      },
+      "compress": {
+        "quality": "Kwaliteit",
+        "target": "Doel",
+        "maxSide": "Max. zijde (px)",
+        "original": "origineel",
+        "missedOne": "Deze afbeelding kon zelfs op een minimaal formaat niet onder {limit} — het resultaat is het kleinste dat we konden maken.",
+        "missedMany": "{n} afbeeldingen konden zelfs op een minimaal formaat niet onder {limit} — het resultaat is het kleinste dat we konden maken.",
+        "savedTotal": "{n} afbeeldingen · in totaal {pct} bespaard",
+        "originalLabel": "Origineel",
+        "compressed": "Gecomprimeerd",
+        "saved": "Bespaard",
+        "fromSize": "(van {size}, −{pct}%)",
+        "presetsHeading": "Comprimeren tot een doelgrootte",
+        "errFailed": "Comprimeren mislukt. Probeer een andere afbeelding."
+      },
+      "convert": {
+        "notSupported": "{fmt} (niet ondersteund door deze browser)",
+        "transparencyLong": "{fmt} behoudt transparantie. Sommige apps (Telegram, fotogalerijen op je telefoon) tonen transparante delen als zwart — het bestand is in orde. Zet om naar JPG als je een effen witte achtergrond wilt.",
+        "transparencyShort": ".{ext} behoudt transparantie. Sommige apps tonen transparante delen als zwart — het bestand is in orde.",
+        "downscaledN": "{n} grote afbeelding(en) zijn verkleind om binnen de canvaslimiet van 16,7 MP van de browser te passen.",
+        "imagesTo": "{n} afbeeldingen → {fmt}",
+        "errConvert": "Deze afbeelding kon niet worden omgezet.",
+        "errConvertMany": "Deze bestanden konden niet worden omgezet."
+      },
+      "resize": {
+        "original": "origineel {w}×{h}",
+        "target": "doel {dims} px",
+        "w": "B",
+        "h": "H",
+        "lockRatio": "verhouding vergrendelen",
+        "scale": "Schaal",
+        "resize": "Formaat wijzigen",
+        "presetsHeading": "Naar een vast formaat",
+        "errMinSize": "Vul een breedte en hoogte van minstens 1 px in.",
+        "overLimit": "{w}×{h} is groter dan de limiet van 16,7 megapixel die browsers kunnen tekenen — in plaats daarvan gewijzigd naar {fw}×{fh}.",
+        "errResize": "Het formaat van deze afbeelding kon niet worden gewijzigd."
+      },
+      "crop": {
+        "free": "Vrij",
+        "selection": "selectie {w}×{h} px",
+        "crop": "Bijsnijden",
+        "errCrop": "Deze afbeelding kon niet worden bijgesneden."
+      },
+      "rotate": {
+        "left": "Links",
+        "right": "Rechts",
+        "flipH": "Spiegelen H",
+        "flipV": "Spiegelen V"
+      },
+      "pixelate": {
+        "pixelate": "Pixelen",
+        "blur": "Vervagen",
+        "strength": "Sterkte",
+        "apply": "Toepassen"
+      },
+      "watermark": {
+        "changeImages": "Andere afbeeldingen",
+        "rendering": "Bezig met maken…",
+        "text": "Tekst",
+        "placeholder": "Jouw watermerk",
+        "size": "Grootte",
+        "opacity": "Dekking",
+        "color": "Kleur",
+        "position": "Positie",
+        "pos": {
+          "topLeft": "linksboven",
+          "topCenter": "midden boven",
+          "topRight": "rechtsboven",
+          "centerLeft": "midden links",
+          "center": "midden",
+          "centerRight": "midden rechts",
+          "bottomLeft": "linksonder",
+          "bottomCenter": "midden onder",
+          "bottomRight": "rechtsonder"
+        },
+        "tile": "Herhalen over de afbeelding",
+        "preview": "Voorbeeld",
+        "previewOf": "Voorbeeld · 1 van {n} (instellingen gelden voor alle)",
+        "applyZip": "Toepassen op {n} & .zip downloaden"
+      },
+      "grid": {
+        "slicing": "Opdelen…",
+        "rows": "Rijen",
+        "columns": "Kolommen",
+        "cropFit": "Bijsnijden om te passen",
+        "split": "Opdelen",
+        "ready": "{n} tegels klaar — plaats ze van de laatste naar de eerste zodat het raster klopt.",
+        "errTooSmall": "De afbeelding is te klein voor zoveel tegels.",
+        "errSplit": "Deze afbeelding kon niet worden opgedeeld."
+      },
+      "favicon": {
+        "hint": "Vierkante logo's werken het best (transparante PNG is ideaal)",
+        "appleBg": "Achtergrond van Apple touch-icoon",
+        "includes": "Bevat 6 PNG-formaten, site.webmanifest en een HTML-fragment.",
+        "errGenerate": "Favicons konden niet worden gemaakt."
+      },
+      "color": {
+        "recent": "Recent"
+      },
+      "base64": {
+        "encoding": "Coderen…",
+        "errRead": "Dit bestand kon niet worden gelezen."
+      },
+      "heic": {
+        "photosTo": "{n} foto's → {fmt}",
+        "errConvert": "Omzetten mislukt — zijn dit echte HEIC-bestanden?"
+      },
+      "meta": {
+        "reading": "Lezen…",
+        "hint": "JPG of PNG — toont en verwijdert GPS, EXIF en cameragegevens",
+        "dimensions": "Afmetingen",
+        "camera": "Camera",
+        "lens": "Lens",
+        "dateTaken": "Opnamedatum",
+        "exposure": "Belichting",
+        "software": "Software",
+        "orientation": "Oriëntatie",
+        "author": "Maker / Copyright",
+        "gps": "GPS-locatie",
+        "viewMap": "Bekijk op kaart",
+        "noExif": "Geen leesbare EXIF-metadata gevonden — deze afbeelding bevat geen camera-, datum- of GPS-gegevens.",
+        "stripHint": "Wil je dit weghalen voor je deelt? Gebruik {link}.",
+        "removeLink": "Metadata verwijderen",
+        "found": "{n} metadatatags gevonden — dit zijn de gevoelige gegevens die erin zaten:",
+        "foundPlain": "{n} metadatatags gevonden (zonder GPS- of cameragegevens) — allemaal verwijderd.",
+        "removed": "verwijderd",
+        "alreadyClean": "Geen leesbare EXIF/GPS-metadata gevonden — deze afbeelding was al schoon. Ze is voor de zekerheid toch opnieuw gecodeerd.",
+        "verified": "Gecontroleerd: de gedownloade afbeelding bevat {n} leesbare metadatatags."
+      }
+    },
+    "site": {
+      "nav": {
+        "about": "Over cutbg",
+        "privacy": "Privacy",
+        "contact": "Contact",
+        "freeAltTo": "Gratis alternatief voor",
+        "donate": "Doneren"
+      },
+      "language": "Taal",
+      "theme": {
+        "toLight": "Naar lichte modus",
+        "toDark": "Naar donkere modus"
+      },
+      "dropzone": {
+        "cta": "Kies een afbeelding",
+        "busy": "Bezig…",
+        "change": "Kies een andere"
+      },
+      "browseAll": "Bekijk alle tools",
+      "soon": {
+        "badge": "binnenkort",
+        "metaTitle": "{title} — Gratis & privé",
+        "title": "Deze tool komt binnenkort.",
+        "body": "Hij draait net als de rest volledig in je browser — geen upload, geen account."
+      },
+      "error": {
+        "metaTitle": "Pagina niet gevonden — cutbg",
+        "title": "Deze pagina bestaat niet",
+        "body": "De tool of pagina die je zoekt, is er niet.",
+        "back": "Terug naar alle tools"
+      },
+      "about": {
+        "metaTitle": "Over cutbg — Gratis, privé beeldtools in je browser",
+        "metaDesc": "cutbg is een gratis set beeldtools die volledig in je browser werken — geen upload, geen account, geen watermerk. Lees wat het is en waarom het bestaat.",
+        "h1": "Over cutbg",
+        "intro": "{name} is een gratis verzameling beeldtools — achtergronden verwijderen, comprimeren, converteren, formaat wijzigen, bijsnijden, metadata verwijderen en meer — die {inBrowser} werken. Je afbeeldingen worden nooit naar een server geüpload.",
+        "inBrowser": "volledig in je browser",
+        "whyTitle": "Waarom het bestaat",
+        "whyBody": "De meeste online beeldtools uploaden je foto's naar hun servers om ze te verwerken. Je persoonlijke foto's, screenshots en documenten reizen dus naar de computer van iemand anders. cutbg is gemaakt om het tegenovergestelde te doen: elke tool draait op je eigen apparaat met moderne browser-API's, zodat je bestanden het nooit verlaten. Het is sneller, er zijn geen uploadwachtrijen en je levert niets in op privacy.",
+        "freeTitle": "Waarom het gratis is",
+        "freeBody": "Omdat de verwerking op je apparaat gebeurt, is er geen serverrekening te betalen. Daarom kan cutbg echt gratis blijven — geen watermerk, geen account, geen betaalmuur. De site wordt ondersteund door onopvallende advertenties.",
+        "whoTitle": "Wie het maakt",
+        "whoBody": "cutbg wordt gebouwd en onderhouden door een onafhankelijke ontwikkelaar. Het is een klein, gericht project — als er een tool ontbreekt of iets kapot is, bereik je me het snelst via de {link}.",
+        "contactLink": "contactpagina",
+        "ready": "Klaar om het te proberen?"
+      },
+      "privacy": {
+        "metaTitle": "Privacybeleid — cutbg",
+        "metaDesc": "Hoe cutbg met je gegevens omgaat: afbeeldingen worden in je browser verwerkt en nooit geüpload. Details over cookies en analytics.",
+        "h1": "Privacybeleid",
+        "intro": "Je privacy is het hele punt van cutbg. Deze pagina legt in gewone taal uit wat er met je gegevens gebeurt.",
+        "uploadTitle": "Je afbeeldingen worden nooit geüpload",
+        "uploadBody": "Elke tool op cutbg draait volledig in je webbrowser. Als je een afbeelding opent, bewerkt of converteert, wordt dat bestand op je eigen apparaat verwerkt en {never}. Wij zien je afbeeldingen nooit. Je kunt dit zelf controleren in het tabblad Netwerk van je browser, of door de tools te gebruiken met je verbinding uitgeschakeld nadat de pagina is geladen.",
+        "never": "nooit naar een server verzonden, geüpload of daar opgeslagen",
+        "accountsTitle": "We vragen geen account",
+        "accountsBody": "Voor het gebruik van cutbg zijn geen registratie, geen login en geen persoonlijke gegevens nodig. We verzamelen geen namen, e-mailadressen of accountgegevens.",
+        "analyticsTitle": "Analytics",
+        "analyticsBody": "We gebruiken Umami, een analysetool zonder cookies die we zelf draaien op een server in Duitsland, om te begrijpen welke tools worden gebruikt en hoe de site presteert. Het telt paginaweergaven en anonieme interacties (bijvoorbeeld welke tool is gebruikt), samen met de verwijzende site, browser, apparaattype en land. Het slaat geen IP-adressen op, plaatst geen cookies en de gegevens worden met niemand gedeeld. We gebruiken geen Google Analytics of andere analysediensten van derden. Umami ontvangt nooit je afbeeldingen of de inhoud van je bestanden.",
+        "cookiesTitle": "Cookies",
+        "cookiesBody": "cutbg plaatst geen cookies. Een paar voorkeuren, zoals licht/donker thema en je laatst gekozen taal, worden opgeslagen in de lokale opslag van je browser op je apparaat en nooit naar ons gestuurd. Je kunt ze altijd verwijderen door de sitegegevens in je browser te wissen.",
+        "adsTitle": "Advertenties",
+        "adsBody": "cutbg toont op dit moment geen advertenties. Als we later advertenties toevoegen om de gratis tools te ondersteunen, passen we eerst deze pagina aan, en advertentiecookies worden alleen met jouw toestemming geplaatst.",
+        "contactTitle": "Contact",
+        "contactBody": "Vragen over privacy? Neem contact op via de {link}. Dit beleid kan af en toe worden bijgewerkt; de nieuwste versie staat altijd hier.",
+        "contactLink": "contactpagina"
+      },
+      "contact": {
+        "metaTitle": "Contact — cutbg",
+        "metaDesc": "Neem contact op met cutbg — feedback, bugmeldingen, toolverzoeken of privacyvragen.",
+        "h1": "Contact",
+        "intro": "Heb je feedback, een bug gevonden of wil je een nieuwe tool? Ik hoor het echt graag — cutbg is een klein onafhankelijk project en elk bericht helpt het vorm te geven.",
+        "emailTitle": "E-mail",
+        "emailBody": "Mail naar {email} voor feedback, bugmeldingen, toolverzoeken of privacyvragen. Ik lees alles.",
+        "includeTitle": "Wat je kunt vermelden",
+        "includeBug": "Bij een bug: welke tool, je browser, en wat er gebeurde versus wat je verwachtte.",
+        "includeRequest": "Bij een verzoek: welke tool of functie je wilt en waarvoor je die zou gebruiken.",
+        "rather": "Liever meteen aan de slag?"
+      },
+      "alt": {
+        "metaTitle": "Gratis {competitor}-alternatief — Privé & onbeperkt",
+        "metaDesc": "Op zoek naar een gratis alternatief voor {competitor}? cutbg doet het in je browser — geen upload, geen account, geen limieten. Bekijk de eerlijke vergelijking naast elkaar.",
+        "eyebrow": "Gratis alternatief",
+        "h1": "Een gratis, privé alternatief voor {competitor}",
+        "tryFree": "Probeer {tool} gratis",
+        "vs": "cutbg vs {competitor}",
+        "whyTitle": "Waarom cutbg",
+        "theyWinTitle": "Waar {competitor} nog beter is",
+        "ready": "Klaar om de gratis, privé optie te proberen?",
+        "open": "Open {tool}",
+        "faq": "Veelgestelde vragen"
+      },
+      "alts": {
+        "remove-bg": {
+          "toolLabel": "Achtergrond verwijderen",
+          "intro": "remove.bg maakte achtergrond verwijderen met één klik populair, maar de gratis uitvoer op de website is beperkt tot 0,25 megapixel (ongeveer 625 × 400), en de losse site en de self-service-API stoppen op 1 december 2026, nu de dienst opgaat in Canva. cutbg doet een AI-uitsnede volledig in je browser: tot 16 megapixel, gratis, zonder upload, zonder account en zonder credits.",
+          "introClosed": "remove.bg maakte achtergrond verwijderen met één klik populair, maar de gratis uitvoer op de website was beperkt tot 0,25 megapixel (ongeveer 625 × 400), en de losse site en de self-service-API zijn op 1 december 2026 gestopt, toen de dienst opging in Canva. cutbg doet een AI-uitsnede volledig in je browser: tot 16 megapixel, gratis, zonder upload, zonder account en zonder credits.",
+          "rows": [
+            {
+              "label": "Prijs",
+              "cutbg": "Gratis, onbeperkt",
+              "them": "Gratis tot 0,25 MP, daarboven betaalde credits"
+            },
+            {
+              "label": "Uitvoerresolutie",
+              "cutbg": "Tot 16 MP, gratis",
+              "them": "0,25 MP gratis, tot 50 MP betaald"
+            },
+            {
+              "label": "Bestanden naar een server geüpload",
+              "cutbg": "Nee — draait in je browser",
+              "them": "Ja"
+            },
+            {
+              "label": "Account vereist",
+              "cutbg": "Nee",
+              "them": "Voor credits, API en apps"
+            },
+            {
+              "label": "Eigen achtergrond instellen",
+              "cutbg": "Ja",
+              "them": "Ja"
+            },
+            {
+              "label": "API voor ontwikkelaars",
+              "cutbg": "Nee",
+              "them": "Tot 1 december 2026, daarna via Leonardo.Ai"
+            }
+          ],
+          "whyUs": [
+            "Uitsnedes tot 16 megapixel gratis, zonder creditsysteem",
+            "Je foto verlaat nooit je apparaat — het model draait lokaal",
+            "Geen account, geen watermerk, geen daglimiet",
+            "Kies direct daarna een transparante, witte, zwarte of eigen achtergrond"
+          ],
+          "theyWin": "Betaald remove.bg gaat tot 50 megapixel (cutbg verkleint alles boven 16 MP) en heeft bulkverwerking en een API. Vanaf 1 december 2026 leven die voort in Canva (bulk verwijderen) en Leonardo.Ai (API) — voor geautomatiseerde serververwerking op grote schaal zijn die de betere keuze.",
+          "faq": [
+            {
+              "q": "Is cutbg echt gratis voor afbeeldingen in hoge resolutie?",
+              "a": "Ja. Er zijn geen credits: de uitsnede komt terug op het volledige formaat van je afbeelding, tot 16 megapixel en 4096 px aan de lange zijde; grotere foto's worden gratis tot dat formaat verkleind. De gratis uitvoer van remove.bg is 0,25 MP."
+            },
+            {
+              "q": "Uploadt cutbg mijn foto zoals remove.bg doet?",
+              "a": "Nee. Het model voor achtergrondverwijdering draait volledig in je browser, dus de afbeelding verlaat nooit je apparaat."
+            }
+          ]
+        },
+        "tinypng": {
+          "toolLabel": "Afbeelding comprimeren",
+          "intro": "TinyPNG is de standaardkeuze om PNG- en JPG-bestanden te verkleinen, maar het uploadt je afbeeldingen naar zijn servers en de gratis webtool beperkt je tot 20 afbeeldingen van elk 5 MB. cutbg comprimeert in je browser zonder upload en zonder aantalslimiet, en laat je mikken op een exacte bestandsgrootte zoals 100 KB.",
+          "rows": [
+            {
+              "label": "Prijs",
+              "cutbg": "Gratis, onbeperkt",
+              "them": "Gratis tot 20 bestanden / 5 MB per stuk"
+            },
+            {
+              "label": "Bestanden naar een server geüpload",
+              "cutbg": "Nee — draait in je browser",
+              "them": "Ja, tot 48 uur bewaard"
+            },
+            {
+              "label": "Comprimeren tot een exacte grootte",
+              "cutbg": "Ja",
+              "them": "Nee"
+            },
+            {
+              "label": "Batchcompressie",
+              "cutbg": "Ja",
+              "them": "20 afbeeldingen tegelijk in de gratis webtool"
+            },
+            {
+              "label": "Account vereist",
+              "cutbg": "Nee",
+              "them": "Voor API / hogere limieten"
+            },
+            {
+              "label": "API & CMS-plug-ins",
+              "cutbg": "Nee",
+              "them": "Ja"
+            }
+          ],
+          "whyUs": [
+            "Geen limiet van 20 afbeeldingen of 5 MB — comprimeer er zoveel als je wilt",
+            "Mik op een exacte grootte (10 KB … 5 MB) om binnen elke uploadlimiet te blijven",
+            "Afbeeldingen worden lokaal gecomprimeerd en nooit geüpload",
+            "Gratis, geen account, geen watermerk"
+          ],
+          "theyWin": "TinyPNG maakt van PNG's 8-bits paletafbeeldingen (256 kleuren), een sterkere compressie voor logo's en vlakke graphics dan de PNG-modus van cutbg, die bij de standaardinstelling duizenden kleuren behoudt; het levert ook AVIF en JPEG XL. De API (500 gratis compressies per maand) en de officiële WordPress-plug-in passen beter bij geautomatiseerde buildstappen en websites dan een browsertool.",
+          "faq": [
+            {
+              "q": "Kan cutbg comprimeren tot een bepaald aantal KB, zoals TinyPNG?",
+              "a": "Ja — cutbg heeft speciale pagina's om te comprimeren tot 100 KB, 200 KB, 1 MB en meer, wat de gratis tool van TinyPNG niet biedt."
+            },
+            {
+              "q": "Zijn er uploadlimieten zoals de 20 bestanden van TinyPNG?",
+              "a": "Nee. Omdat de compressie in je browser gebeurt, is er geen limiet op aantal of grootte van bestanden per batch."
+            }
+          ]
+        },
+        "ilovepdf": {
+          "toolLabel": "de PDF-tools",
+          "intro": "iLovePDF is een complete PDF-suite, maar elke taak uploadt je document naar zijn servers, en het gratis abonnement begrenst elke taak (bijvoorbeeld 25 bestanden per samenvoeging) en houdt OCR voor Premium. Voor de gangbare klussen — PDF's samenvoegen, splitsen, comprimeren, ondertekenen en naar afbeeldingen converteren — werkt cutbg volledig in je browser, zodat gevoelige documenten nooit je apparaat verlaten.",
+          "rows": [
+            {
+              "label": "Prijs",
+              "cutbg": "Gratis, onbeperkt",
+              "them": "Gratis met limieten, Premium vanaf $ 4/maand"
+            },
+            {
+              "label": "Bestanden naar een server geüpload",
+              "cutbg": "Nee — draait in je browser",
+              "them": "Ja, binnen 2 uur verwijderd"
+            },
+            {
+              "label": "Samenvoegen / splitsen / PDF↔afbeelding",
+              "cutbg": "Ja",
+              "them": "Ja"
+            },
+            {
+              "label": "Account vereist",
+              "cutbg": "Nee",
+              "them": "Nee voor gratis tools; limieten hangen af van het account"
+            },
+            {
+              "label": "Limieten gratis abonnement",
+              "cutbg": "Geen (het geheugen van je apparaat)",
+              "them": "Per taak, bijv. 25 bestanden / 100 MB per samenvoeging"
+            },
+            {
+              "label": "OCR & PDF naar Word",
+              "cutbg": "Niet beschikbaar",
+              "them": "Ja (OCR is Premium)"
+            }
+          ],
+          "whyUs": [
+            "PDF's samenvoegen, splitsen en converteren zonder ze te uploaden — echte privacy voor contracten, identiteitsbewijzen en afschriften",
+            "Geen dagelijkse taaklimiet en geen account",
+            "Gratis, zonder watermerk op het resultaat",
+            "Zodra de pagina geladen is, heeft het werk geen verbinding nodig — probeer het in vliegtuigmodus"
+          ],
+          "theyWin": "iLovePDF is een veel bredere suite — PDF naar Word/Excel/PowerPoint, OCR, onleesbaar maken, PDF/A, e-handtekeningen via iLoveSign en desktop- en mobiele apps. Heb je een bewerkbaar Word-bestand uit een PDF nodig of doorzoekbare tekst uit een scan, dan doet het wat cutbg niet kan.",
+          "faq": [
+            {
+              "q": "Is cutbg een privé alternatief voor iLovePDF?",
+              "a": "Ja — de PDF-taken die het ondersteunt draaien volledig in je browser, dus je documenten worden nooit geüpload, anders dan bij iLovePDF."
+            },
+            {
+              "q": "Welke PDF-tools heeft cutbg?",
+              "a": "PDF's samenvoegen, splitsen, comprimeren, draaien en ondertekenen, pagina's verwijderen, paginanummers toevoegen, PDF naar JPG/PNG, en JPG of andere afbeeldingen naar PDF — allemaal gratis en aan de clientzijde."
+            }
+          ]
+        },
+        "smallpdf": {
+          "toolLabel": "de PDF-tools",
+          "intro": "Smallpdf ziet er verzorgd uit, maar het gratis abonnement legt op de meeste tools een dagelijkse downloadlimiet op en elk bestand gaat naar zijn servers. cutbg regelt de dagelijkse PDF-klussen — splitsen, samenvoegen, comprimeren, ondertekenen en PDF naar afbeelding — in je browser, zonder daglimiet en zonder iets te uploaden.",
+          "rows": [
+            {
+              "label": "Prijs",
+              "cutbg": "Gratis, onbeperkt",
+              "them": "Gratis met daglimieten, betaald Pro"
+            },
+            {
+              "label": "Bestanden naar een server geüpload",
+              "cutbg": "Nee — draait in je browser",
+              "them": "Ja, na 1 uur verwijderd"
+            },
+            {
+              "label": "Dagelijkse taaklimiet",
+              "cutbg": "Geen",
+              "them": "Dagelijkse downloadlimiet gratis"
+            },
+            {
+              "label": "Account vereist",
+              "cutbg": "Nee",
+              "them": "Voor de Pro-proefperiode en opslag"
+            },
+            {
+              "label": "Splitsen / samenvoegen / PDF↔afbeelding",
+              "cutbg": "Ja",
+              "them": "Ja"
+            },
+            {
+              "label": "OCR, compressie, e-handtekening",
+              "cutbg": "Compressie en getekende handtekening; geen OCR",
+              "them": "Ja (sterke compressie is Pro)"
+            }
+          ],
+          "whyUs": [
+            "Geen dagelijkse downloadmuur — gebruik het zoveel je wilt",
+            "Documenten worden lokaal verwerkt en nooit geüpload",
+            "Gratis, geen account, geen watermerk",
+            "Snel — geen heen-en-weer van uploaden en downloaden naar een server"
+          ],
+          "theyWin": "Smallpdf heeft OCR, tekst bewerken in een PDF, Office-conversies, sterke compressie, handtekeningverzoeken via Sign.com en cloudopslag. Voor die functies en zware documentconversie is het betaalde abonnement completer.",
+          "faq": [
+            {
+              "q": "Heeft cutbg de daglimiet van Smallpdf?",
+              "a": "Nee. Omdat alles in je browser draait, is er geen limiet op het aantal taken per dag."
+            },
+            {
+              "q": "Wordt mijn PDF geüpload zoals bij Smallpdf?",
+              "a": "Nee — de PDF wordt op je apparaat verwerkt en nooit naar een server gestuurd."
+            }
+          ]
+        },
+        "iloveimg": {
+          "toolLabel": "de beeldtools",
+          "intro": "iLoveIMG bundelt formaat wijzigen, comprimeren, bijsnijden en converteren, maar uploadt je afbeeldingen en begrenst het gratis abonnement (30 afbeeldingen per batch, 6 MB per foto voor achtergrond verwijderen). cutbg biedt dezelfde dagelijkse beeldtools — plus metadata verwijderen, een EXIF-viewer en PDF-tools — volledig in je browser, zonder upload en zonder account.",
+          "rows": [
+            {
+              "label": "Prijs",
+              "cutbg": "Gratis, onbeperkt",
+              "them": "Gratis met limieten, Premium vanaf $ 4/maand"
+            },
+            {
+              "label": "Bestanden naar een server geüpload",
+              "cutbg": "Nee — draait in je browser",
+              "them": "Ja, binnen 2 uur verwijderd"
+            },
+            {
+              "label": "Formaat wijzigen / comprimeren / bijsnijden / converteren",
+              "cutbg": "Ja",
+              "them": "Ja"
+            },
+            {
+              "label": "Achtergrond verwijderen",
+              "cutbg": "Ja, geen limiet op bestandsgrootte",
+              "them": "Ja, 6 MB per bestand"
+            },
+            {
+              "label": "Account vereist",
+              "cutbg": "Nee",
+              "them": "Nee voor gratis tools; limieten hangen af van het account"
+            },
+            {
+              "label": "Aantal tools",
+              "cutbg": "27 (afbeelding + PDF)",
+              "them": "13 beeldtools"
+            }
+          ],
+          "whyUs": [
+            "Dezelfde basistools plus achtergrond verwijderen, metadata verwijderen en PDF-tools",
+            "Er wordt niets geüpload — elke tool draait op je apparaat",
+            "Gratis, geen account, geen watermerk, geen daglimiet",
+            "27 beeld- en PDF-tools op één plek, allemaal aan de clientzijde"
+          ],
+          "theyWin": "iLoveIMG heeft tools die cutbg mist: een AI-upscaler, een foto-editor, een memegenerator en HTML naar afbeelding. Het importeert uit Google Drive en Dropbox, en Premium verhoogt batches van 30 naar 120 afbeeldingen per taak.",
+          "faq": [
+            {
+              "q": "Is cutbg een gratis alternatief voor iLoveIMG?",
+              "a": "Ja — het biedt formaat wijzigen, comprimeren, bijsnijden, converteren en meer, gratis en zonder je afbeeldingen te uploaden."
+            },
+            {
+              "q": "Kan cutbg achtergronden verwijderen zoals iLoveIMG?",
+              "a": "Ja, gratis — de uitsnede gebeurt in je browser, zonder limiet van 6 MB per bestand. Foto's boven 16 megapixel worden eerst tot dat formaat verkleind."
+            }
+          ]
+        }
+      },
+      "donate": {
+        "metaTitle": "Doneren — cutbg",
+        "metaDesc": "Steun cutbg met crypto: USDT, Bitcoin, Ethereum of Litecoin. De tools blijven gratis, zonder account.",
+        "h1": "Steun cutbg",
+        "intro": "Heeft cutbg je tijd bespaard, dan kun je het steunen met crypto: scan een code met je wallet of kopieer het adres. Bedankt — de tools blijven hoe dan ook gratis.",
+        "network": "Stuur alleen de munt en het netwerk die op de kaart staan. Munten die via een ander netwerk worden gestuurd, kunnen verloren gaan.",
+        "qrAlt": "QR-code van het {name}-adres"
+      }
+    },
+    "qr": {
+      "typeLabel": "Soort QR-code",
+      "types": {
+        "url": "Link",
+        "text": "Tekst",
+        "wifi": "Wifi",
+        "vcard": "Contact",
+        "email": "E-mail",
+        "sms": "Sms"
+      },
+      "url": "Websiteadres",
+      "text": "Tekst",
+      "textPh": "Elke tekst: een notitie, een serienummer, een kort bericht",
+      "ssid": "Netwerknaam (SSID)",
+      "password": "Wachtwoord",
+      "security": "Beveiliging",
+      "secNone": "Geen (open netwerk)",
+      "hidden": "Verborgen netwerk",
+      "firstName": "Voornaam",
+      "lastName": "Achternaam",
+      "phone": "Telefoon",
+      "email": "E-mail",
+      "company": "Bedrijf",
+      "jobTitle": "Functie",
+      "website": "Website",
+      "address": "Adres",
+      "to": "Naar (e-mailadres)",
+      "subject": "Onderwerp",
+      "body": "Bericht",
+      "message": "Bericht",
+      "empty": "Vul de velden in — de code verschijnt hier",
+      "previewAlt": "Preview van de QR-code",
+      "tooLong": "Te veel gegevens voor één QR-code. Maak de tekst korter of verlaag de foutcorrectie.",
+      "warnInverted": "De code is lichter dan de achtergrond — veel scanners kunnen dat niet lezen. Gebruik een donkere code op een lichte achtergrond.",
+      "warnLow": "Weinig contrast tussen de code en de achtergrond — hij scant misschien niet, vooral in druk.",
+      "static": "Statische code: werkt zolang de inhoud werkt",
+      "style": "Stijl",
+      "fg": "Kleur van de code",
+      "bg": "Achtergrond",
+      "margin": "Marge",
+      "ecc": "Foutcorrectie",
+      "eccLogo": "op H gezet vanwege het logo",
+      "logo": "Logo",
+      "logoAdd": "Logo toevoegen",
+      "logoChange": "Ander logo",
+      "logoRemove": "Verwijderen",
+      "logoError": "Deze afbeelding kon niet worden gelezen."
+    },
+    "search": {
+      "label": "Tools zoeken",
+      "placeholder": "Zoek een tool…",
+      "open": "Tools zoeken",
+      "close": "Zoeken sluiten",
+      "noResults": "Geen tools gevonden voor ‘{q}’.",
+      "count": "Gevonden tools: {n}",
+      "kw": {
+        "remove-background": "achtergrond, achtergrond weg, wegknippen, uitknippen, vrijstaand, transparant, doorzichtig, achtergrond wissen",
+        "compress-image": "comprimeren, verkleinen, kleiner maken, bestandsgrootte, optimaliseren, inpakken, minder kb, foto verkleinen",
+        "heic-to-jpg": "heic omzetten, iphone foto, omzetten, converteren, heic openen, apple foto",
+        "convert-image": "omzetten, converteren, bestandstype, formaat wijzigen, extensie, png naar jpg, jpg naar png",
+        "resize-image": "formaat, afmetingen, vergroten, verkleinen, pixels, breedte, hoogte, schalen, pasfoto",
+        "remove-metadata": "metagegevens, exif wissen, locatie verwijderen, gps verwijderen, privacy, opschonen, gegevens wissen",
+        "favicon-generator": "websitepictogram, pictogram, icoon, site-icoon, tabblad icoon, ico maken",
+        "image-to-pdf": "foto naar pdf, plaatje naar pdf, afbeeldingen bundelen, pdf maken, document maken, omzetten",
+        "crop-image": "bijsnijden, uitsnijden, inkorten, afsnijden, vierkant, beeldverhouding, randen weg",
+        "rotate-image": "draaien, roteren, spiegelen, omdraaien, kantelen, ondersteboven, liggend, staand",
+        "color-picker": "kleur, kleurcode, kleurkiezer, pipet, kleur bepalen, hex-code, kleurenpalet",
+        "image-to-base64": "coderen, omzetten, data-uri, codering, inline afbeelding, html-code",
+        "circle-crop": "rond, cirkel, ronde foto, profielfoto, avatar maken, rond bijsnijden",
+        "pixelate-image": "vervagen, pixelen, wazig, onherkenbaar, censureren, gezicht verbergen, kenteken, mozaïek",
+        "watermark-image": "watermerk, tekst op foto, stempel, auteursrecht, beschermen, naam op foto",
+        "merge-pdf": "samenvoegen, combineren, pdf bundelen, aan elkaar plakken, pdf toevoegen, koppelen",
+        "split-pdf": "splitsen, opsplitsen, scheiden, pagina eruit halen, pagina’s opdelen, knippen",
+        "pdf-to-jpg": "pdf omzetten, pdf naar afbeelding, pdf naar foto, pagina als afbeelding, converteren",
+        "pdf-to-png": "pdf omzetten, pdf naar afbeelding, pdf naar plaatje, pagina als afbeelding, converteren",
+        "jpg-to-pdf": "foto naar pdf, jpeg naar pdf, plaatje naar pdf, pdf maken, omzetten, scan naar pdf",
+        "rotate-pdf": "pdf draaien, roteren, kantelen, pagina draaien, liggend, staand, omdraaien",
+        "sign-pdf": "ondertekenen, handtekening, tekenen, paraferen, digitaal ondertekenen, contract tekenen",
+        "compress-pdf": "pdf verkleinen, comprimeren, kleiner maken, bestandsgrootte, pdf te groot, optimaliseren",
+        "delete-pdf-pages": "pagina verwijderen, pagina’s wissen, pagina weghalen, pdf inkorten, pagina’s eruit",
+        "add-page-numbers": "paginanummers, nummeren, paginering, bladzijdenummers, nummering toevoegen",
+        "instagram-grid": "raster, puzzel, foto opdelen, insta, feed, tegels, 9 foto’s, profielraster",
+        "exif-viewer": "exif bekijken, metagegevens bekijken, fotogegevens, camera-info, opnamedatum, locatie foto",
+        "qr-code-generator": "qr-code, qr maken, streepjescode, wifi-code, visitekaartje, link delen, scancode"
+      }
+    }
+  },
+  "presetUse": {
+    "10kb": "voor gescande handtekeningen en mini-avatars",
+    "20kb": "voor handtekeningen en kleine iconen",
+    "100kb": "voor sollicitatie- en examenformulieren",
+    "250kb": "voor portalen en online advertenties",
+    "1mb": "voor formulieruploads en e-mailbijlagen",
+    "2mb": "voor documentportalen en aanvragen",
+    "5mb": "voor e-mailbijlagen zonder zichtbaar verlies"
+  },
+  "pwa": {
+    "install": "App installeren",
+    "iosTitle": "cutbg installeren",
+    "iosSteps": "Tik in Safari op Deel en daarna op ‘Zet op beginscherm’. cutbg opent dan als een app en eerder bezochte pagina’s werken ook offline.",
+    "gotIt": "Begrepen",
+    "share": {
+      "title": "Gedeeld met cutbg",
+      "received": "Ontvangen bestanden: {n}",
+      "none": "Geen gedeelde bestanden gevonden. Deel een foto of pdf vanuit je galerij met cutbg, of kies een tool.",
+      "images": "Afbeeldingstools",
+      "pdfs": "PDF-tools"
+    }
+  }
+}

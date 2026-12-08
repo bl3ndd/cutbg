@@ -1,0 +1,1662 @@
+{
+  "nav": {
+    "removeBg": "Quitar fondo",
+    "compress": "Comprimir",
+    "heic": "HEIC→JPG"
+  },
+  "categories": {
+    "background": "Fondo y privacidad",
+    "crop": "Recortar y redimensionar",
+    "convert": "Convertir y comprimir",
+    "pdf": "Herramientas PDF",
+    "utilities": "Utilidades"
+  },
+  "hero": {
+    "titleA": "Ajusta fotos y PDF",
+    "titleB": "a cualquier formulario",
+    "subtitle": "Comprime a un tamaño exacto, redimensiona para pasaporte o DNI, convierte HEIC del iPhone a JPG, une o firma un PDF. Todo funciona en tu dispositivo: no se sube nada.",
+    "cta": "Comprimir a un tamaño",
+    "ctaPassport": "Foto de pasaporte",
+    "ctaBg": "Quitar un fondo"
+  },
+  "trust": {
+    "noUpload": "Sin subir archivos",
+    "inBrowser": "En tu navegador",
+    "free": "Gratis para siempre",
+    "noWatermark": "Sin marca de agua",
+    "offline": "Compruébalo tú mismo: activa el modo avión y añade tu foto. Sigue funcionando."
+  },
+  "home": {
+    "popularTitle": "Tamaños populares",
+    "metaTitle": "cutbg — Herramientas de imagen gratis en el navegador (sin subir archivos)",
+    "metaDesc": "Herramientas de imagen gratuitas que funcionan por completo en tu navegador: quitar fondo, comprimir, convertir HEIC, redimensionar y más. Sin subir archivos, sin registro, privado.",
+    "whyTitle": "¿Por qué herramientas de imagen en el navegador?",
+    "whyBody": "La mayoría de las herramientas online suben tus fotos a un servidor para procesarlas. cutbg hace lo contrario: cada herramienta se ejecuta por completo en tu dispositivo usando APIs modernas del navegador, así que tus imágenes nunca salen de tu ordenador o teléfono. Eso significa privacidad real, sin colas por tamaño de archivo y resultados en segundos.",
+    "freeTitle": "Gratis, para siempre, sin trampas",
+    "freeBody": "No hay registro, ni marca de agua, ni muro de pago. Como el trabajo pesado ocurre en tu navegador, no hay factura de servidor que cubrir, así que las herramientas pueden ser realmente gratis. Guarda en marcadores las que uses y funcionan sin conexión una vez cargadas."
+  },
+  "related": "Herramientas relacionadas",
+  "faqHeading": "Preguntas frecuentes",
+  "footer": {
+    "allTools": "Todas las herramientas",
+    "tagline": "Herramientas de imagen gratis en el navegador. Tus archivos nunca salen de tu dispositivo: todo se ejecuta localmente."
+  },
+  "dropzone": {
+    "orDrag": "o arrastra y suelta",
+    "orPaste": "o pega ({key})"
+  },
+  "common": {
+    "loading": "Cargando herramienta…",
+    "changeImage": "Cambiar imagen",
+    "downloadZip": "Descargar todo en .zip"
+  },
+  "tools": {
+    "remove-background": {
+      "title": "Quitar fondo de imagen",
+      "desc": "Recorta el fondo de cualquier foto: gratis, ilimitado, directamente en tu navegador.",
+      "metaTitle": "Quitar fondo de imagen — Gratis y privado",
+      "metaDesc": "Quita el fondo de cualquier imagen gratis. Se ejecuta por completo en tu navegador: sin subir archivos, sin registro, sin marca de agua. Descarga un PNG transparente.",
+      "sub": "Gratis e ilimitado. Se ejecuta en tu navegador: tu foto nunca sale de tu dispositivo.",
+      "cta": "Elegir una imagen",
+      "busy": "Procesando…",
+      "download": "Descargar PNG",
+      "howH2": "Cómo quitar un fondo gratis",
+      "howP": "Sube una foto y cutbg detecta el sujeto y recorta el fondo automáticamente, sin tener que hacer clic por los bordes. El resultado es un PNG transparente que puedes poner sobre cualquier color o diseño.",
+      "privH2": "¿Es realmente privado?",
+      "privP": "Sí. Todo funciona como una red neuronal dentro de tu navegador. Tu imagen nunca se sube a un servidor, así que no hay compromiso de privacidad ni espera de subida.",
+      "loadingEngine": "Cargando el motor (solo la primera vez)…",
+      "removing": "Quitando el fondo…",
+      "hint": "JPG, PNG, WebP, HEIC y más · la primera vez se carga un motor de ~56 MB",
+      "original": "Original",
+      "result": "Fondo eliminado",
+      "bgLabel": "Fondo:",
+      "bgTransparent": "Transparente",
+      "bgWhite": "Blanco",
+      "bgBlack": "Negro",
+      "bgCustom": "Color personalizado",
+      "transparentNote": "El PNG es transparente. Algunas apps (Telegram, algunas galerías del móvil) muestran la transparencia en negro, pero el archivo sigue siendo transparente. Elige Blanco arriba si quieres un fondo sólido.",
+      "errGeneric": "Algo salió mal. Prueba con una imagen más pequeña.",
+      "errEngine": "No se pudo cargar el motor para quitar fondos. Revisa tu conexión e inténtalo de nuevo.",
+      "errDownload": "No se pudo descargar el modelo para quitar fondos (unos 56 MB). Revisa tu conexión, la VPN o el bloqueador de contenido e inténtalo de nuevo.",
+      "errFormat": "No se pudo leer este archivo como imagen. Prueba con un JPG, PNG o WebP.",
+      "errPdf": "Esto es un PDF, no una imagen. Primero convierte sus páginas a JPG y luego quita el fondo.",
+      "pdfToJpg": "Convertir PDF a JPG",
+      "retry": "Reintentar",
+      "samples": "¿No tienes una foto a mano? Prueba con una de estas:",
+      "sample_person": "Probar un ejemplo: retrato",
+      "sample_dog": "Probar un ejemplo: perro",
+      "sample_cat": "Probar un ejemplo: gato",
+      "stalled": "La descarga del modelo parece atascada: no llegan datos desde hace 15 segundos. Revisa tu conexión y vuelve a empezar."
+    },
+    "compress-image": {
+      "title": "Comprimir imagen",
+      "desc": "Reduce el tamaño de archivos JPG, PNG y WebP sin pérdida visible de calidad.",
+      "metaTitle": "Comprimir imagen — Gratis y privado",
+      "metaDesc": "Comprime imágenes JPG, PNG y WebP en tu navegador sin pérdida visible de calidad. Admite lotes, sin subir archivos, sin registro, gratis.",
+      "sub": "Reduce archivos JPG, PNG y WebP en tu navegador: una o un lote entero. Nada se sube.",
+      "cta": "Elegir imágenes",
+      "busy": "Comprimiendo…",
+      "download": "Descargar comprimida",
+      "howH2": "Cómo comprimir una imagen gratis",
+      "howP": "Elige una o varias fotos, mueve el control de calidad y cutbg las vuelve a codificar en archivos más pequeños al instante, con el tamaño antes/después en vivo. Suelta un lote entero y descárgalas todas en un zip.",
+      "privH2": "¿Se sube mi imagen?",
+      "privP": "No. La compresión se ejecuta por completo en tu navegador usando un web worker, así que los archivos nunca salen de tu dispositivo y no hay espera de subida."
+    },
+    "heic-to-jpg": {
+      "title": "Convertidor HEIC a JPG",
+      "desc": "Convierte fotos HEIC del iPhone a JPG o PNG — nada se sube a un servidor.",
+      "metaTitle": "Convertidor HEIC a JPG — Gratis y privado",
+      "metaDesc": "Convierte fotos HEIC del iPhone a JPG o PNG en tu navegador. Admite lotes, nada se sube, gratis.",
+      "sub": "Convierte fotos HEIC del iPhone en JPG o PNG: una o un lote entero. Se ejecuta en tu navegador, nada se sube.",
+      "cta": "Elegir archivos HEIC",
+      "busy": "Convirtiendo…",
+      "download": "Descargar .{ext}",
+      "howH2": "¿Por qué no se abre mi HEIC?",
+      "howP": "HEIC es el formato de foto predeterminado de Apple, pero muchas apps y Windows no lo admiten. Convertir a JPG hace que la foto funcione en todas partes. Suelta todo el carrete y recíbelas en un zip.",
+      "privH2": "¿Se suben mis fotos?",
+      "privP": "No: la decodificación y la conversión ocurren en tu navegador; los archivos nunca salen de tu dispositivo."
+    },
+    "convert-image": {
+      "title": "Convertidor de imágenes",
+      "desc": "Convierte entre PNG, JPG, WebP y más, todo en tu dispositivo.",
+      "metaTitle": "Convertidor de imágenes — PNG, JPG, WebP, AVIF",
+      "metaDesc": "Convierte imágenes entre PNG, JPG, WebP y AVIF en tu navegador. Admite lotes, nada se sube, gratis.",
+      "sub": "Convierte entre PNG, JPG, WebP y AVIF en tu navegador: una o un lote entero. Nada se sube.",
+      "cta": "Elegir imágenes",
+      "busy": "Convirtiendo…",
+      "download": "Descargar .{ext}",
+      "howH2": "Cómo convertir una imagen",
+      "howP": "Sube una o muchas imágenes, elige el formato de salida y cutbg las vuelve a codificar al instante. WebP y AVIF dan los archivos más pequeños, JPG es compatible en todas partes, PNG conserva la transparencia. Los lotes se descargan en un solo zip.",
+      "privH2": "¿Es privado?",
+      "privP": "Sí: la conversión ocurre en tu navegador, los archivos nunca salen de tu dispositivo."
+    },
+    "resize-image": {
+      "title": "Redimensionar imagen",
+      "desc": "Cambia el tamaño de las fotos a dimensiones exactas, rápido y gratis.",
+      "metaTitle": "Redimensionar imagen — Gratis y privado",
+      "metaDesc": "Cambia el tamaño de las imágenes a dimensiones exactas en tu navegador. Sin subir archivos, sin registro, gratis.",
+      "sub": "Redimensiona a píxeles exactos en tu navegador. Nada se sube.",
+      "cta": "Elegir una imagen",
+      "busy": "Redimensionando…",
+      "download": "Descargar redimensionada",
+      "howH2": "Cómo redimensionar una imagen",
+      "howP": "Sube una foto, escribe el ancho o el alto (deja activado \"bloquear proporción\" para no deformar), pulsa Redimensionar y descarga. Ideal para fotos de perfil, miniaturas y límites de subida.",
+      "privH2": "Privado por defecto",
+      "privP": "El redimensionado se ejecuta en tu navegador: la imagen nunca sale de tu dispositivo."
+    },
+    "remove-metadata": {
+      "title": "Eliminar metadatos de imagen",
+      "desc": "Borra los datos EXIF y de ubicación de tus fotos antes de compartirlas.",
+      "metaTitle": "Eliminar metadatos de imagen (EXIF / GPS) — Gratis",
+      "metaDesc": "Borra los datos EXIF, la ubicación GPS y otros metadatos de tus fotos antes de compartirlas. Mira exactamente qué había en el archivo. Se ejecuta en tu navegador, sin subir nada.",
+      "sub": "Mira exactamente qué datos EXIF, GPS y de cámara hay en tu foto, y elimínalos. Se ejecuta en tu navegador.",
+      "cta": "Elegir una imagen",
+      "busy": "Limpiando…",
+      "download": "Descargar imagen limpia",
+      "howH2": "¿Por qué eliminar los metadatos de una foto?",
+      "howP": "Las fotos de los teléfonos suelen incrustar coordenadas GPS, la hora exacta y detalles del dispositivo. Antes de publicar una imagen, eliminar estos metadatos protege tu ubicación y tu privacidad. Esta herramienta te muestra exactamente qué estaba oculto en el archivo antes de eliminarlo.",
+      "privH2": "¿El archivo sale de mi dispositivo?",
+      "privP": "No. La imagen se lee y se vuelve a codificar localmente en tu navegador; nada se sube, que es justo lo que debe hacer una herramienta de privacidad."
+    },
+    "favicon-generator": {
+      "title": "Generador de favicon",
+      "desc": "Convierte cualquier imagen en todos los tamaños de favicon más un manifiesto web.",
+      "metaTitle": "Generador de favicon — Todos los tamaños + Manifiesto",
+      "metaDesc": "Convierte cualquier imagen en todos los tamaños de favicon más un manifiesto web y etiquetas HTML. Se ejecuta en tu navegador, gratis.",
+      "sub": "Una imagen → todos los tamaños de favicon, un manifiesto web y el fragmento HTML. En tu navegador.",
+      "cta": "Elegir una imagen",
+      "busy": "Generando…",
+      "download": "Descargar favicons.zip",
+      "howH2": "Cómo crear un favicon",
+      "howP": "Sube tu logo y cutbg lo genera en todos los tamaños que necesitan navegadores y teléfonos —de 16 a 512px, más el icono de Apple touch— empaquetado en un zip con un manifiesto web listo y las etiquetas HTML exactas para pegar.",
+      "privH2": "Privado por defecto",
+      "privP": "Todo se genera localmente en tu navegador; tu imagen nunca se sube."
+    },
+    "cartoonize": {
+      "title": "Foto a caricatura",
+      "desc": "Convierte una foto en una imagen estilo caricatura, procesada en tu navegador.",
+      "metaTitle": "Foto a caricatura — Gratis y privado",
+      "metaDesc": "Convierte una foto en una imagen estilo caricatura en tu navegador. Gratis, sin subir archivos, sin registro.",
+      "sub": "Dale a una foto un aspecto plano estilo caricatura. Se ejecuta en tu navegador, nada se sube.",
+      "cta": "Elegir una foto",
+      "busy": "Caricaturizando…",
+      "download": "Descargar caricatura",
+      "howH2": "Cómo funciona el efecto caricatura",
+      "howP": "cutbg primero suaviza la foto con un filtro que preserva los bordes para que los colores se aplanen en regiones limpias, aumenta la saturación y luego traza los bordes reales con contornos oscuros suaves: el clásico aspecto de caricatura. Usa Colores para cuántos tonos conservar y Contorno para cuántas líneas dibujar.",
+      "privH2": "¿Se sube mi foto?",
+      "privP": "No: el efecto se ejecuta por completo en tu navegador en un canvas; el archivo nunca sale de tu dispositivo."
+    },
+    "image-to-pdf": {
+      "title": "Imagen a PDF",
+      "desc": "Combina imágenes JPG o PNG en un solo PDF — en tu navegador, sin subir nada.",
+      "metaTitle": "Imagen a PDF — Gratis y privado",
+      "metaDesc": "Combina imágenes JPG y PNG en un solo PDF directamente en tu navegador. Una página por imagen. Sin subir archivos, sin registro, privado.",
+      "sub": "Combina imágenes JPG y PNG en un solo PDF: una página por imagen. Se ejecuta en tu navegador, nada se sube.",
+      "cta": "Elegir imágenes",
+      "busy": "Creando PDF…",
+      "download": "Descargar PDF",
+      "howH2": "Cómo convertir imágenes en un PDF",
+      "howP": "Suelta una o muchas fotos o escaneos y cutbg coloca cada una en su propia página, luego las agrupa en un único PDF que puedes descargar: perfecto para recibos, documentos y portafolios.",
+      "privH2": "¿Se suben mis imágenes?",
+      "privP": "No: el PDF se ensambla por completo en tu navegador; las imágenes nunca salen de tu dispositivo."
+    },
+    "crop-image": {
+      "title": "Recortar imagen",
+      "desc": "Recorta a cualquier tamaño o proporción — arrastra para seleccionar, en tu navegador.",
+      "metaTitle": "Recortar imagen o cortar foto online — Gratis",
+      "metaDesc": "Recorta imágenes a cualquier tamaño o proporción directamente en tu navegador. Arrastra para seleccionar, elige un preajuste, descarga. Sin subir archivos, gratis.",
+      "sub": "Arrastra el recuadro para seleccionar, elige una proporción y recorta, directamente en tu navegador.",
+      "cta": "Elegir una imagen",
+      "busy": "Recortando…",
+      "download": "Descargar recortada",
+      "howH2": "Cómo recortar una imagen",
+      "howP": "Sube una foto, arrastra el recuadro verde para encuadrar la parte que quieras y elige una proporción como 1:1 para avatares o 16:9 para miniaturas. Pulsa Recortar y descarga: sin cuenta, sin marca de agua.",
+      "privH2": "Privado por defecto",
+      "privP": "El recorte se ejecuta en un canvas en tu navegador: la imagen nunca sale de tu dispositivo."
+    },
+    "rotate-image": {
+      "title": "Rotar y voltear imagen",
+      "desc": "Rota 90° o voltea una imagen horizontal o verticalmente — en tu navegador.",
+      "metaTitle": "Rotar y voltear imagen — Gratis y privado",
+      "metaDesc": "Rota una imagen 90°, 180° o 270° y voltéala horizontal o verticalmente en tu navegador. Sin subir archivos, sin registro, gratis.",
+      "sub": "Rota 90°, o voltea horizontal y verticalmente, al instante, en tu navegador.",
+      "cta": "Elegir una imagen",
+      "busy": "Procesando…",
+      "download": "Descargar",
+      "howH2": "Cómo rotar o voltear una imagen",
+      "howP": "Sube una foto y pulsa Izquierda o Derecha para rotar en pasos de 90°, o Voltear H / Voltear V para reflejarla. La vista previa se actualiza al instante y descargas el resultado: sin cuenta, sin marca de agua.",
+      "privH2": "Privado por defecto",
+      "privP": "Todo se ejecuta en un canvas en tu navegador: la imagen nunca sale de tu dispositivo."
+    },
+    "color-picker": {
+      "title": "Selector de color de imagen",
+      "desc": "Haz clic en cualquier píxel para obtener su color HEX y RGB — en tu navegador.",
+      "metaTitle": "Selector de color de imagen — Gratis y privado",
+      "metaDesc": "Elige colores de cualquier imagen y obtén los valores HEX y RGB. Haz clic en cualquier punto de la foto. Se ejecuta en tu navegador, sin subir nada.",
+      "sub": "Haz clic en cualquier punto de tu imagen para obtener su color HEX y RGB. Se ejecuta en tu navegador.",
+      "cta": "Elegir una imagen",
+      "busy": "Procesando…",
+      "download": "Descargar",
+      "howH2": "Cómo elegir un color de una imagen",
+      "howP": "Sube una foto o captura y haz clic en cualquier punto: cutbg lee ese píxel exacto y muestra el valor HEX y RGB, listo para copiar en tu herramienta de diseño o CSS. Cada color que eliges se guarda como muestra abajo.",
+      "privH2": "Privado por defecto",
+      "privP": "La imagen se lee en un canvas en tu navegador: nunca sale de tu dispositivo."
+    },
+    "image-to-base64": {
+      "title": "Imagen a Base64",
+      "desc": "Codifica cualquier imagen a un data URI en Base64 — listo para copiar y pegar, en tu navegador.",
+      "metaTitle": "Codificador de imagen a Base64 — Gratis y privado",
+      "metaDesc": "Convierte cualquier imagen a un data URI en Base64 online. Listo para pegar en CSS o HTML. Gratis, en tu navegador, sin subir nada.",
+      "sub": "Codifica una imagen a un data URI en Base64 — listo para pegar en CSS o HTML. Se ejecuta en tu navegador.",
+      "howH2": "Cómo convertir una imagen a Base64",
+      "howP": "Suelta una imagen y cutbg la codifica en un data URI en Base64 que puedes copiar directamente en tu background-image de CSS, en un img src o en un JSON — sin subir nada, todo en tu dispositivo.",
+      "privH2": "¿Se sube mi imagen?",
+      "privP": "No — la codificación ocurre en tu navegador; la imagen nunca sale de tu dispositivo."
+    },
+    "circle-crop": {
+      "title": "Recorte circular",
+      "desc": "Recorta una imagen en círculo con fondo transparente — para avatares y fotos de perfil.",
+      "metaTitle": "Recorte circular de imagen — Gratis y privado",
+      "metaDesc": "Recorta cualquier imagen en un círculo perfecto con fondo transparente. Ideal para avatares y fotos de perfil. Gratis, en tu navegador.",
+      "sub": "Recorta una imagen en círculo con fondo transparente — perfecto para avatares. En tu navegador.",
+      "howH2": "Cómo recortar una imagen en círculo",
+      "howP": "Suelta una foto y cutbg la recorta en un círculo centrado sobre fondo transparente, listo como PNG para fotos de perfil, avatares y logos — gratis, sin subir nada.",
+      "privH2": "¿Se sube mi foto?",
+      "privP": "No — el recorte se ejecuta en un canvas en tu navegador; la imagen nunca sale de tu dispositivo."
+    },
+    "pixelate-image": {
+      "title": "Desenfocar y pixelar imagen",
+      "desc": "Desenfoca o pixela parte de una foto — oculta caras, matrículas e información sensible.",
+      "metaTitle": "Desenfocar y pixelar imagen — Gratis y privado",
+      "metaDesc": "Desenfoca o pixela parte de cualquier foto para ocultar caras, matrículas o datos sensibles. Gratis, en tu navegador, sin subir nada.",
+      "sub": "Arrastra un recuadro sobre una cara, matrícula o detalle privado y desenfócalo o pixélalo — directamente en tu navegador.",
+      "howH2": "Cómo desenfocar o pixelar parte de una imagen",
+      "howP": "Sube una foto, arrastra un recuadro sobre la zona que quieras ocultar — una cara, una matrícula, una dirección — y elige desenfocar o pixelar. Descarga la imagen censurada; nada se sube.",
+      "privH2": "¿Se sube mi foto?",
+      "privP": "No — todo se ejecuta en un canvas en tu navegador; la imagen nunca sale de tu dispositivo."
+    },
+    "watermark-image": {
+      "title": "Añadir marca de agua",
+      "desc": "Estampa texto sobre tus fotos para protegerlas: posición, mosaico, color y opacidad.",
+      "metaTitle": "Añadir marca de agua a una foto — Gratis y privado",
+      "metaDesc": "Añade una marca de agua de texto a tus fotos gratis, directamente en tu navegador. Posición, mosaico, color y opacidad: admite lotes, sin subir archivos, sin registro.",
+      "sub": "Estampa una marca de agua de texto sobre tus fotos: elige la posición o repítela en mosaico por toda la imagen. En tu navegador.",
+      "howH2": "Cómo añadir una marca de agua a una foto",
+      "howP": "Suelta una o varias fotos, escribe el texto de tu marca de agua y ajusta su tamaño, color, opacidad y posición, o repítela en mosaico en diagonal por toda la imagen. Descarga una imagen o un lote entero en un zip: gratis, sin subir archivos.",
+      "privH2": "¿Se suben mis fotos?",
+      "privP": "No: la marca de agua se dibuja en un canvas en tu navegador; tus imágenes nunca salen de tu dispositivo."
+    },
+    "merge-pdf": {
+      "title": "Unir PDF",
+      "desc": "Combina varios archivos PDF en uno — en tu navegador, sin subir nada.",
+      "metaTitle": "Unir archivos PDF — Gratis y privado",
+      "metaDesc": "Combina varios PDF en un solo archivo gratis, directamente en tu navegador. Sin subir archivos, sin registro, sin marca de agua: tus archivos se quedan en tu dispositivo.",
+      "sub": "Combina varios PDF en un solo archivo, en el orden que elijas — directamente en tu navegador.",
+      "howH2": "Cómo unir archivos PDF",
+      "howP": "Suelta dos o más PDF y cutbg los une en un solo archivo en el orden listado, por completo en tu dispositivo. Descarga el PDF combinado: gratis, sin subir nada, sin registro.",
+      "privH2": "¿Se suben mis PDF?",
+      "privP": "No — la unión se ejecuta por completo en tu navegador con pdf-lib; tus archivos nunca salen de tu dispositivo."
+    },
+    "split-pdf": {
+      "title": "Dividir PDF",
+      "desc": "Divide un PDF en páginas sueltas o extrae un rango de páginas — directamente en tu navegador.",
+      "metaTitle": "Dividir PDF — Gratis y privado",
+      "metaDesc": "Divide un PDF en páginas separadas o extrae un rango de páginas gratis, directamente en tu navegador. Sin subir archivos, sin registro: tu archivo se queda en tu dispositivo.",
+      "sub": "Divide un PDF en páginas sueltas, o extrae solo las páginas que necesitas — en tu navegador.",
+      "howH2": "Cómo dividir un PDF",
+      "howP": "Suelta un PDF y luego guarda cada página como su propio archivo (que se te devuelve en un zip) o escribe un rango como 1-3,5 para extraer solo esas páginas en un nuevo PDF. Todo se ejecuta en tu dispositivo.",
+      "privH2": "¿Se suben mis PDF?",
+      "privP": "No — la división se ejecuta por completo en tu navegador; el archivo nunca sale de tu dispositivo."
+    },
+    "pdf-to-jpg": {
+      "title": "PDF a JPG",
+      "desc": "Convierte cada página del PDF en una imagen JPG o PNG, directamente en tu navegador, sin subir nada.",
+      "metaTitle": "PDF a JPG — Gratis y privado",
+      "metaDesc": "Convierte páginas de PDF a imágenes JPG o PNG gratis, directamente en tu navegador. Cada página se convierte en una imagen, en lote como un zip. Sin subir archivos, sin registro.",
+      "sub": "Convierte cada página de un PDF en una imagen JPG o PNG, en tu navegador, sin subir nada.",
+      "howH2": "Cómo convertir un PDF a JPG",
+      "howP": "Suelta un PDF y cutbg renderiza cada página como una imagen en tu dispositivo: elige JPG o PNG y un nivel de calidad. Descarga una imagen o todas las páginas juntas como un zip. Gratis, sin subir archivos, sin registro.",
+      "privH2": "¿Se suben mis PDF?",
+      "privP": "No: las páginas se renderizan en un lienzo de tu navegador con pdf.js; tu archivo nunca sale de tu dispositivo."
+    },
+    "pdf-to-png": {
+      "title": "PDF a PNG",
+      "desc": "Convierte páginas de PDF en imágenes PNG sin pérdidas: texto nítido, en tu navegador.",
+      "metaTitle": "PDF a PNG — Gratis y privado",
+      "metaDesc": "Convierte páginas de PDF en imágenes PNG sin pérdidas gratis, directamente en tu navegador. Texto y diagramas nítidos, en lote como un zip. Sin subir archivos, sin registro.",
+      "sub": "Convierte cada página de un PDF en una imagen PNG sin pérdidas: texto nítido, en tu navegador.",
+      "howH2": "Cómo convertir un PDF a PNG",
+      "howP": "Suelta un PDF y cutbg renderiza cada página en un PNG sin pérdidas en tu dispositivo: perfecto para documentos, diagramas y capturas donde el texto debe quedar nítido. Descarga una imagen o todas las páginas como un zip. Gratis, sin subir archivos.",
+      "privH2": "¿Se suben mis PDF?",
+      "privP": "No: las páginas se renderizan en un lienzo de tu navegador con pdf.js; tu archivo nunca sale de tu dispositivo."
+    },
+    "jpg-to-pdf": {
+      "title": "JPG a PDF",
+      "desc": "Combina fotos JPG o PNG en un solo PDF: en tu navegador, sin subir nada.",
+      "metaTitle": "JPG a PDF — Gratis y privado",
+      "metaDesc": "Convierte imágenes JPG o PNG en un único PDF gratis, directamente en tu navegador. Una página por imagen, sin recomprimir. Sin subir archivos, sin registro, sin marca de agua.",
+      "sub": "Combina fotos JPG o PNG en un solo PDF, una página cada una, directamente en tu navegador.",
+      "howH2": "Cómo convertir JPG a PDF",
+      "howP": "Suelta una o varias imágenes JPG o PNG y cutbg coloca cada una en su propia página en un único PDF, en el orden en que las añadiste, sin recomprimir, en tu dispositivo. Descarga el PDF gratis, sin subir archivos, sin registro.",
+      "privH2": "¿Se suben mis imágenes?",
+      "privP": "No: el PDF se crea en tu navegador con pdf-lib; tus imágenes nunca salen de tu dispositivo."
+    },
+    "rotate-pdf": {
+      "title": "Rotar PDF",
+      "desc": "Rota todas las páginas de un PDF y guárdalo, directamente en tu navegador, sin subir nada.",
+      "metaTitle": "Rotar PDF — Gratis y privado",
+      "metaDesc": "Rota las páginas de un PDF 90, 180 o 270 grados y guárdalo, gratis y en tu navegador. Sin subir archivos, sin registro, sin marca de agua.",
+      "sub": "Rota todas las páginas de un PDF y guarda la nueva orientación, en tu navegador, sin subir nada.",
+      "howH2": "Cómo rotar un PDF",
+      "howP": "Suelta un PDF, elige cuánto girarlo (90° a la derecha, 180° o 90° a la izquierda) y cutbg rota todas las páginas y las vuelve a guardar en el archivo en tu dispositivo. Descárgalo gratis, sin subir archivos, sin registro.",
+      "privH2": "¿Se suben mis PDF?",
+      "privP": "No: la rotación se ejecuta en tu navegador con pdf-lib; el archivo nunca sale de tu dispositivo."
+    },
+    "sign-pdf": {
+      "title": "Firmar PDF",
+      "desc": "Dibuja tu firma y colócala en un PDF, de forma privada, en tu navegador.",
+      "metaTitle": "Firmar PDF — Gratis y privado",
+      "metaDesc": "Dibuja tu firma y colócala en cualquier PDF gratis, directamente en tu navegador. Nada se sube: ideal para contratos y acuerdos. Sin registro.",
+      "sub": "Dibuja tu firma y colócala sobre un PDF, de forma privada, en tu navegador, sin subir nada.",
+      "howH2": "Cómo firmar un PDF",
+      "howP": "Suelta un PDF, dibuja tu firma en el recuadro con el ratón o el dedo y luego elige la página y la esquina donde colocarla. cutbg la estampa en el documento en tu dispositivo. Descarga el PDF firmado gratis, sin subir nada.",
+      "privH2": "¿Se sube mi documento?",
+      "privP": "No: tu firma y el PDF se combinan en tu navegador; el archivo nunca sale de tu dispositivo, algo que importa en contratos y acuerdos."
+    },
+    "compress-pdf": {
+      "title": "Comprimir PDF",
+      "desc": "Reduce PDFs escaneados y con muchas imágenes, directamente en tu navegador, sin subir nada.",
+      "metaTitle": "Comprimir PDF — Gratis y privado",
+      "metaDesc": "Comprime PDFs escaneados y con muchas imágenes gratis, directamente en tu navegador. Elige un nivel de compresión, sin subir archivos, sin registro y sin marca de agua.",
+      "sub": "Reduce un PDF escaneado o con muchas imágenes: elige un nivel de compresión, todo en tu navegador.",
+      "howH2": "Cómo comprimir un PDF",
+      "howP": "Suelta un PDF y elige un nivel de compresión. cutbg vuelve a renderizar cada página como una imagen comprimida en tu dispositivo, lo que reduce mucho los PDFs escaneados y con muchas fotos. Si un archivo ya es compacto (basado en texto), cutbg te lo indica en lugar de hacerlo más grande. Descárgalo gratis, sin subir nada.",
+      "privH2": "¿Se sube mi PDF?",
+      "privP": "No: la compresión se ejecuta por completo en tu navegador con pdf.js y pdf-lib; el archivo nunca sale de tu dispositivo."
+    },
+    "delete-pdf-pages": {
+      "title": "Eliminar páginas de PDF",
+      "desc": "Elimina páginas de un PDF y conserva el resto, directamente en tu navegador, sin subir nada.",
+      "metaTitle": "Eliminar páginas de un PDF — Gratis y privado",
+      "metaDesc": "Elimina páginas de un PDF gratis, directamente en tu navegador. Escribe las páginas que quieres borrar y conserva el resto. Sin subir archivos, sin registro, sin marca de agua.",
+      "sub": "Elimina las páginas que no necesitas y conserva el resto, en tu navegador, sin subir nada.",
+      "howH2": "Cómo eliminar páginas de un PDF",
+      "howP": "Suelta un PDF y escribe las páginas o rangos que quieres eliminar, como 2,5-7. cutbg conserva todas las demás páginas y reconstruye el PDF sin ellas, en tu dispositivo. Descárgalo gratis, sin subir archivos, sin registro.",
+      "privH2": "¿Se suben mis PDF?",
+      "privP": "No: las páginas se eliminan en tu navegador con pdf-lib; el archivo nunca sale de tu dispositivo."
+    },
+    "add-page-numbers": {
+      "title": "Añadir números de página a un PDF",
+      "desc": "Estampa números de página en un PDF: elige la posición, en tu navegador.",
+      "metaTitle": "Añadir números de página a un PDF — Gratis y privado",
+      "metaDesc": "Añade números de página a un PDF gratis, directamente en tu navegador. Elige la posición, el número inicial y el formato 1 / N. Sin subir archivos, sin registro.",
+      "sub": "Añade números de página a un PDF: elige la posición y el formato, todo en tu navegador.",
+      "howH2": "Cómo añadir números de página a un PDF",
+      "howP": "Suelta un PDF, elige dónde van los números, desde qué número empezar y si mostrar un total como 1 / 12. cutbg dibuja los números en cada página en tu dispositivo. Descárgalo gratis, sin subir archivos, sin registro.",
+      "privH2": "¿Se suben mis PDF?",
+      "privP": "No: la numeración se ejecuta en tu navegador con pdf-lib; el archivo nunca sale de tu dispositivo."
+    },
+    "instagram-grid": {
+      "title": "Creador de cuadrícula para Instagram",
+      "desc": "Divide una foto en una cuadrícula 3×3 para un feed puzzle de Instagram, en tu navegador.",
+      "metaTitle": "Creador de cuadrícula para Instagram — Gratis y privado",
+      "metaDesc": "Divide una foto en una cuadrícula 3×3 (o de cualquier tamaño) para un feed puzzle de Instagram, gratis y en tu navegador. Sin subir archivos, sin registro, sin marca de agua.",
+      "sub": "Trocea una foto en una cuadrícula para un feed puzzle de Instagram: elige el tamaño, en tu navegador.",
+      "howH2": "Cómo crear una cuadrícula para Instagram",
+      "howP": "Suelta una foto, elige las filas y las columnas (3×3 por defecto) y cutbg la trocea en piezas en tu dispositivo, que se te devuelven en un zip. Súbelas a Instagram desde la última pieza hasta la primera para que la cuadrícula quede alineada. Gratis, sin subir archivos.",
+      "privH2": "¿Se sube mi foto?",
+      "privP": "No: la imagen se trocea en un canvas en tu navegador; nunca sale de tu dispositivo."
+    },
+    "exif-viewer": {
+      "title": "Visor EXIF",
+      "desc": "Mira la cámara, la fecha y los datos GPS ocultos en una foto, sin subir nada.",
+      "metaTitle": "Visor EXIF — Mira los datos ocultos de una foto",
+      "metaDesc": "Consulta los metadatos EXIF de una foto —cámara, objetivo, fecha, exposición y ubicación GPS— gratis y en tu navegador. Nada se sube.",
+      "sub": "Mira la cámara, la fecha, los ajustes y la ubicación GPS ocultos dentro de una foto, en tu navegador.",
+      "howH2": "Cómo ver los datos EXIF de una foto",
+      "howP": "Suelta una foto y cutbg lee sus metadatos EXIF en tu dispositivo: cámara y objetivo, fecha de captura, exposición, software y cualquier ubicación GPS, además de las dimensiones. Nada se sube, lo que importa cuando la foto contiene tu ubicación.",
+      "privH2": "¿Se sube mi foto?",
+      "privP": "No: los metadatos se leen en tu navegador; la imagen nunca sale de tu dispositivo."
+    },
+    "qr-code-generator": {
+      "title": "Generador de códigos QR",
+      "desc": "Crea un código QR para un enlace, texto, wifi, tarjeta de contacto, email o SMS: estático, nunca caduca.",
+      "metaTitle": "Generador de códigos QR — No caducan, sin registro",
+      "metaDesc": "Crea códigos QR para enlaces, texto, wifi, vCard, email y SMS. Estáticos, nunca caducan; colores, logo, PNG o SVG. Sin anuncios ni registro, en tu navegador.",
+      "sub": "Enlaces, texto, wifi, tarjetas de contacto, email y SMS. El código es estático: nunca caduca y no pasa por el servidor de nadie.",
+      "howH2": "Cómo crear un código QR",
+      "howP": "Elige qué debe hacer el código, rellena los campos y mira cómo se actualiza la vista previa mientras escribes. Ajusta los colores, el margen y la corrección de errores, añade un logo si quieres y descarga un PNG para pantallas o un SVG para imprimir.",
+      "privH2": "¿Mis datos van a alguna parte?",
+      "privP": "No. El código se crea en tu navegador: las contraseñas wifi, los datos de contacto y los enlaces nunca salen de tu dispositivo, y no hay cuenta ni enlace de seguimiento de por medio."
+    }
+  },
+  "faq": {
+    "remove-background": [
+      {
+        "q": "¿El quita fondos es realmente gratis?",
+        "a": "Sí: ilimitado, a resolución completa, sin marca de agua y sin registro. Se ejecuta en tu navegador, así que no hay nada que pagar."
+      },
+      {
+        "q": "¿Mi foto se sube a un servidor?",
+        "a": "No. Una red neuronal se ejecuta localmente en tu navegador mediante WebAssembly, así que la imagen nunca sale de tu dispositivo."
+      },
+      {
+        "q": "¿Qué formatos de imagen admite?",
+        "a": "JPG, PNG y WebP como entrada. El resultado es siempre un PNG transparente que puedes poner sobre cualquier fondo."
+      }
+    ],
+    "compress-image": [
+      {
+        "q": "¿Cuánto puede reducir mi imagen?",
+        "a": "Normalmente entre un 40 y un 80% más pequeña sin pérdida visible de calidad. Mueve el control de calidad para equilibrar tamaño y fidelidad."
+      },
+      {
+        "q": "¿Admite JPG, PNG y WebP?",
+        "a": "Sí, los tres. El control de calidad afecta más a JPG y WebP; el PNG se reduce sobre todo redimensionando."
+      },
+      {
+        "q": "¿La compresión es privada?",
+        "a": "Sí: se ejecuta en tu navegador mediante un web worker, así que tu archivo nunca se sube."
+      }
+    ],
+    "heic-to-jpg": [
+      {
+        "q": "¿Por qué no se abre mi archivo HEIC?",
+        "a": "HEIC es el formato de foto predeterminado de Apple y muchas apps y Windows no pueden leerlo. Convertir a JPG hace que la foto funcione en todas partes."
+      },
+      {
+        "q": "¿Puedo convertir HEIC a PNG también?",
+        "a": "Sí: elige JPG o PNG como formato de salida."
+      },
+      {
+        "q": "¿Se suben mis fotos a algún sitio?",
+        "a": "No. La decodificación y la conversión ocurren por completo en tu navegador; los archivos nunca salen de tu dispositivo."
+      }
+    ],
+    "convert-image": [
+      {
+        "q": "¿Entre qué formatos puedo convertir?",
+        "a": "PNG, JPG y WebP. WebP da los archivos más pequeños, PNG conserva la transparencia y JPG funciona en todas partes."
+      },
+      {
+        "q": "¿Hay un límite de tamaño de archivo?",
+        "a": "No hay límite fijo: el procesado es local, limitado solo por la memoria de tu dispositivo."
+      },
+      {
+        "q": "¿Suben mi imagen?",
+        "a": "No: la conversión se ejecuta en un canvas en tu navegador."
+      }
+    ],
+    "resize-image": [
+      {
+        "q": "¿Puedo mantener la proporción?",
+        "a": "Sí: deja activado \"bloquear proporción\" y la otra dimensión se actualiza automáticamente para no estirar la imagen."
+      },
+      {
+        "q": "¿Qué formatos genera?",
+        "a": "JPG y PNG. La salida conserva el formato original de tu imagen."
+      },
+      {
+        "q": "¿El redimensionado se hace en vuestros servidores?",
+        "a": "No: se ejecuta en un canvas en tu navegador, así que la imagen nunca sale de tu dispositivo."
+      }
+    ],
+    "remove-metadata": [
+      {
+        "q": "¿Qué metadatos se eliminan?",
+        "a": "Los datos EXIF, incluidos la ubicación GPS, el modelo de cámara y las marcas de tiempo: todo lo que incrusta tu teléfono o cámara."
+      },
+      {
+        "q": "¿Por qué eliminar los metadatos de las fotos?",
+        "a": "Para proteger tu ubicación y tu privacidad antes de publicar una foto; las fotos compartidas a menudo aún contienen las coordenadas GPS exactas."
+      },
+      {
+        "q": "¿Esta herramienta es realmente privada?",
+        "a": "Sí: a diferencia de las herramientas que suben tu archivo, esta vuelve a codificar la imagen localmente en tu navegador y elimina allí los metadatos."
+      }
+    ],
+    "favicon-generator": [
+      {
+        "q": "¿Qué tamaños genera?",
+        "a": "Favicons de 16, 32 y 48px, un icono de Apple touch de 180px y iconos de 192 y 512px para Android y PWAs."
+      },
+      {
+        "q": "¿Qué me descargo?",
+        "a": "Un único zip con cada tamaño en PNG, un site.webmanifest listo y las etiquetas HTML exactas para pegar en el head de tu página."
+      },
+      {
+        "q": "¿Se sube mi logo?",
+        "a": "No: cada tamaño se genera localmente en tu navegador."
+      }
+    ],
+    "image-to-pdf": [
+      {
+        "q": "¿Puedo combinar varias imágenes en un PDF?",
+        "a": "Sí: suelta varias imágenes JPG o PNG y cutbg pone cada una en su propia página en un solo PDF, en el orden en que las añadiste."
+      },
+      {
+        "q": "¿Qué formatos de imagen admite?",
+        "a": "JPG y PNG se incrustan directamente; otros formatos se convierten automáticamente antes de añadirlos."
+      },
+      {
+        "q": "¿Se suben mis imágenes?",
+        "a": "No: el PDF se crea por completo en tu navegador; nada sale de tu dispositivo."
+      }
+    ],
+    "crop-image": [
+      {
+        "q": "¿Puedo recortar a una proporción concreta?",
+        "a": "Sí: elige un preajuste como 1:1, 4:3, 3:2 o 16:9, o déjalo en Libre para arrastrar cualquier rectángulo que quieras."
+      },
+      {
+        "q": "¿Recortar reduce la calidad?",
+        "a": "No: conserva los píxeles originales dentro de tu selección a resolución completa; solo se elimina el área fuera del recuadro."
+      },
+      {
+        "q": "¿Se sube mi foto?",
+        "a": "No: el recorte se ejecuta en un canvas en tu navegador; la imagen nunca sale de tu dispositivo."
+      }
+    ],
+    "rotate-image": [
+      {
+        "q": "¿Puedo rotar a cualquier ángulo?",
+        "a": "Puedes rotar en pasos de 90° (izquierda o derecha) y voltear horizontal o verticalmente: los arreglos más comunes para fotos de móvil giradas."
+      },
+      {
+        "q": "¿Rotar pierde calidad?",
+        "a": "Las rotaciones de 90° y los volteos no pierden píxeles; volver a guardar un JPG usa alta calidad, así que la diferencia no se nota."
+      },
+      {
+        "q": "¿Se sube mi foto?",
+        "a": "No: todo se ejecuta en un canvas en tu navegador; la imagen nunca sale de tu dispositivo."
+      }
+    ],
+    "color-picker": [
+      {
+        "q": "¿Qué formatos de color obtengo?",
+        "a": "Tanto HEX (como #3ba55d) como valores RGB de cada píxel en el que hagas clic, listos para pegar en CSS o en una herramienta de diseño."
+      },
+      {
+        "q": "¿Puedo elegir varios colores?",
+        "a": "Sí: cada color en el que haces clic se guarda como muestra, así que puedes crear una pequeña paleta a partir de una imagen."
+      },
+      {
+        "q": "¿Se sube mi imagen?",
+        "a": "No: el selector lee los píxeles desde un canvas en tu navegador; la imagen nunca sale de tu dispositivo."
+      }
+    ],
+    "image-to-base64": [
+      {
+        "q": "¿Qué es un data URI en Base64?",
+        "a": "Una codificación en texto de tu imagen que puedes pegar directamente en CSS o HTML, así la imagen carga sin un archivo o petición aparte."
+      },
+      {
+        "q": "¿Qué formatos puedo codificar?",
+        "a": "Cualquier imagen que el navegador pueda leer — PNG, JPG, WebP, GIF, SVG y más. El data URI conserva el formato original."
+      },
+      {
+        "q": "¿Se sube mi imagen?",
+        "a": "No — el archivo se lee y se codifica localmente en tu navegador; nunca sale de tu dispositivo."
+      }
+    ],
+    "circle-crop": [
+      {
+        "q": "¿El círculo tiene fondo transparente?",
+        "a": "Sí — la zona fuera del círculo es totalmente transparente, así el PNG queda limpio sobre cualquier color o marco de avatar."
+      },
+      {
+        "q": "¿Para qué sirve?",
+        "a": "Fotos de perfil, avatares, logos redondos y stickers — donde sea que necesites una imagen circular."
+      },
+      {
+        "q": "¿Se sube mi foto?",
+        "a": "No — el recorte se ejecuta en un canvas en tu navegador; la imagen nunca sale de tu dispositivo."
+      }
+    ],
+    "pixelate-image": [
+      {
+        "q": "¿Puedo desenfocar o pixelar solo una zona?",
+        "a": "Sí — arrastra un recuadro sobre la zona exacta que quieras ocultar (una cara, matrícula o detalle) y solo esa región se desenfoca o pixela."
+      },
+      {
+        "q": "¿La parte oculta desaparece de verdad?",
+        "a": "El desenfoque y el pixelado reescriben los píxeles de la zona seleccionada, así que el detalle original no se puede recuperar de la imagen exportada."
+      },
+      {
+        "q": "¿Se sube mi foto?",
+        "a": "No — todo se ejecuta en un canvas en tu navegador; la imagen nunca sale de tu dispositivo."
+      }
+    ],
+    "watermark-image": [
+      {
+        "q": "¿Puedo poner marca de agua a varias fotos a la vez?",
+        "a": "Sí: suelta un lote entero, configura la marca de agua una vez y cutbg aplica el mismo texto a cada imagen y te las devuelve en un solo zip."
+      },
+      {
+        "q": "¿Puedo hacer que la marca de agua se repita por toda la imagen?",
+        "a": "Sí: activa el mosaico y el texto se estampa en diagonal por toda la foto, lo que es mucho más difícil de recortar que una sola marca en la esquina."
+      },
+      {
+        "q": "¿Se sube mi foto?",
+        "a": "No: la marca de agua se dibuja en un canvas en tu navegador; tus imágenes nunca salen de tu dispositivo."
+      }
+    ],
+    "merge-pdf": [
+      {
+        "q": "¿En qué orden se combinan los PDF?",
+        "a": "En el orden en que aparecen listados después de añadirlos: la lista muestra la secuencia exacta, de arriba abajo, que seguirá el archivo combinado."
+      },
+      {
+        "q": "¿Hay un límite de cuántos PDF puedo unir?",
+        "a": "No hay límite fijo: une tantos como quieras. Como todo se ejecuta en tu navegador, los archivos muy grandes solo están limitados por la memoria de tu dispositivo."
+      },
+      {
+        "q": "¿Se suben mis PDF?",
+        "a": "No — la unión ocurre por completo en tu navegador con pdf-lib; tus archivos nunca salen de tu dispositivo."
+      }
+    ],
+    "split-pdf": [
+      {
+        "q": "¿Puedo extraer solo unas pocas páginas?",
+        "a": "Sí — elige Extraer páginas y escribe un rango como 1-3,5 para obtener exactamente esas páginas en un solo PDF nuevo."
+      },
+      {
+        "q": "¿Cómo obtengo cada página como su propio archivo?",
+        "a": "Elige Cada página por separado y cutbg guarda cada página como su propio PDF, devueltos juntos en un solo zip."
+      },
+      {
+        "q": "¿Se suben mis PDF?",
+        "a": "No — la división se ejecuta por completo en tu navegador; el archivo nunca sale de tu dispositivo."
+      }
+    ],
+    "pdf-to-jpg": [
+      {
+        "q": "¿Convierte todas las páginas?",
+        "a": "Sí: cada página del PDF se convierte en su propia imagen. Una página te da un solo archivo; varias páginas vuelven juntas en un zip."
+      },
+      {
+        "q": "¿JPG o PNG, y con qué calidad?",
+        "a": "Elige cualquiera de los dos formatos y un nivel de calidad. JPG es más pequeño y mejor para escaneos y fotos; PNG es sin pérdidas y mantiene el texto nítido. Una calidad más alta renderiza cada página a un tamaño mayor."
+      },
+      {
+        "q": "¿Se suben mis PDF?",
+        "a": "No: las páginas se renderizan en un lienzo de tu navegador con pdf.js; el archivo nunca sale de tu dispositivo."
+      }
+    ],
+    "pdf-to-png": [
+      {
+        "q": "¿Por qué elegir PNG en lugar de JPG?",
+        "a": "PNG es sin pérdidas, así que el texto y las líneas nítidas se mantienen limpios, sin artefactos de compresión: ideal para documentos, diagramas y capturas. JPG es más pequeño pero más borroso, mejor para escaneos con muchas fotos."
+      },
+      {
+        "q": "¿Cada página se convierte en un PNG separado?",
+        "a": "Sí: cada página se renderiza en su propio PNG. Una sola página se descarga directamente; varias páginas vuelven juntas en un zip."
+      },
+      {
+        "q": "¿Se suben mis PDF?",
+        "a": "No: las páginas se renderizan en un lienzo de tu navegador con pdf.js; el archivo nunca sale de tu dispositivo."
+      }
+    ],
+    "jpg-to-pdf": [
+      {
+        "q": "¿Puedo combinar varios JPG en un solo PDF?",
+        "a": "Sí: suelta varias imágenes JPG o PNG y cutbg pone cada una en su propia página en un único PDF, en el orden en que las añadiste."
+      },
+      {
+        "q": "¿Reduce la calidad de la imagen?",
+        "a": "No: los JPG se incrustan en el PDF tal cual, sin recomprimir, así que las páginas se ven exactamente como tus originales."
+      },
+      {
+        "q": "¿Se suben mis imágenes?",
+        "a": "No: el PDF se crea en tu navegador con pdf-lib; tus imágenes nunca salen de tu dispositivo."
+      }
+    ],
+    "rotate-pdf": [
+      {
+        "q": "¿Rota todas las páginas?",
+        "a": "Sí: la rotación elegida se aplica a todas las páginas a la vez, sumándose a la rotación que ya tuvieran, y se guarda de nuevo en el PDF."
+      },
+      {
+        "q": "¿La rotación se mantiene al volver a abrir el archivo?",
+        "a": "Sí: la nueva orientación se escribe en el propio PDF, así que se mantiene rotado en cualquier visor."
+      },
+      {
+        "q": "¿Se suben mis PDF?",
+        "a": "No: la rotación se ejecuta en tu navegador con pdf-lib; el archivo nunca sale de tu dispositivo."
+      }
+    ],
+    "sign-pdf": [
+      {
+        "q": "¿Cómo añado mi firma?",
+        "a": "Dibújala con el ratón o el dedo en el recuadro de firma y luego elige la página y la esquina donde colocarla. cutbg la estampa en el PDF por ti."
+      },
+      {
+        "q": "¿Es una firma electrónica con validez legal?",
+        "a": "Coloca una firma dibujada visible, lo cual sirve para la mayoría de documentos del día a día. No añade un certificado digital criptográfico, así que para firmas reguladas legalmente usa un servicio basado en certificados."
+      },
+      {
+        "q": "¿Se sube mi documento?",
+        "a": "No: tu firma y el PDF se combinan en tu navegador; el archivo nunca sale de tu dispositivo, algo que importa en contratos y acuerdos."
+      }
+    ],
+    "compress-pdf": [
+      {
+        "q": "¿Qué tipo de PDFs reduce mejor?",
+        "a": "Documentos escaneados y PDFs con muchas imágenes, donde las páginas son esencialmente fotos. Vuelve a renderizar cada página como una imagen comprimida, así que esos archivos pueden reducir su tamaño de forma drástica."
+      },
+      {
+        "q": "¿Reducirá un PDF solo de texto?",
+        "a": "Normalmente no: los PDFs de texto ya son compactos. Si comprimir no hiciera el archivo más pequeño, cutbg te lo indica en lugar de devolverte un archivo más grande. Elige un nivel más fuerte para ahorrar más en PDFs con imágenes."
+      },
+      {
+        "q": "¿Se sube mi PDF?",
+        "a": "No: la compresión se ejecuta por completo en tu navegador con pdf.js y pdf-lib; el archivo nunca sale de tu dispositivo."
+      }
+    ],
+    "delete-pdf-pages": [
+      {
+        "q": "¿Cómo elijo qué páginas eliminar?",
+        "a": "Escribe los números de página o los rangos que quieres eliminar, como 2,5-7. cutbg conserva todas las demás páginas y reconstruye el PDF sin las que indicaste."
+      },
+      {
+        "q": "¿Puedo eliminar páginas del medio?",
+        "a": "Sí: cualquier página que indiques se elimina y las páginas restantes se reordenan sin huecos, así la página 8 sigue a la página 4 sin espacios en blanco."
+      },
+      {
+        "q": "¿Se suben mis PDF?",
+        "a": "No: las páginas se eliminan en tu navegador con pdf-lib; el archivo nunca sale de tu dispositivo."
+      }
+    ],
+    "add-page-numbers": [
+      {
+        "q": "¿Dónde se colocan los números de página?",
+        "a": "Donde tú elijas: en cualquiera de las seis esquinas o en el centro, arriba o abajo. También puedes empezar a contar desde cualquier número y mostrar un total como 1 / 12."
+      },
+      {
+        "q": "¿Los números se mantienen al compartir el PDF?",
+        "a": "Sí: los números se dibujan en el propio PDF, así que aparecen en cualquier visor y se imprimen correctamente."
+      },
+      {
+        "q": "¿Se suben mis PDF?",
+        "a": "No: la numeración se ejecuta en tu navegador con pdf-lib; el archivo nunca sale de tu dispositivo."
+      }
+    ],
+    "instagram-grid": [
+      {
+        "q": "¿Cómo subo las piezas para que queden alineadas?",
+        "a": "Súbelas a Instagram en orden inverso: primero la última pieza (abajo a la derecha) y por último la primera (arriba a la izquierda), así la cuadrícula se reconstruye correctamente en tu feed."
+      },
+      {
+        "q": "¿Puedo crear cuadrículas de otros tamaños?",
+        "a": "Sí: define el número de filas y columnas que quieras, no solo 3×3. Activa Recortar para ajustar y que todas las piezas tengan el mismo tamaño."
+      },
+      {
+        "q": "¿Se sube mi foto?",
+        "a": "No: la imagen se trocea en un canvas en tu navegador; nunca sale de tu dispositivo."
+      }
+    ],
+    "exif-viewer": [
+      {
+        "q": "¿Qué muestra?",
+        "a": "Los metadatos ocultos en una foto: cámara y objetivo, fecha de captura, ajustes de exposición, software y cualquier ubicación GPS, además de las dimensiones de la imagen."
+      },
+      {
+        "q": "¿Puedo ver dónde se tomó una foto?",
+        "a": "Si la foto contiene datos GPS, sí: las coordenadas se muestran con un enlace para verlas en un mapa. Muchas fotos llevan esta ubicación incrustada sin que te des cuenta."
+      },
+      {
+        "q": "¿Se sube mi foto?",
+        "a": "No: los metadatos se leen en tu navegador; la imagen nunca sale de tu dispositivo, lo que importa cuando puede contener tu ubicación."
+      }
+    ],
+    "qr-code-generator": [
+      {
+        "q": "¿Caducan estos códigos QR?",
+        "a": "No. Son estáticos: el enlace o el texto se escribe en el propio código, no en un enlace corto en el servidor de alguien. El código funciona mientras funcione aquello a lo que apunta."
+      },
+      {
+        "q": "¿Puedo cambiar adónde lleva el código después de imprimirlo?",
+        "a": "No: para eso hace falta un código dinámico, que redirige a través de un servicio del que dependes. Con un código estático, si el enlace cambia, creas uno nuevo, así que pruébalo antes de imprimir una tirada grande."
+      },
+      {
+        "q": "¿Un logo impide que se escanee el código?",
+        "a": "Con logo, la corrección de errores pasa a H, que aguanta que se tape alrededor del 30% del código; el logo ocupa el 20% de su ancho. Mantén colores oscuros sobre claro y escanea antes una impresión de prueba."
+      }
+    ]
+  },
+  "presetCompress": {
+    "metaTitle": "Comprimir imagen a {size} — Gratis, sin subir",
+    "metaDesc": "Comprime JPG, PNG o WebP a {size} o menos — {use}. Gratis, en tu navegador: sin subidas ni marca de agua.",
+    "h1": "Comprimir imagen a {size}",
+    "sub": "Reduce cualquier JPG o PNG hasta unos {size} al instante, en tu navegador. Nada se sube.",
+    "howH2": "Cómo comprimir una imagen a {size}",
+    "howP": "Suelta una o varias imágenes y cutbg vuelve a comprimir cada una en tu dispositivo hasta acercarse a {size}, conservando la mayor calidad posible. Descárgalas gratis: sin marca de agua, sin registro.",
+    "privH2": "¿Se suben mis archivos?",
+    "privP": "No: la compresión se ejecuta por completo en tu navegador; tus imágenes nunca salen de tu dispositivo.",
+    "faq1q": "¿Comprimir a {size} es gratis?",
+    "faq1a": "Sí: ilimitado, sin marca de agua y sin registro. Se ejecuta en tu navegador, así que no hay nada que pagar.",
+    "faq2q": "¿La imagen tendrá exactamente {size}?",
+    "faq2a": "cutbg se acerca lo máximo posible a {size} sin destrozar la calidad. El archivo final queda en el objetivo o justo por debajo.",
+    "faq3q": "¿Subís mis imágenes?",
+    "faq3a": "No. Todo ocurre en tu dispositivo; tus archivos nunca se envían a un servidor.",
+    "related": "Otros tamaños objetivo",
+    "target": "Tamaño objetivo",
+    "result": "Comprimida a",
+    "unitKB": "KB",
+    "unitMB": "MB"
+  },
+  "presetResize": {
+    "metaTitle": "Redimensionar imagen a {dims} ({name}) — Gratis y privado",
+    "metaDesc": "Redimensiona una foto a {dims} px exactos para {name}: rellenar (recorta) o ajustar. Gratis, en tu navegador, sin subir nada.",
+    "h1": "Redimensionar imagen a {dims} ({name})",
+    "sub": "Redimensiona cualquier foto a {dims} px para {name} al instante, en tu navegador. Nada se sube.",
+    "howH2": "Cómo redimensionar una imagen a {dims}",
+    "howP": "Suelta una imagen y cutbg la escala a {dims} px en tu dispositivo. Elige Rellenar para recortar al tamaño exacto, o Ajustar para conservar toda la imagen con relleno. Descárgala gratis: sin marca de agua.",
+    "privH2": "¿Se suben mis archivos?",
+    "privP": "No: el redimensionado se ejecuta por completo en tu navegador en un canvas; tus imágenes nunca salen de tu dispositivo.",
+    "faq1q": "¿Redimensionar a {dims} es gratis?",
+    "faq1a": "Sí: ilimitado, sin marca de agua y sin registro. Se ejecuta en tu navegador.",
+    "faq2q": "Rellenar o Ajustar, ¿cuál es la diferencia?",
+    "faq2a": "Rellenar escala y recorta centrado a exactamente {dims} px. Ajustar escala toda la imagen para que quepa dentro de {dims} px y rellena el resto, así no se corta nada.",
+    "faq3q": "¿Subís mis imágenes?",
+    "faq3a": "No. Todo ocurre en tu dispositivo; tus archivos nunca se envían a un servidor.",
+    "related": "Otros tamaños",
+    "fill": "Rellenar (recortar)",
+    "fit": "Ajustar (sin recortar)",
+    "photoMetaTitle": "Foto tamaño carnet {phys} ({dims} px) — Gratis",
+    "photoMetaDesc": "Crea una foto de {phys} a 300 DPI ({dims} px) para carnets, visados y solicitudes. Gratis y en tu navegador: sin subir archivos ni marca de agua.",
+    "photoName": "foto {phys}",
+    "unitCm": "cm",
+    "unitMm": "mm",
+    "underLimit": "JPEG de menos de {size}: cumple el límite del formulario"
+  },
+  "blog": {
+    "title": "Blog",
+    "sub": "Guías y consejos para editar imágenes en tu navegador: gratis y privado.",
+    "metaTitle": "Blog — Consejos y guías de imagen gratis",
+    "metaDesc": "Guías y consejos para quitar fondos, comprimir, convertir y editar imágenes: gratis, privado, directamente en tu navegador.",
+    "ctaSub": "Funciona en tu navegador: gratis, sin subir archivos ni marca de agua.",
+    "ctaButton": "Abrir la herramienta"
+  },
+  "presetNotes": {
+    "10kb": "10 KB es una pluma: perfecto para firmas de correo, favicons y avatares de foros donde cada kilobyte cuenta. cutbg reduce el archivo hasta este tamaño manteniéndolo tan nítido como el formato lo permita.",
+    "20kb": "20 KB va bien para miniaturas pequeñas, iconos y pies de correo que deben quedar diminutos. Es lo bastante pequeño para cargar al instante y aun así vale para gráficos sencillos.",
+    "100kb": "100 KB es un límite de subida frecuente en foros, correos web antiguos y muchos portales de gobierno o de solicitudes de empleo. Deja margen para una foto de calidad decente sin pasarse del límite.",
+    "250kb": "250 KB cumple con las reglas de subida de la mayoría de gestores de contenido y marketplaces sin perder detalle visible.",
+    "1mb": "1 MB es un límite típico de adjunto o de subida de formulario y deja mucho margen para el detalle, así que la pérdida de calidad es mínima.",
+    "2mb": "2 MB es un tope frecuente para subidas de formularios, solicitudes y portales de documentos, con espacio de sobra para fotos de alta resolución.",
+    "5mb": "5 MB cubre la mayoría de límites de adjuntos de correo y subidas de fotos de alta resolución, así que rara vez sacrificas calidad visible.",
+    "instagram-post": "1080×1080 es la clásica publicación cuadrada del feed de Instagram: el tamaño más seguro y versátil que siempre se ve bien en la cuadrícula.",
+    "instagram-story": "1080×1920 es el tamaño a pantalla completa 9:16 para las historias y portadas de reels de Instagram y Facebook.",
+    "1920x1080": "1920×1080 es Full HD (1080p): el estándar para fondos de pantalla, fondos de diapositivas y fotogramas de vídeo.",
+    "512x512": "512×512 es un tamaño estándar de icono y avatar, y una medida de entrada habitual para modelos de imagen de IA.",
+    "linkedin-post": "1200×627 es el tamaño recomendado para las imágenes de enlaces compartidos y publicaciones en LinkedIn.",
+    "passport-photo": "600×600 corresponde a la foto de pasaporte y visa de EE. UU. de 2×2 pulgadas a 300 DPI. Hazte la foto delante de una pared clara y lisa: las oficinas de pasaportes rechazan fotos con el fondo editado. El resultado siempre es un JPEG de menos de 240 KB, el límite del formulario de visa DS-160 de EE. UU.",
+    "whatsapp-dp": "500×500 es un cuadrado limpio para una foto de perfil de WhatsApp (DP) que se mantiene nítida al recortarse en círculo.",
+    "4k": "3840×2160 es 4K UHD, para pantallas grandes, fondos de pantalla y exportaciones de alta resolución.",
+    "3x4-cm": "354×472 px es una foto de 3x4 cm a 300 DPI, un tamaño habitual para documentos y solicitudes. Impresa a 300 DPI mide exactamente 3x4 cm; revisa en el formulario concreto las reglas de fondo y peso del archivo.",
+    "4x6-cm": "472×709 px es una foto de 4x6 cm a 300 DPI, usada en muchos carnets, certificados y solicitudes. Impresa a 300 DPI mide exactamente 4x6 cm; revisa las reglas del formulario sobre fondo y peso del archivo."
+  },
+  "ui": {
+    "pdf": {
+      "common": {
+        "choosePdf": "Elegir un PDF",
+        "choosePdfs": "Elegir PDFs",
+        "changePdf": "Cambiar PDF",
+        "changePdfs": "Cambiar PDFs",
+        "chooseImages": "Elegir imágenes",
+        "downloadPdf": "Descargar PDF",
+        "pageCount": "{n} páginas",
+        "page": "Página",
+        "loadingEngine": "Cargando motor…",
+        "positions": {
+          "bottomCenter": "abajo al centro",
+          "bottomRight": "abajo a la derecha",
+          "bottomLeft": "abajo a la izquierda",
+          "topCenter": "arriba al centro",
+          "topRight": "arriba a la derecha",
+          "topLeft": "arriba a la izquierda"
+        }
+      },
+      "errors": {
+        "encrypted": "Este PDF está protegido con contraseña o cifrado. Quita primero la protección (ábrelo y guárdalo o imprímelo como un PDF nuevo) y vuelve a intentarlo.",
+        "inFile": "«{name}»: {msg}",
+        "renderPage": "No se pudo renderizar la página {n}: puede que sea demasiado grande para este dispositivo.",
+        "imageTooLarge": "Esta imagen es demasiado grande para convertirla en este dispositivo.",
+        "notPdf": "Elige un archivo PDF.",
+        "notPdfs": "Elige archivos PDF.",
+        "invalidRange": "Rango no válido: «{part}»",
+        "outOfRange": "La página {p} está fuera de rango (1–{n}).",
+        "merge": "No se pudieron unir estos archivos. Asegúrate de que sean PDFs válidos y sin bloquear.",
+        "split": "No se pudo dividir este PDF. Asegúrate de que sea un PDF válido y sin bloquear.",
+        "convert": "No se pudo convertir este PDF. Asegúrate de que sea un PDF válido y sin bloquear.",
+        "compress": "No se pudo comprimir este PDF. Asegúrate de que sea un PDF válido y sin bloquear.",
+        "rotate": "No se pudo girar este PDF. Asegúrate de que sea un PDF válido y sin bloquear.",
+        "sign": "No se pudo firmar este PDF. Asegúrate de que sea un PDF válido y sin bloquear.",
+        "number": "No se pudo numerar este PDF. Asegúrate de que sea un PDF válido y sin bloquear.",
+        "edit": "No se pudo editar este PDF. Asegúrate de que sea un PDF válido y sin bloquear.",
+        "build": "No se pudo crear el PDF. Prueba con otras imágenes.",
+        "buildShort": "No se pudo crear el PDF."
+      },
+      "merge": {
+        "busy": "Uniendo…",
+        "selected": "{n} PDF seleccionado: se unirán en el orden mostrado | {n} PDFs seleccionados: se unirán en el orden mostrado",
+        "resultFrom": "{n} PDFs",
+        "resultTo": "1 PDF, {n} páginas",
+        "download": "Descargar PDF unido"
+      },
+      "split": {
+        "busy": "Dividiendo…",
+        "each": "Cada página por separado",
+        "range": "Extraer páginas",
+        "pages": "Páginas",
+        "placeholder": "p. ej. 1-3,5",
+        "splitBtn": "Dividir en páginas",
+        "extractBtn": "Extraer páginas",
+        "result": "{count} extraídas",
+        "resultPages": "{n} página | {n} páginas",
+        "needPages": "Indica al menos una página, p. ej. 1-3,5"
+      },
+      "toImage": {
+        "busy": "Convirtiendo…",
+        "format": "Formato",
+        "quality": "Calidad",
+        "standard": "Estándar",
+        "high": "Alta",
+        "max": "Máxima",
+        "rendering": "Renderizando página {i} de {n}…",
+        "result": "{n} página | {n} páginas",
+        "download": "Descargar {fmt}"
+      },
+      "fromImages": {
+        "busy": "Creando PDF…",
+        "selected": "{n} imagen: una página por imagen, en orden | {n} imágenes: una página por imagen, en orden",
+        "pageSize": "Tamaño de página",
+        "letter": "Carta (EE. UU.)",
+        "sameAsImage": "Igual que la imagen",
+        "result": "{n} imagen | {n} imágenes"
+      },
+      "rotate": {
+        "busy": "Girando…",
+        "rotate": "Girar",
+        "right": "90° a la derecha",
+        "left": "90° a la izquierda",
+        "result": "Las {n} páginas se giraron {angle}"
+      },
+      "sign": {
+        "busy": "Firmando…",
+        "draw": "Dibuja tu firma",
+        "clear": "Borrar",
+        "where": "Dónde",
+        "size": "Tamaño",
+        "place": "Colocar firma",
+        "result": "Firma añadida en la página {page}",
+        "download": "Descargar PDF firmado"
+      },
+      "compress": {
+        "busy": "Comprimiendo…",
+        "level": "Compresión",
+        "less": "Menos (mejor calidad)",
+        "recommended": "Recomendada",
+        "more": "Más",
+        "extreme": "Extrema",
+        "stage": "Comprimiendo página {i} de {n}…",
+        "alreadyCompact": "Este PDF ya es compacto: probablemente es de texto y rasterizarlo no lo haría más pequeño. Esta herramienta reduce PDFs escaneados o con muchas imágenes.",
+        "original": "Original",
+        "compressed": "Comprimido",
+        "saved": "Ahorro",
+        "rasterWarning": "Las páginas se guardan como imágenes: el texto del PDF comprimido ya no se podrá seleccionar, buscar ni copiar, y los enlaces dejarán de funcionar.",
+        "download": "Descargar PDF comprimido"
+      },
+      "delete": {
+        "busy": "Editando…",
+        "label": "Eliminar páginas",
+        "placeholder": "p. ej. 2,5-7",
+        "button": "Eliminar páginas",
+        "result": "Queda {num} página | Quedan {num} páginas",
+        "needPages": "Indica qué páginas eliminar, p. ej. 2,5-7",
+        "cannotDeleteAll": "No puedes eliminar todas las páginas."
+      },
+      "numbers": {
+        "busy": "Numerando…",
+        "position": "Posición",
+        "startAt": "Empezar en",
+        "showTotal": "Mostrar total (1 / N)",
+        "result": "Números añadidos a {n} páginas"
+      }
+    },
+    "img": {
+      "common": {
+        "chooseImage": "Elegir una imagen",
+        "chooseImages": "Elegir imágenes",
+        "chooseAnother": "Elegir otras",
+        "working": "Procesando…",
+        "download": "Descargar",
+        "downloadPng": "Descargar PNG",
+        "copy": "Copiar",
+        "copied": "¡Copiado!",
+        "convertTo": "Convertir a",
+        "convertedTo": "Convertido a {fmt}",
+        "downscaledMany": "Algunas imágenes grandes se redujeron para no superar el límite de 16,7 MP del canvas del navegador.",
+        "errRead": "No se pudo leer esta imagen.",
+        "errProcess": "No se pudo procesar esta imagen.",
+        "errGeneric": "Algo salió mal.",
+        "metaRemoved": "Datos EXIF y GPS eliminados"
+      },
+      "err": {
+        "svg": "No se pudo leer este archivo SVG.",
+        "decode": "No se pudo leer esta imagen: el archivo puede estar dañado o en un formato no compatible.",
+        "encode": "No se pudo codificar la imagen: puede ser demasiado grande para este navegador.",
+        "unsupportedEncode": "Tu navegador no puede codificar imágenes {fmt}. Prueba otro formato u otro navegador (Chrome, Firefox).",
+        "scaled": "Imagen grande: reducida de {ow}×{oh} a {w}×{h} px, ya que los navegadores (sobre todo Safari en iPhone) no pueden dibujar nada de más de 16,7 megapíxeles.",
+        "heicEmpty": "Este archivo HEIC no contiene ninguna imagen.",
+        "heicDecode": "No se pudo decodificar este archivo HEIC."
+      },
+      "compress": {
+        "quality": "Calidad",
+        "target": "Objetivo",
+        "maxSide": "Lado máx. (px)",
+        "original": "original",
+        "missedOne": "No pudimos dejar esta imagen por debajo de {limit} ni siquiera a un tamaño mínimo: el resultado es lo más pequeño que logramos.",
+        "missedMany": "No pudimos dejar {n} imágenes por debajo de {limit} ni siquiera a un tamaño mínimo: el resultado es lo más pequeño que logramos.",
+        "savedTotal": "{n} imágenes · ahorro total de {pct}",
+        "originalLabel": "Original",
+        "compressed": "Comprimida",
+        "saved": "Ahorro",
+        "fromSize": "(desde {size}, −{pct}%)",
+        "presetsHeading": "Comprimir a un tamaño objetivo",
+        "errFailed": "La compresión falló. Prueba con otra imagen."
+      },
+      "convert": {
+        "notSupported": "{fmt} (no compatible con este navegador)",
+        "transparencyLong": "{fmt} conserva la transparencia. Algunas apps (Telegram, galerías del móvil) muestran las zonas transparentes en negro, pero el archivo está bien. Convierte a JPG si quieres un fondo blanco sólido.",
+        "transparencyShort": ".{ext} conserva la transparencia. Algunas apps muestran las zonas transparentes en negro, pero el archivo está bien.",
+        "downscaledN": "Se redujeron {n} imágenes grandes para no superar el límite de 16,7 MP del canvas del navegador.",
+        "imagesTo": "{n} imágenes → {fmt}",
+        "errConvert": "No se pudo convertir esta imagen.",
+        "errConvertMany": "No se pudieron convertir estos archivos."
+      },
+      "resize": {
+        "original": "original {w}×{h}",
+        "target": "objetivo {dims} px",
+        "w": "An.",
+        "h": "Al.",
+        "lockRatio": "mantener proporción",
+        "scale": "Escala",
+        "resize": "Redimensionar",
+        "presetsHeading": "Redimensionar a un tamaño predefinido",
+        "errMinSize": "Introduce un ancho y un alto de al menos 1 px.",
+        "overLimit": "{w}×{h} supera el límite de 16,7 megapíxeles que pueden dibujar los navegadores; se redimensionó a {fw}×{fh}.",
+        "errResize": "No se pudo redimensionar esta imagen."
+      },
+      "crop": {
+        "free": "Libre",
+        "selection": "selección {w}×{h} px",
+        "crop": "Recortar",
+        "errCrop": "No se pudo recortar esta imagen."
+      },
+      "rotate": {
+        "left": "Izquierda",
+        "right": "Derecha",
+        "flipH": "Voltear H",
+        "flipV": "Voltear V"
+      },
+      "pixelate": {
+        "pixelate": "Pixelar",
+        "blur": "Desenfocar",
+        "strength": "Intensidad",
+        "apply": "Aplicar"
+      },
+      "watermark": {
+        "changeImages": "Cambiar imágenes",
+        "rendering": "Generando…",
+        "text": "Texto",
+        "placeholder": "Tu marca de agua",
+        "size": "Tamaño",
+        "opacity": "Opacidad",
+        "color": "Color",
+        "position": "Posición",
+        "pos": {
+          "topLeft": "arriba a la izquierda",
+          "topCenter": "arriba al centro",
+          "topRight": "arriba a la derecha",
+          "centerLeft": "centro izquierda",
+          "center": "centro",
+          "centerRight": "centro derecha",
+          "bottomLeft": "abajo a la izquierda",
+          "bottomCenter": "abajo al centro",
+          "bottomRight": "abajo a la derecha"
+        },
+        "tile": "Repetir en toda la imagen",
+        "preview": "Vista previa",
+        "previewOf": "Vista previa · 1 de {n} (los ajustes se aplican a todas)",
+        "applyZip": "Aplicar a {n} y descargar .zip"
+      },
+      "grid": {
+        "slicing": "Cortando…",
+        "rows": "Filas",
+        "columns": "Columnas",
+        "cropFit": "Recortar para ajustar",
+        "split": "Dividir",
+        "ready": "{n} piezas listas: publícalas de la última a la primera para que la cuadrícula encaje.",
+        "errTooSmall": "La imagen es demasiado pequeña para tantas piezas.",
+        "errSplit": "No se pudo dividir esta imagen."
+      },
+      "favicon": {
+        "hint": "Los logos cuadrados funcionan mejor (ideal un PNG transparente)",
+        "appleBg": "Fondo del icono Apple touch",
+        "includes": "Incluye 6 tamaños PNG, site.webmanifest y un fragmento HTML.",
+        "errGenerate": "No se pudieron generar los favicons."
+      },
+      "color": {
+        "recent": "Recientes"
+      },
+      "base64": {
+        "encoding": "Codificando…",
+        "errRead": "No se pudo leer este archivo."
+      },
+      "heic": {
+        "photosTo": "{n} fotos → {fmt}",
+        "errConvert": "No se pudo convertir. ¿Son archivos HEIC reales?"
+      },
+      "meta": {
+        "reading": "Leyendo…",
+        "hint": "JPG o PNG: muestra y elimina GPS, EXIF y datos de la cámara",
+        "dimensions": "Dimensiones",
+        "camera": "Cámara",
+        "lens": "Objetivo",
+        "dateTaken": "Fecha de captura",
+        "exposure": "Exposición",
+        "software": "Software",
+        "orientation": "Orientación",
+        "author": "Autor / Copyright",
+        "gps": "Ubicación GPS",
+        "viewMap": "Ver en el mapa",
+        "noExif": "No se encontraron metadatos EXIF legibles: esta imagen no tiene datos de cámara, fecha ni GPS.",
+        "stripHint": "¿Quieres borrarlo antes de compartir? Usa {link} para eliminarlo.",
+        "removeLink": "Eliminar metadatos",
+        "found": "Se encontraron {n} etiquetas de metadatos. Estos son los datos sensibles que contenía:",
+        "foundPlain": "Se encontraron {n} etiquetas de metadatos (sin GPS ni datos de cámara): todas eliminadas.",
+        "removed": "eliminado",
+        "alreadyClean": "No se encontraron metadatos EXIF/GPS legibles: esta imagen ya estaba limpia. Aun así se ha recodificado por seguridad.",
+        "verified": "Verificado: la imagen descargada contiene {n} etiquetas de metadatos legibles."
+      }
+    },
+    "site": {
+      "nav": {
+        "about": "Acerca de",
+        "privacy": "Privacidad",
+        "contact": "Contacto",
+        "freeAltTo": "Alternativa gratuita a",
+        "donate": "Donar"
+      },
+      "language": "Idioma",
+      "theme": {
+        "toLight": "Cambiar a modo claro",
+        "toDark": "Cambiar a modo oscuro"
+      },
+      "dropzone": {
+        "cta": "Elegir una imagen",
+        "busy": "Procesando…",
+        "change": "Elegir otra"
+      },
+      "browseAll": "Ver todas las herramientas",
+      "soon": {
+        "badge": "pronto",
+        "metaTitle": "{title} — Gratis y privado",
+        "title": "Esta herramienta llegará pronto.",
+        "body": "Funcionará por completo en tu navegador, como las demás: sin subir archivos y sin registro."
+      },
+      "error": {
+        "metaTitle": "Página no encontrada — cutbg",
+        "title": "Esta página no existe",
+        "body": "La herramienta o página que buscas no está aquí.",
+        "back": "Volver a todas las herramientas"
+      },
+      "about": {
+        "metaTitle": "Acerca de cutbg — herramientas de imagen gratis y privadas",
+        "metaDesc": "cutbg es un conjunto gratuito de herramientas de imagen que funcionan por completo en tu navegador: sin subir archivos, sin registro y sin marca de agua. Descubre qué es y por qué existe.",
+        "h1": "Acerca de cutbg",
+        "intro": "{name} es una colección gratuita de herramientas de imagen (quitar fondos, comprimir, convertir, redimensionar, recortar, eliminar metadatos y más) que funcionan {inBrowser}. Tus imágenes nunca se suben a un servidor.",
+        "inBrowser": "por completo en tu navegador",
+        "whyTitle": "Por qué existe",
+        "whyBody": "La mayoría de las herramientas de imagen en línea suben tus fotos a sus servidores para procesarlas. Eso significa que tus fotos personales, capturas de pantalla y documentos viajan al ordenador de otra persona. cutbg se creó para hacer lo contrario: cada herramienta funciona en tu propio dispositivo usando las API modernas del navegador, así que tus archivos nunca salen de él. Es más rápido, no hay colas de subida y no tienes que renunciar a tu privacidad.",
+        "freeTitle": "Por qué es gratis",
+        "freeBody": "Como el procesamiento ocurre en tu dispositivo, no hay factura de servidores que pagar. Por eso cutbg puede seguir siendo realmente gratis: sin marca de agua, sin registro y sin muros de pago. El sitio se financia con publicidad discreta.",
+        "whoTitle": "Quién lo hizo",
+        "whoBody": "cutbg lo crea y mantiene un desarrollador independiente. Es un proyecto pequeño y enfocado: si falta una herramienta o algo no funciona, la forma más rápida de escribir es la {link}.",
+        "contactLink": "página de contacto",
+        "ready": "¿Listo para probarlo?"
+      },
+      "privacy": {
+        "metaTitle": "Política de privacidad — cutbg",
+        "metaDesc": "Cómo trata cutbg tus datos: las imágenes se procesan en tu navegador y nunca se suben. Detalles sobre cookies y analítica.",
+        "h1": "Política de privacidad",
+        "intro": "Tu privacidad es la razón de ser de cutbg. Esta página explica, en lenguaje sencillo, qué ocurre con tus datos.",
+        "uploadTitle": "Tus imágenes nunca se suben",
+        "uploadBody": "Todas las herramientas de cutbg funcionan por completo dentro de tu navegador web. Cuando abres, editas o conviertes una imagen, ese archivo se procesa en tu propio dispositivo y {never}. Nunca vemos tus imágenes. Puedes comprobarlo tú mismo en la pestaña Red de tu navegador, o usando las herramientas con la conexión desactivada después de que la página se haya cargado.",
+        "never": "nunca se envía, se sube ni se almacena en ningún servidor",
+        "accountsTitle": "No pedimos cuentas",
+        "accountsBody": "Para usar cutbg no hace falta registrarse, iniciar sesión ni dar información personal. No recopilamos nombres, correos electrónicos ni datos de cuenta.",
+        "analyticsTitle": "Analítica",
+        "analyticsBody": "Usamos Umami, una herramienta de analítica sin cookies que gestionamos nosotros mismos en un servidor en Alemania, para saber qué herramientas se usan y cómo funciona el sitio. Cuenta páginas vistas y eventos de interacción anónimos (por ejemplo, qué herramienta se usó), junto con el sitio de procedencia, el navegador, el tipo de dispositivo y el país. No guarda direcciones IP, no instala cookies y los datos no se comparten con nadie. No usamos Google Analytics ni ninguna otra analítica de terceros. Umami nunca recibe tus imágenes ni el contenido de tus archivos.",
+        "cookiesTitle": "Cookies",
+        "cookiesBody": "cutbg no instala cookies. Algunas preferencias, como el tema claro/oscuro y tu último idioma, se guardan en el almacenamiento local de tu navegador, en tu dispositivo, y nunca se nos envían. Puedes borrarlas cuando quieras eliminando los datos del sitio en tu navegador.",
+        "adsTitle": "Publicidad",
+        "adsBody": "cutbg no muestra anuncios por ahora. Si más adelante añadimos publicidad para financiar las herramientas gratuitas, primero actualizaremos esta página, y las cookies publicitarias solo se instalarán con tu consentimiento.",
+        "contactTitle": "Contacto",
+        "contactBody": "¿Preguntas sobre privacidad? Escríbenos a través de la {link}. Esta política puede actualizarse ocasionalmente; la versión más reciente siempre está aquí.",
+        "contactLink": "página de contacto"
+      },
+      "contact": {
+        "metaTitle": "Contacto — cutbg",
+        "metaDesc": "Ponte en contacto con cutbg: comentarios, informes de errores, solicitudes de herramientas o preguntas sobre privacidad.",
+        "h1": "Contacto",
+        "intro": "¿Tienes comentarios, encontraste un error o quieres que añada una herramienta? Me encantaría saberlo: cutbg es un pequeño proyecto independiente y cada mensaje ayuda a darle forma.",
+        "emailTitle": "Correo electrónico",
+        "emailBody": "Escribe a {email} para comentarios, informes de errores, solicitudes de herramientas o preguntas sobre privacidad. Leo todos los mensajes.",
+        "includeTitle": "Qué incluir",
+        "includeBug": "Para un error: qué herramienta, tu navegador y qué pasó frente a lo que esperabas.",
+        "includeRequest": "Para una solicitud: qué herramienta o función te gustaría y para qué la usarías.",
+        "rather": "¿Prefieres ponerte manos a la obra?"
+      },
+      "alt": {
+        "metaTitle": "Alternativa gratis a {competitor} — Privada e ilimitada",
+        "metaDesc": "¿Buscas una alternativa gratis a {competitor}? cutbg lo hace en tu navegador: sin subir archivos, sin registro y sin límites. Mira la comparación honesta lado a lado.",
+        "eyebrow": "Alternativa gratuita",
+        "h1": "Una alternativa gratis y privada a {competitor}",
+        "tryFree": "Prueba {tool} gratis",
+        "vs": "cutbg vs {competitor}",
+        "whyTitle": "Por qué elegir cutbg",
+        "theyWinTitle": "En qué {competitor} sigue siendo mejor",
+        "ready": "¿Listo para probar la opción gratuita y privada?",
+        "open": "Abrir {tool}",
+        "faq": "Preguntas frecuentes"
+      },
+      "alts": {
+        "remove-bg": {
+          "toolLabel": "Quitar fondo",
+          "intro": "remove.bg popularizó la eliminación de fondos con un clic, pero el resultado gratuito de su web está limitado a 0,25 megapíxeles (unos 625 × 400), y el sitio independiente y la API de autoservicio cierran el 1 de diciembre de 2026, cuando el servicio pase a Canva. cutbg hace un recorte con IA por completo en tu navegador: hasta 16 megapíxeles, gratis, sin subir archivos, sin registro y sin créditos.",
+          "introClosed": "remove.bg popularizó la eliminación de fondos con un clic, pero el resultado gratuito de su web estaba limitado a 0,25 megapíxeles (unos 625 × 400), y el sitio independiente y la API de autoservicio cerraron el 1 de diciembre de 2026, cuando el servicio pasó a Canva. cutbg hace un recorte con IA por completo en tu navegador: hasta 16 megapíxeles, gratis, sin subir archivos, sin registro y sin créditos.",
+          "rows": [
+            {
+              "label": "Precio",
+              "cutbg": "Gratis, ilimitado",
+              "them": "Gratis hasta 0,25 MP, créditos de pago por encima"
+            },
+            {
+              "label": "Resolución del resultado",
+              "cutbg": "Hasta 16 MP, gratis",
+              "them": "0,25 MP gratis, hasta 50 MP de pago"
+            },
+            {
+              "label": "Archivos subidos a un servidor",
+              "cutbg": "No: funciona en tu navegador",
+              "them": "Sí"
+            },
+            {
+              "label": "Registro obligatorio",
+              "cutbg": "No",
+              "them": "Para créditos, API y apps"
+            },
+            {
+              "label": "Fondo personalizado",
+              "cutbg": "Sí",
+              "them": "Sí"
+            },
+            {
+              "label": "API para desarrolladores",
+              "cutbg": "No",
+              "them": "Hasta el 1 dic. 2026, luego vía Leonardo.Ai"
+            }
+          ],
+          "whyUs": [
+            "Recortes de hasta 16 megapíxeles gratis, sin sistema de créditos",
+            "Tu foto nunca sale de tu dispositivo: el modelo se ejecuta localmente",
+            "Sin cuenta, sin marca de agua y sin límite diario",
+            "Elige un fondo transparente, blanco, negro o personalizado justo después"
+          ],
+          "theyWin": "La versión de pago de remove.bg llega a 50 megapíxeles (cutbg reduce todo lo que supere 16 MP) y tiene procesamiento masivo y una API. A partir del 1 de diciembre de 2026 eso sigue en Canva (eliminación masiva) y Leonardo.Ai (API). Para procesamiento automatizado en servidor a gran escala, son la mejor opción.",
+          "faq": [
+            {
+              "q": "¿cutbg es realmente gratis para imágenes de alta resolución?",
+              "a": "Sí. No hay créditos: el recorte sale al tamaño completo de tu imagen hasta 16 megapíxeles y 4096 px en el lado largo; las fotos más grandes se reducen a ese tamaño, gratis. El resultado gratuito de remove.bg es de 0,25 MP."
+            },
+            {
+              "q": "¿cutbg sube mi foto como hace remove.bg?",
+              "a": "No. El modelo de eliminación de fondo se ejecuta por completo en tu navegador, así que la imagen nunca sale de tu dispositivo."
+            }
+          ]
+        },
+        "tinypng": {
+          "toolLabel": "Comprimir imagen",
+          "intro": "TinyPNG es la opción habitual para reducir archivos PNG y JPG, pero sube tus imágenes a sus servidores y la herramienta web gratuita te limita a 20 imágenes de 5 MB cada una. cutbg comprime en tu navegador sin subir nada, sin límite de cantidad, y te permite apuntar a un tamaño exacto, como 100 KB.",
+          "rows": [
+            {
+              "label": "Precio",
+              "cutbg": "Gratis, ilimitado",
+              "them": "Gratis hasta 20 archivos / 5 MB cada uno"
+            },
+            {
+              "label": "Archivos subidos a un servidor",
+              "cutbg": "No: funciona en tu navegador",
+              "them": "Sí, se guardan hasta 48 horas"
+            },
+            {
+              "label": "Comprimir a un tamaño exacto",
+              "cutbg": "Sí",
+              "them": "No"
+            },
+            {
+              "label": "Compresión por lotes",
+              "cutbg": "Sí",
+              "them": "20 imágenes a la vez en la herramienta web gratuita"
+            },
+            {
+              "label": "Registro obligatorio",
+              "cutbg": "No",
+              "them": "Para la API / límites más altos"
+            },
+            {
+              "label": "API y plugins para CMS",
+              "cutbg": "No",
+              "them": "Sí"
+            }
+          ],
+          "whyUs": [
+            "Sin límite de 20 imágenes ni de 5 MB: comprime todas las que quieras",
+            "Apunta a un tamaño exacto (10 KB … 5 MB) para cumplir cualquier límite de subida",
+            "Las imágenes se comprimen localmente y nunca se suben",
+            "Gratis, sin cuenta y sin marca de agua"
+          ],
+          "theyWin": "TinyPNG convierte los PNG en imágenes de paleta de 8 bits (256 colores), una compresión más agresiva para logotipos y gráficos planos que el modo PNG de cutbg, que conserva miles de colores con el ajuste predeterminado; además exporta a AVIF y JPEG XL. Su API (500 compresiones gratis al mes) y su plugin oficial para WordPress encajan mejor que una herramienta de navegador en pasos de compilación automatizados y sitios web.",
+          "faq": [
+            {
+              "q": "¿Puede cutbg comprimir a un tamaño concreto en KB como TinyPNG?",
+              "a": "Sí: cutbg tiene páginas específicas para comprimir a 100 KB, 200 KB, 1 MB y más, algo que la herramienta gratuita de TinyPNG no ofrece."
+            },
+            {
+              "q": "¿Hay límites de subida como los 20 archivos de TinyPNG?",
+              "a": "No. Como la compresión se hace en tu navegador, no hay límite de archivos ni de tamaño por lote."
+            }
+          ]
+        },
+        "ilovepdf": {
+          "toolLabel": "las herramientas PDF",
+          "intro": "iLovePDF es una suite PDF completa, pero cada tarea sube tu documento a sus servidores, y el plan gratuito limita cada tarea (25 archivos por unión, por ejemplo) y reserva el OCR para Premium. Para los trabajos habituales (unir, dividir, comprimir, firmar y convertir PDF a imágenes), cutbg funciona por completo en tu navegador, así que los documentos sensibles nunca salen de tu dispositivo.",
+          "rows": [
+            {
+              "label": "Precio",
+              "cutbg": "Gratis, ilimitado",
+              "them": "Gratis con límites, Premium desde 4 $/mes"
+            },
+            {
+              "label": "Archivos subidos a un servidor",
+              "cutbg": "No: funciona en tu navegador",
+              "them": "Sí, se borran en 2 horas"
+            },
+            {
+              "label": "Unir / dividir / PDF↔imagen",
+              "cutbg": "Sí",
+              "them": "Sí"
+            },
+            {
+              "label": "Registro obligatorio",
+              "cutbg": "No",
+              "them": "No para las herramientas gratis; los límites dependen de la cuenta"
+            },
+            {
+              "label": "Límites del plan gratuito",
+              "cutbg": "Ninguno (la memoria de tu dispositivo)",
+              "them": "Por tarea, p. ej. 25 archivos / 100 MB por unión"
+            },
+            {
+              "label": "OCR y PDF a Word",
+              "cutbg": "No disponible",
+              "them": "Sí (el OCR es Premium)"
+            }
+          ],
+          "whyUs": [
+            "Une, divide y convierte PDF sin subirlos: privacidad real para contratos, documentos de identidad y extractos",
+            "Sin límite diario de tareas y sin cuenta",
+            "Gratis, sin marca de agua en el resultado",
+            "Una vez cargada la página, el trabajo no necesita conexión: pruébalo en modo avión"
+          ],
+          "theyWin": "iLovePDF es una suite mucho más amplia: PDF a Word/Excel/PowerPoint, OCR, censura de contenido, PDF/A, firmas electrónicas con iLoveSign y apps de escritorio y móvil. Si necesitas un Word editable a partir de un PDF o texto buscable a partir de un escaneo, hace lo que cutbg no puede.",
+          "faq": [
+            {
+              "q": "¿Es cutbg una alternativa privada a iLovePDF?",
+              "a": "Sí: las tareas PDF que admite se ejecutan por completo en tu navegador, así que tus documentos nunca se suben, a diferencia de iLovePDF."
+            },
+            {
+              "q": "¿Qué herramientas PDF tiene cutbg?",
+              "a": "Unir, dividir, comprimir, rotar y firmar PDF, eliminar páginas, añadir números de página, PDF a JPG/PNG y JPG u otras imágenes a PDF: todo gratis y en el lado del cliente."
+            }
+          ]
+        },
+        "smallpdf": {
+          "toolLabel": "las herramientas PDF",
+          "intro": "Smallpdf está muy pulido, pero su plan gratuito pone un límite diario de descargas en la mayoría de herramientas y cada archivo va a sus servidores. cutbg se encarga de los trabajos PDF cotidianos (dividir, unir, comprimir, firmar y PDF a imagen) en tu navegador, sin límite diario y sin subir nada.",
+          "rows": [
+            {
+              "label": "Precio",
+              "cutbg": "Gratis, ilimitado",
+              "them": "Gratis con límites diarios, Pro de pago"
+            },
+            {
+              "label": "Archivos subidos a un servidor",
+              "cutbg": "No: funciona en tu navegador",
+              "them": "Sí, se borran tras 1 hora"
+            },
+            {
+              "label": "Límite diario de tareas",
+              "cutbg": "Ninguno",
+              "them": "Límite diario de descargas en el plan gratuito"
+            },
+            {
+              "label": "Registro obligatorio",
+              "cutbg": "No",
+              "them": "Para la prueba de Pro y el almacenamiento"
+            },
+            {
+              "label": "Dividir / unir / PDF↔imagen",
+              "cutbg": "Sí",
+              "them": "Sí"
+            },
+            {
+              "label": "OCR, compresión, firma electrónica",
+              "cutbg": "Compresión y firma dibujada; sin OCR",
+              "them": "Sí (la compresión fuerte es Pro)"
+            }
+          ],
+          "whyUs": [
+            "Sin muro diario de descargas: úsalo tanto como quieras",
+            "Los documentos se procesan localmente y nunca se suben",
+            "Gratis, sin cuenta y sin marca de agua",
+            "Rápido: sin ida y vuelta de subida y descarga a un servidor"
+          ],
+          "theyWin": "Smallpdf tiene OCR, edición de texto dentro del PDF, conversiones a Office, compresión fuerte, solicitudes de firma a través de Sign.com y almacenamiento en la nube. Para esas funciones y la conversión intensiva de documentos, su plan de pago es más completo.",
+          "faq": [
+            {
+              "q": "¿Tiene cutbg el límite diario de Smallpdf?",
+              "a": "No. Como todo funciona en tu navegador, no hay límite de tareas por día."
+            },
+            {
+              "q": "¿Se sube mi PDF como en Smallpdf?",
+              "a": "No: el PDF se procesa en tu dispositivo y nunca se envía a un servidor."
+            }
+          ]
+        },
+        "iloveimg": {
+          "toolLabel": "las herramientas de imagen",
+          "intro": "iLoveIMG reúne redimensionar, comprimir, recortar y convertir, pero sube tus imágenes y limita el plan gratuito (30 imágenes por lote, 6 MB por foto para quitar el fondo). cutbg ofrece las mismas herramientas de imagen cotidianas, además de eliminar metadatos, un visor EXIF y herramientas PDF, funcionando por completo en tu navegador, sin subir archivos y sin registro.",
+          "rows": [
+            {
+              "label": "Precio",
+              "cutbg": "Gratis, ilimitado",
+              "them": "Gratis con límites, Premium desde 4 $/mes"
+            },
+            {
+              "label": "Archivos subidos a un servidor",
+              "cutbg": "No: funciona en tu navegador",
+              "them": "Sí, se borran en 2 horas"
+            },
+            {
+              "label": "Redimensionar / comprimir / recortar / convertir",
+              "cutbg": "Sí",
+              "them": "Sí"
+            },
+            {
+              "label": "Eliminación de fondo",
+              "cutbg": "Sí, sin límite de tamaño de archivo",
+              "them": "Sí, 6 MB por archivo"
+            },
+            {
+              "label": "Registro obligatorio",
+              "cutbg": "No",
+              "them": "No para las herramientas gratis; los límites dependen de la cuenta"
+            },
+            {
+              "label": "Número de herramientas",
+              "cutbg": "27 (imagen + PDF)",
+              "them": "13 herramientas de imagen"
+            }
+          ],
+          "whyUs": [
+            "Las mismas herramientas básicas, más eliminación de fondo, eliminación de metadatos y herramientas PDF",
+            "No se sube nada: cada herramienta funciona en tu dispositivo",
+            "Gratis, sin cuenta, sin marca de agua y sin límite diario",
+            "27 herramientas de imagen y PDF en un solo lugar, todas en el lado del cliente"
+          ],
+          "theyWin": "iLoveIMG tiene herramientas que a cutbg le faltan: un ampliador con IA, un editor de fotos, un generador de memes y HTML a imagen. Importa desde Google Drive y Dropbox, y Premium sube los lotes de 30 a 120 imágenes por tarea.",
+          "faq": [
+            {
+              "q": "¿Es cutbg una alternativa gratuita a iLoveIMG?",
+              "a": "Sí: cubre redimensionar, comprimir, recortar, convertir y más, gratis y sin subir tus imágenes."
+            },
+            {
+              "q": "¿Hace cutbg eliminación de fondo como iLoveIMG?",
+              "a": "Sí, gratis: el recorte se realiza en tu navegador, sin el límite de 6 MB por archivo. Las fotos de más de 16 megapíxeles se reducen primero a ese tamaño."
+            }
+          ]
+        }
+      },
+      "donate": {
+        "metaTitle": "Donar — cutbg",
+        "metaDesc": "Apoya cutbg con cripto: USDT, Bitcoin, Ethereum o Litecoin. Las herramientas siguen siendo gratis y sin registro.",
+        "h1": "Apoya cutbg",
+        "intro": "Si cutbg te ahorró tiempo, puedes apoyarlo con cripto: escanea un código con tu monedero o copia la dirección. Gracias — las herramientas seguirán siendo gratis de todos modos.",
+        "network": "Envía solo la moneda y la red indicadas en la tarjeta. Lo que se envía por otra red puede perderse.",
+        "qrAlt": "Código QR de la dirección {name}"
+      }
+    },
+    "qr": {
+      "typeLabel": "Tipo de código QR",
+      "types": {
+        "url": "Enlace",
+        "text": "Texto",
+        "wifi": "Wi-Fi",
+        "vcard": "Contacto",
+        "email": "Email",
+        "sms": "SMS"
+      },
+      "url": "Dirección web",
+      "text": "Texto",
+      "textPh": "Cualquier texto: una nota, un número de serie, un mensaje corto",
+      "ssid": "Nombre de la red (SSID)",
+      "password": "Contraseña",
+      "security": "Seguridad",
+      "secNone": "Ninguna (red abierta)",
+      "hidden": "Red oculta",
+      "firstName": "Nombre",
+      "lastName": "Apellidos",
+      "phone": "Teléfono",
+      "email": "Email",
+      "company": "Empresa",
+      "jobTitle": "Cargo",
+      "website": "Sitio web",
+      "address": "Dirección",
+      "to": "Enviar a (dirección de email)",
+      "subject": "Asunto",
+      "body": "Mensaje",
+      "message": "Mensaje",
+      "empty": "Rellena los campos y el código aparecerá aquí",
+      "previewAlt": "Vista previa del código QR",
+      "tooLong": "Demasiados datos para un solo código QR. Acorta el texto o baja la corrección de errores.",
+      "warnInverted": "El código es más claro que el fondo, y muchos lectores no pueden leerlo así. Usa un código oscuro sobre fondo claro.",
+      "warnLow": "Poco contraste entre el código y el fondo: puede que no se escanee, sobre todo impreso.",
+      "static": "Código estático: funciona mientras funcione su contenido",
+      "style": "Estilo",
+      "fg": "Color del código",
+      "bg": "Fondo",
+      "margin": "Margen",
+      "ecc": "Corrección de errores",
+      "eccLogo": "en H por el logo",
+      "logo": "Logo",
+      "logoAdd": "Añadir logo",
+      "logoChange": "Cambiar logo",
+      "logoRemove": "Quitar",
+      "logoError": "No se pudo leer esta imagen."
+    },
+    "search": {
+      "label": "Buscar herramientas",
+      "placeholder": "Buscar herramientas…",
+      "open": "Buscar herramientas",
+      "close": "Cerrar búsqueda",
+      "noResults": "Ninguna herramienta coincide con «{q}».",
+      "count": "Herramientas encontradas: {n}",
+      "kw": {
+        "remove-background": "fondo, quitar fondo, borrar fondo, eliminar fondo, recortar persona, fondo transparente, sin fondo, fondo blanco, removedor",
+        "compress-image": "comprimir, reducir peso, bajar peso, achicar, aligerar, optimizar foto, tamaño de archivo, menos kb",
+        "heic-to-jpg": "heic a jpg, fotos de iphone, convertir heic, abrir heic, pasar a jpg, formato apple",
+        "convert-image": "convertir, cambiar formato, convertidor, pasar a png, pasar a jpg, transformar imagen",
+        "resize-image": "redimensionar, cambiar tamaño, tamaño, medidas, dimensiones, ancho, alto, píxeles, escalar, agrandar, foto carnet",
+        "remove-metadata": "metadatos, borrar exif, ubicación, privacidad, datos ocultos, limpiar foto, quitar gps",
+        "favicon-generator": "favicon, icono web, icono del sitio, icono de página, crear icono, ícono",
+        "image-to-pdf": "imagen a pdf, foto a pdf, convertir a pdf, pasar a pdf, crear pdf, documento",
+        "crop-image": "recortar, cortar, encuadrar, relación de aspecto, cuadrado, quitar bordes",
+        "rotate-image": "rotar, girar, voltear, espejo, invertir, dar la vuelta, orientación",
+        "color-picker": "color, selector de color, cuentagotas, código de color, hexadecimal, paleta, sacar color",
+        "image-to-base64": "base64, codificar, incrustar, cadena, código de imagen",
+        "circle-crop": "círculo, redondo, circular, foto de perfil, avatar redondo, recortar en círculo",
+        "pixelate-image": "desenfocar, difuminar, pixelar, censurar, ocultar cara, mosaico, tapar matrícula, borroso",
+        "watermark-image": "marca de agua, sello, firma en foto, derechos de autor, proteger fotos, texto sobre imagen",
+        "merge-pdf": "unir pdf, juntar pdf, combinar pdf, fusionar, agrupar, un solo pdf",
+        "split-pdf": "dividir pdf, separar pdf, partir pdf, extraer páginas, cortar pdf",
+        "pdf-to-jpg": "pdf a jpg, pdf a imagen, convertir pdf, pasar pdf a foto, sacar imágenes",
+        "pdf-to-png": "pdf a png, pdf a imagen, convertir pdf, exportar páginas, pdf transparente",
+        "jpg-to-pdf": "jpg a pdf, foto a pdf, imagen a pdf, convertir a pdf, escanear",
+        "rotate-pdf": "rotar pdf, girar pdf, girar páginas, horizontal, vertical, orientación",
+        "sign-pdf": "firmar, firma, firma digital, firma electrónica, rubricar, firmar documento",
+        "compress-pdf": "comprimir pdf, reducir pdf, bajar peso pdf, achicar pdf, pdf pesado, optimizar pdf",
+        "delete-pdf-pages": "eliminar páginas, borrar páginas, quitar páginas, suprimir hojas",
+        "add-page-numbers": "numerar páginas, números de página, paginar, numeración, foliar",
+        "instagram-grid": "cuadrícula, mosaico instagram, dividir foto, feed, puzzle, carrusel, panorámica",
+        "exif-viewer": "exif, ver metadatos, datos de la foto, cámara, fecha de la foto, ubicación, lector",
+        "qr-code-generator": "código qr, crear qr, generar qr, qr wifi, código de barras, enlace qr"
+      }
+    }
+  },
+  "presetUse": {
+    "10kb": "para firmas escaneadas y avatares diminutos",
+    "20kb": "para subir firmas e iconos pequeños",
+    "100kb": "para formularios de empleo, exámenes y trámites",
+    "250kb": "para portales y anuncios en marketplaces",
+    "1mb": "para formularios y adjuntos de correo",
+    "2mb": "para portales de documentos y solicitudes",
+    "5mb": "para adjuntos de correo sin perder calidad"
+  },
+  "pwa": {
+    "install": "Instalar app",
+    "iosTitle": "Instalar cutbg",
+    "iosSteps": "En Safari, toca Compartir y luego «Añadir a pantalla de inicio». cutbg se abrirá como una app y las páginas ya visitadas funcionarán sin conexión.",
+    "gotIt": "Entendido",
+    "share": {
+      "title": "Compartido con cutbg",
+      "received": "Archivos recibidos: {n}",
+      "none": "No se encontraron archivos compartidos. Comparte una foto o un PDF con cutbg desde tu galería, o elige una herramienta.",
+      "images": "Herramientas de imagen",
+      "pdfs": "Herramientas PDF"
+    }
+  }
+}
