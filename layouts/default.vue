@@ -117,6 +117,8 @@ const related = computed(() =>
           <NuxtLink :to="localePath('/contact')" class="link-accent transition-colors">{{ t('ui.site.nav.contact') }}</NuxtLink>
           <NuxtLink :to="localePath('/donate')" class="link-accent transition-colors">{{ t('ui.site.nav.donate') }}</NuxtLink>
           <NuxtLink :to="localePath('/blog')" class="link-accent transition-colors">{{ t('blog.title') }}</NuxtLink>
+          <!-- Исходники: AGPL-3.0 требует ссылку на код того, что работает на сайте (зеркало — publish-public.yml). -->
+          <a href="https://github.com/bl3ndd/cutbg" target="_blank" rel="noopener" class="link-accent transition-colors">GitHub · AGPL-3.0</a>
         </nav>
         <p class="mt-5 text-xs text-[color:var(--muted-2)]">{{ t('footer.tagline') }}</p>
         <!-- Бейдж Fazier — их условие бесплатного запуска с dofollow-ссылкой (11.11.2026).
