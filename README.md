@@ -2,19 +2,19 @@
 
 # cutbg
 
-**Image & PDF tools that never upload your files.**
+**Fit photos and PDFs to any upload form — without uploading them anywhere.**
 
-Remove backgrounds, compress to an exact size, convert HEIC, merge and sign PDFs — all inside your browser.
+Compress to an exact size, resize for a passport or ID, remove a background, turn iPhone HEIC into JPG, merge or sign a PDF. Everything runs on your device.
 
 [**Open cutbg.org →**](https://www.cutbg.org)
 
-[![License: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-blue.svg)](LICENSE)
-[![Website](https://img.shields.io/badge/web-cutbg.org-6366f1.svg)](https://www.cutbg.org)
-![Languages](https://img.shields.io/badge/languages-17-22d3ee.svg)
+[![License: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-b31763.svg)](LICENSE)
+[![Website](https://img.shields.io/badge/web-cutbg.org-b31763.svg)](https://www.cutbg.org)
+![Languages](https://img.shields.io/badge/languages-17-555.svg)
 ![Nuxt 3](https://img.shields.io/badge/Nuxt-3-00dc82.svg)
 ![No upload](https://img.shields.io/badge/files-never%20uploaded-success.svg)
 
-<img src="docs/1-home.png" alt="cutbg home page" width="820">
+<img src="docs/home.png" alt="cutbg home page" width="820">
 
 </div>
 
@@ -43,12 +43,14 @@ Available in 17 languages, works on phones and installs as an app (PWA, works of
 
 <table>
 <tr>
-<td><img src="docs/4-bg.png" alt="Background removal on your device"></td>
-<td><img src="docs/2-compress.png" alt="Compress to an exact size"></td>
+<td width="72%"><img src="docs/remove-bg.png" alt="Background removal running in the browser"><br><sub>Background removal — the model runs on your device</sub></td>
+<td rowspan="3" valign="top"><img src="docs/mobile.png" alt="cutbg on a phone"><br><sub>Works on phones, installs as an app</sub></td>
 </tr>
 <tr>
-<td><img src="docs/3-pdf.png" alt="Private PDF tools"></td>
-<td><img src="docs/5-mobile.png" alt="Installable app, 17 languages"></td>
+<td><img src="docs/compress.png" alt="Compress an image to an exact size"><br><sub>Compress to an exact size for upload forms</sub></td>
+</tr>
+<tr>
+<td><img src="docs/pdf.png" alt="Merge PDF files privately"><br><sub>PDF tools — nothing leaves your computer</sub></td>
 </tr>
 </table>
 
