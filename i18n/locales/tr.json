@@ -1190,6 +1190,7 @@
         "freeBody": "İşleme senin cihazında yapıldığı için karşılanacak bir sunucu faturası yok. Bu yüzden cutbg gerçekten ücretsiz kalabiliyor — filigran yok, kayıt yok, ücretli yükseltme duvarı yok. Site, rahatsız etmeyen reklamlarla destekleniyor.",
         "whoTitle": "Kim yaptı",
         "whoBody": "cutbg bağımsız bir geliştirici tarafından geliştirilip sürdürülüyor. Küçük ve odaklı bir proje — bir araç eksikse ya da bir şey bozuksa bana ulaşmanın en hızlı yolu {link}.",
+        "whoGithub": "Geliştiriciyi {github} üzerinde bulabilirsiniz.",
         "contactLink": "iletişim sayfası",
         "openTitle": "Açık kaynak",
         "openBody": "cutbg'nin kodu {github} üzerinde açık kaynaktır (AGPL-3.0). Her aracın tam olarak ne yaptığını okuyabilir, dosyalarınızın hiçbir yere gönderilmediğini tarayıcınızın geliştirici araçlarında kendiniz kontrol edebilirsiniz.",

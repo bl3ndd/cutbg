@@ -1226,6 +1226,7 @@
         "freeBody": "Omdat de verwerking op je apparaat gebeurt, is er geen serverrekening te betalen. Daarom kan cutbg echt gratis blijven — geen watermerk, geen account, geen betaalmuur. De site wordt ondersteund door onopvallende advertenties.",
         "whoTitle": "Wie het maakt",
         "whoBody": "cutbg wordt gebouwd en onderhouden door een onafhankelijke ontwikkelaar. Het is een klein, gericht project — als er een tool ontbreekt of iets kapot is, bereik je me het snelst via de {link}.",
+        "whoGithub": "De ontwikkelaar vind je op {github}.",
         "contactLink": "contactpagina",
         "openTitle": "Open source",
         "openBody": "De code van cutbg is open source (AGPL-3.0) op {github}. Je kunt precies lezen wat elk hulpmiddel doet en in de ontwikkelaarstools van je browser controleren dat je bestanden nergens naartoe worden gestuurd.",

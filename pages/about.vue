@@ -26,6 +26,9 @@ useHead(() => ({
       <i18n-t keypath="ui.site.about.whoBody" tag="p" scope="global">
         <template #link><NuxtLink :to="localePath('/contact')" class="text-[color:var(--accent)]">{{ t('ui.site.about.contactLink') }}</NuxtLink></template>
       </i18n-t>
+      <i18n-t keypath="ui.site.about.whoGithub" tag="p" scope="global">
+        <template #github><a href="https://github.com/bl3ndd" target="_blank" rel="noopener me" class="text-[color:var(--accent)]">GitHub (bl3ndd)</a></template>
+      </i18n-t>
 
       <h2>{{ t('ui.site.about.openTitle') }}</h2>
       <i18n-t keypath="ui.site.about.openBody" tag="p" scope="global">

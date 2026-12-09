@@ -829,6 +829,7 @@
         "freeBody": "Because the processing happens on your device, there is no server bill to cover. That's why cutbg can stay genuinely free — no watermark, no sign-up, no upsell wall. The site is supported by unobtrusive advertising.",
         "whoTitle": "Who made it",
         "whoBody": "cutbg is built and maintained by an independent developer. It's a small, focused project — if a tool is missing or something's broken, the fastest way to reach out is the {link}.",
+        "whoGithub": "The developer is on {github}.",
         "contactLink": "contact page",
         "openTitle": "Open source",
         "openBody": "cutbg's code is open source (AGPL-3.0) on {github}. You can read exactly what each tool does and check in your browser's developer tools that your files are never sent anywhere.",

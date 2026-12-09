@@ -1226,6 +1226,7 @@
         "freeBody": "Como el procesamiento ocurre en tu dispositivo, no hay factura de servidores que pagar. Por eso cutbg puede seguir siendo realmente gratis: sin marca de agua, sin registro y sin muros de pago. El sitio se financia con publicidad discreta.",
         "whoTitle": "Quién lo hizo",
         "whoBody": "cutbg lo crea y mantiene un desarrollador independiente. Es un proyecto pequeño y enfocado: si falta una herramienta o algo no funciona, la forma más rápida de escribir es la {link}.",
+        "whoGithub": "Puedes encontrar al desarrollador en {github}.",
         "contactLink": "página de contacto",
         "openTitle": "Código abierto",
         "openBody": "El código de cutbg es abierto (AGPL-3.0) y está en {github}. Puedes leer exactamente qué hace cada herramienta y comprobar en las herramientas de desarrollo de tu navegador que tus archivos nunca se envían a ningún sitio.",

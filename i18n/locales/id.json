@@ -1208,6 +1208,7 @@
         "freeBody": "Karena pemrosesan terjadi di perangkat kamu, tidak ada tagihan server yang harus ditanggung. Itulah mengapa cutbg bisa tetap benar-benar gratis — tanpa watermark, tanpa daftar, tanpa tembok berbayar. Situs ini didukung oleh iklan yang tidak mengganggu.",
         "whoTitle": "Siapa pembuatnya",
         "whoBody": "cutbg dibuat dan dikelola oleh seorang pengembang independen. Ini proyek kecil yang fokus — jika ada alat yang kurang atau sesuatu rusak, cara tercepat untuk menghubungi adalah melalui {link}.",
+        "whoGithub": "Pengembangnya ada di {github}.",
         "contactLink": "halaman kontak",
         "openTitle": "Sumber terbuka",
         "openBody": "Kode cutbg bersifat sumber terbuka (AGPL-3.0) di {github}. Anda bisa membaca persis apa yang dilakukan setiap alat dan memeriksa di developer tools browser bahwa file Anda tidak pernah dikirim ke mana pun.",

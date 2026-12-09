@@ -1226,6 +1226,7 @@
         "freeBody": "Poiché l'elaborazione avviene sul tuo dispositivo, non c'è nessun costo di server da coprire. Per questo cutbg può restare davvero gratuito — nessuna filigrana, nessuna registrazione, nessun muro a pagamento. Il sito è sostenuto da pubblicità discreta.",
         "whoTitle": "Chi l'ha creato",
         "whoBody": "cutbg è creato e mantenuto da uno sviluppatore indipendente. È un progetto piccolo e mirato — se manca uno strumento o qualcosa non funziona, il modo più rapido per scrivermi è la {link}.",
+        "whoGithub": "Lo sviluppatore è su {github}.",
         "contactLink": "pagina dei contatti",
         "openTitle": "Open source",
         "openBody": "Il codice di cutbg è open source (AGPL-3.0) su {github}. Puoi leggere esattamente cosa fa ogni strumento e verificare negli strumenti per sviluppatori del browser che i tuoi file non vengono mai inviati da nessuna parte.",
