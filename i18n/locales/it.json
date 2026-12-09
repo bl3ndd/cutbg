@@ -1223,7 +1223,7 @@
         "whyTitle": "Perché esiste",
         "whyBody": "La maggior parte degli strumenti per immagini online carica le tue foto sui propri server per elaborarle. Questo significa che le tue foto personali, gli screenshot e i documenti finiscono sul computer di qualcun altro. cutbg è nato per fare l'opposto: ogni strumento funziona sul tuo dispositivo usando le moderne API del browser, quindi i tuoi file non lo lasciano mai. È più veloce, non ci sono code di caricamento e non devi rinunciare alla privacy.",
         "freeTitle": "Perché è gratis",
-        "freeBody": "Poiché l'elaborazione avviene sul tuo dispositivo, non c'è nessun costo di server da coprire. Per questo cutbg può restare davvero gratuito — nessuna filigrana, nessuna registrazione, nessun muro a pagamento. Il sito è sostenuto da pubblicità discreta.",
+        "freeBody": "Poiché l'elaborazione avviene sul tuo dispositivo, non c'è nessun costo di server da coprire. Per questo cutbg può restare davvero gratuito — nessuna filigrana, nessuna registrazione, nessun muro a pagamento. Oggi non ci sono annunci; i piccoli costi di hosting sono coperti dalle donazioni. Se questo cambierà, gli eventuali annunci resteranno discreti.",
         "whoTitle": "Chi l'ha creato",
         "whoBody": "cutbg è creato e mantenuto da uno sviluppatore indipendente. È un progetto piccolo e mirato — se manca uno strumento o qualcosa non funziona, il modo più rapido per scrivermi è la {link}.",
         "whoGithub": "Lo sviluppatore è su {github}.",

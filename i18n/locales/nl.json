@@ -1223,7 +1223,7 @@
         "whyTitle": "Waarom het bestaat",
         "whyBody": "De meeste online beeldtools uploaden je foto's naar hun servers om ze te verwerken. Je persoonlijke foto's, screenshots en documenten reizen dus naar de computer van iemand anders. cutbg is gemaakt om het tegenovergestelde te doen: elke tool draait op je eigen apparaat met moderne browser-API's, zodat je bestanden het nooit verlaten. Het is sneller, er zijn geen uploadwachtrijen en je levert niets in op privacy.",
         "freeTitle": "Waarom het gratis is",
-        "freeBody": "Omdat de verwerking op je apparaat gebeurt, is er geen serverrekening te betalen. Daarom kan cutbg echt gratis blijven — geen watermerk, geen account, geen betaalmuur. De site wordt ondersteund door onopvallende advertenties.",
+        "freeBody": "Omdat de verwerking op je apparaat gebeurt, is er geen serverrekening te betalen. Daarom kan cutbg echt gratis blijven — geen watermerk, geen account, geen betaalmuur. Er zijn nu geen advertenties; de kleine hostingkosten worden gedekt door donaties. Als dat verandert, blijven advertenties onopvallend.",
         "whoTitle": "Wie het maakt",
         "whoBody": "cutbg wordt gebouwd en onderhouden door een onafhankelijke ontwikkelaar. Het is een klein, gericht project — als er een tool ontbreekt of iets kapot is, bereik je me het snelst via de {link}.",
         "whoGithub": "De ontwikkelaar vind je op {github}.",

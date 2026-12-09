@@ -1205,7 +1205,7 @@
         "whyTitle": "Mengapa ada",
         "whyBody": "Sebagian besar alat gambar online mengunggah foto kamu ke server mereka untuk diproses. Artinya, foto pribadi, tangkapan layar, dan dokumen kamu berpindah ke komputer orang lain. cutbg dibuat untuk melakukan sebaliknya: setiap alat berjalan di perangkat kamu sendiri menggunakan API browser modern, jadi file kamu tidak pernah meninggalkannya. Lebih cepat, tanpa antrean unggah, dan tanpa mengorbankan privasi.",
         "freeTitle": "Mengapa gratis",
-        "freeBody": "Karena pemrosesan terjadi di perangkat kamu, tidak ada tagihan server yang harus ditanggung. Itulah mengapa cutbg bisa tetap benar-benar gratis — tanpa watermark, tanpa daftar, tanpa tembok berbayar. Situs ini didukung oleh iklan yang tidak mengganggu.",
+        "freeBody": "Karena pemrosesan terjadi di perangkat kamu, tidak ada tagihan server yang harus ditanggung. Itulah mengapa cutbg bisa tetap benar-benar gratis — tanpa watermark, tanpa daftar, tanpa tembok berbayar. Saat ini tidak ada iklan; biaya hosting yang kecil ditutup dari donasi. Jika itu berubah, iklan akan tetap tidak mengganggu.",
         "whoTitle": "Siapa pembuatnya",
         "whoBody": "cutbg dibuat dan dikelola oleh seorang pengembang independen. Ini proyek kecil yang fokus — jika ada alat yang kurang atau sesuatu rusak, cara tercepat untuk menghubungi adalah melalui {link}.",
         "whoGithub": "Pengembangnya ada di {github}.",

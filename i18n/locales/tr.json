@@ -1187,7 +1187,7 @@
         "whyTitle": "Neden var",
         "whyBody": "Çoğu çevrimiçi görsel aracı, fotoğraflarını işlemek için kendi sunucularına yükler. Bu da kişisel fotoğraflarının, ekran görüntülerinin ve belgelerinin başka birinin bilgisayarına gitmesi demektir. cutbg bunun tam tersini yapmak için geliştirildi: her araç modern tarayıcı API'leriyle kendi cihazında çalışır, böylece dosyaların cihazından hiç çıkmaz. Daha hızlıdır, yükleme kuyruğu yoktur ve gizlilikten taviz vermezsin.",
         "freeTitle": "Nasıl ücretsiz",
-        "freeBody": "İşleme senin cihazında yapıldığı için karşılanacak bir sunucu faturası yok. Bu yüzden cutbg gerçekten ücretsiz kalabiliyor — filigran yok, kayıt yok, ücretli yükseltme duvarı yok. Site, rahatsız etmeyen reklamlarla destekleniyor.",
+        "freeBody": "İşleme senin cihazında yapıldığı için karşılanacak bir sunucu faturası yok. Bu yüzden cutbg gerçekten ücretsiz kalabiliyor — filigran yok, kayıt yok, ücretli yükseltme duvarı yok. Şu anda reklam yok; küçük barındırma masrafları bağışlarla karşılanıyor. Bu değişirse, reklamlar rahatsız etmeyecek şekilde kalacak.",
         "whoTitle": "Kim yaptı",
         "whoBody": "cutbg bağımsız bir geliştirici tarafından geliştirilip sürdürülüyor. Küçük ve odaklı bir proje — bir araç eksikse ya da bir şey bozuksa bana ulaşmanın en hızlı yolu {link}.",
         "whoGithub": "Geliştiriciyi {github} üzerinde bulabilirsiniz.",

@@ -1223,7 +1223,7 @@
         "whyTitle": "Dlaczego powstał",
         "whyBody": "Większość narzędzi do obrazów online wysyła Twoje zdjęcia na swoje serwery, aby je przetworzyć. Oznacza to, że Twoje prywatne zdjęcia, zrzuty ekranu i dokumenty trafiają na cudzy komputer. cutbg powstał, by robić odwrotnie: każde narzędzie działa na Twoim własnym urządzeniu dzięki nowoczesnym API przeglądarki, więc Twoje pliki nigdy go nie opuszczają. Jest szybciej, nie ma kolejek wysyłania i nie musisz rezygnować z prywatności.",
         "freeTitle": "Dlaczego to nic nie kosztuje",
-        "freeBody": "Ponieważ przetwarzanie odbywa się na Twoim urządzeniu, nie ma rachunku za serwery do pokrycia. Dlatego cutbg może pozostać naprawdę darmowy — bez znaku wodnego, bez rejestracji, bez płatnych blokad. Serwis utrzymuje się z dyskretnych reklam.",
+        "freeBody": "Ponieważ przetwarzanie odbywa się na Twoim urządzeniu, nie ma rachunku za serwery do pokrycia. Dlatego cutbg może pozostać naprawdę darmowy — bez znaku wodnego, bez rejestracji, bez płatnych blokad. Obecnie nie ma reklam; niewielkie koszty hostingu pokrywają darowizny. Jeśli to się zmieni, reklamy pozostaną dyskretne.",
         "whoTitle": "Kto go stworzył",
         "whoBody": "cutbg tworzy i utrzymuje niezależny programista. To mały, skupiony projekt — jeśli brakuje jakiegoś narzędzia albo coś nie działa, najszybciej skontaktujesz się przez {link}.",
         "whoGithub": "Twórcę znajdziesz na {github}.",

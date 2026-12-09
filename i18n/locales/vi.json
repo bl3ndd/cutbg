@@ -1061,7 +1061,7 @@
         "whyTitle": "Vì sao có cutbg",
         "whyBody": "Hầu hết công cụ ảnh trực tuyến đều tải ảnh của bạn lên máy chủ của họ để xử lý. Điều đó có nghĩa là ảnh cá nhân, ảnh chụp màn hình và tài liệu của bạn được gửi tới máy tính của người khác. cutbg được tạo ra để làm điều ngược lại: mọi công cụ đều chạy trên chính thiết bị của bạn bằng các API trình duyệt hiện đại, nên tệp của bạn không bao giờ rời khỏi thiết bị. Nhanh hơn, không phải chờ tải lên và không phải đánh đổi quyền riêng tư.",
         "freeTitle": "Vì sao miễn phí",
-        "freeBody": "Vì việc xử lý diễn ra trên thiết bị của bạn nên không có hóa đơn máy chủ nào phải trả. Đó là lý do cutbg có thể miễn phí thật sự — không hình mờ, không đăng ký, không rào cản trả phí. Trang web được duy trì nhờ quảng cáo kín đáo.",
+        "freeBody": "Vì việc xử lý diễn ra trên thiết bị của bạn nên không có hóa đơn máy chủ nào phải trả. Đó là lý do cutbg có thể miễn phí thật sự — không hình mờ, không đăng ký, không rào cản trả phí. Hiện không có quảng cáo; chi phí lưu trữ nhỏ được trang trải bằng tiền ủng hộ. Nếu điều đó thay đổi, quảng cáo vẫn sẽ kín đáo.",
         "whoTitle": "Ai làm ra cutbg",
         "whoBody": "cutbg được xây dựng và duy trì bởi một nhà phát triển độc lập. Đây là một dự án nhỏ và tập trung — nếu thiếu công cụ nào hoặc có gì bị lỗi, cách nhanh nhất để liên hệ là qua {link}.",
         "whoGithub": "Nhà phát triển có trên {github}.",

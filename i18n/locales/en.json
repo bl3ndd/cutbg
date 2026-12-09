@@ -826,7 +826,7 @@
         "whyTitle": "Why it exists",
         "whyBody": "Most online image tools upload your photos to their servers to process them. That means your personal pictures, screenshots and documents travel to someone else's computer. cutbg was built to do the opposite: every tool runs on your own device using modern browser APIs, so your files never leave it. It's faster, there are no upload queues, and there's no privacy trade-off.",
         "freeTitle": "How it's free",
-        "freeBody": "Because the processing happens on your device, there is no server bill to cover. That's why cutbg can stay genuinely free — no watermark, no sign-up, no upsell wall. The site is supported by unobtrusive advertising.",
+        "freeBody": "Because the processing happens on your device, there is no server bill to cover. That's why cutbg can stay genuinely free — no watermark, no sign-up, no upsell wall. There are no ads today; the small hosting costs are covered by donations. If that changes, any ads will stay unobtrusive.",
         "whoTitle": "Who made it",
         "whoBody": "cutbg is built and maintained by an independent developer. It's a small, focused project — if a tool is missing or something's broken, the fastest way to reach out is the {link}.",
         "whoGithub": "The developer is on {github}.",
