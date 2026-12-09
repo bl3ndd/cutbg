@@ -43,7 +43,8 @@
     "inBrowser": "In your browser",
     "free": "Free forever",
     "noWatermark": "No watermark",
-    "offline": "Check it yourself: turn on airplane mode, then add your photo. It still works."
+    "offline": "Check it yourself: turn on airplane mode, then add your photo. It still works.",
+    "openSource": "Open source"
   },
   "home": {
     "popularTitle": "Popular sizes",
@@ -829,6 +830,8 @@
         "whoTitle": "Who made it",
         "whoBody": "cutbg is built and maintained by an independent developer. It's a small, focused project — if a tool is missing or something's broken, the fastest way to reach out is the {link}.",
         "contactLink": "contact page",
+        "openTitle": "Open source",
+        "openBody": "cutbg's code is open source (AGPL-3.0) on {github}. You can read exactly what each tool does and check in your browser's developer tools that your files are never sent anywhere.",
         "ready": "Ready to try it?"
       },
       "privacy": {

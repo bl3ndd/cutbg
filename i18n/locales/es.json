@@ -24,7 +24,8 @@
     "inBrowser": "En tu navegador",
     "free": "Gratis para siempre",
     "noWatermark": "Sin marca de agua",
-    "offline": "Compruébalo tú mismo: activa el modo avión y añade tu foto. Sigue funcionando."
+    "offline": "Compruébalo tú mismo: activa el modo avión y añade tu foto. Sigue funcionando.",
+    "openSource": "Código abierto"
   },
   "home": {
     "popularTitle": "Tamaños populares",
@@ -1226,6 +1227,8 @@
         "whoTitle": "Quién lo hizo",
         "whoBody": "cutbg lo crea y mantiene un desarrollador independiente. Es un proyecto pequeño y enfocado: si falta una herramienta o algo no funciona, la forma más rápida de escribir es la {link}.",
         "contactLink": "página de contacto",
+        "openTitle": "Código abierto",
+        "openBody": "El código de cutbg es abierto (AGPL-3.0) y está en {github}. Puedes leer exactamente qué hace cada herramienta y comprobar en las herramientas de desarrollo de tu navegador que tus archivos nunca se envían a ningún sitio.",
         "ready": "¿Listo para probarlo?"
       },
       "privacy": {

@@ -24,7 +24,8 @@
     "inBrowser": "In je browser",
     "free": "Voor altijd gratis",
     "noWatermark": "Geen watermerk",
-    "offline": "Check het zelf: zet vliegtuigmodus aan en voeg je foto toe. Het werkt nog steeds."
+    "offline": "Check het zelf: zet vliegtuigmodus aan en voeg je foto toe. Het werkt nog steeds.",
+    "openSource": "Open source"
   },
   "home": {
     "popularTitle": "Populaire formaten",
@@ -1226,6 +1227,8 @@
         "whoTitle": "Wie het maakt",
         "whoBody": "cutbg wordt gebouwd en onderhouden door een onafhankelijke ontwikkelaar. Het is een klein, gericht project — als er een tool ontbreekt of iets kapot is, bereik je me het snelst via de {link}.",
         "contactLink": "contactpagina",
+        "openTitle": "Open source",
+        "openBody": "De code van cutbg is open source (AGPL-3.0) op {github}. Je kunt precies lezen wat elk hulpmiddel doet en in de ontwikkelaarstools van je browser controleren dat je bestanden nergens naartoe worden gestuurd.",
         "ready": "Klaar om het te proberen?"
       },
       "privacy": {

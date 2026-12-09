@@ -24,7 +24,8 @@
     "inBrowser": "W Twojej przeglądarce",
     "free": "Darmowe na zawsze",
     "noWatermark": "Bez znaku wodnego",
-    "offline": "Sprawdź sam: włącz tryb samolotowy i dodaj zdjęcie. Nadal działa."
+    "offline": "Sprawdź sam: włącz tryb samolotowy i dodaj zdjęcie. Nadal działa.",
+    "openSource": "Otwarty kod"
   },
   "home": {
     "popularTitle": "Popularne rozmiary",
@@ -1226,6 +1227,8 @@
         "whoTitle": "Kto go stworzył",
         "whoBody": "cutbg tworzy i utrzymuje niezależny programista. To mały, skupiony projekt — jeśli brakuje jakiegoś narzędzia albo coś nie działa, najszybciej skontaktujesz się przez {link}.",
         "contactLink": "stronę kontaktową",
+        "openTitle": "Otwarty kod",
+        "openBody": "Kod cutbg jest otwarty (AGPL-3.0) i dostępny na {github}. Możesz przeczytać, co dokładnie robi każde narzędzie, i sprawdzić w narzędziach deweloperskich przeglądarki, że Twoje pliki nigdzie nie są wysyłane.",
         "ready": "Gotowy, by spróbować?"
       },
       "privacy": {

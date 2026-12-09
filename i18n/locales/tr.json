@@ -24,7 +24,8 @@
     "inBrowser": "Tarayıcında",
     "free": "Sonsuza dek ücretsiz",
     "noWatermark": "Filigran yok",
-    "offline": "Kendiniz deneyin: uçak modunu açın, sonra fotoğrafınızı ekleyin. Yine de çalışır."
+    "offline": "Kendiniz deneyin: uçak modunu açın, sonra fotoğrafınızı ekleyin. Yine de çalışır.",
+    "openSource": "Açık kaynak"
   },
   "home": {
     "popularTitle": "Popüler boyutlar",
@@ -1190,6 +1191,8 @@
         "whoTitle": "Kim yaptı",
         "whoBody": "cutbg bağımsız bir geliştirici tarafından geliştirilip sürdürülüyor. Küçük ve odaklı bir proje — bir araç eksikse ya da bir şey bozuksa bana ulaşmanın en hızlı yolu {link}.",
         "contactLink": "iletişim sayfası",
+        "openTitle": "Açık kaynak",
+        "openBody": "cutbg'nin kodu {github} üzerinde açık kaynaktır (AGPL-3.0). Her aracın tam olarak ne yaptığını okuyabilir, dosyalarınızın hiçbir yere gönderilmediğini tarayıcınızın geliştirici araçlarında kendiniz kontrol edebilirsiniz.",
         "ready": "Denemeye hazır mısın?"
       },
       "privacy": {

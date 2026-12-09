@@ -24,7 +24,8 @@
     "inBrowser": "In deinem Browser",
     "free": "Für immer kostenlos",
     "noWatermark": "Kein Wasserzeichen",
-    "offline": "Prüf es selbst: Flugmodus an, dann dein Foto hinzufügen. Es funktioniert trotzdem."
+    "offline": "Prüf es selbst: Flugmodus an, dann dein Foto hinzufügen. Es funktioniert trotzdem.",
+    "openSource": "Open Source"
   },
   "home": {
     "popularTitle": "Beliebte Größen",
@@ -1208,6 +1209,8 @@
         "whoTitle": "Wer steckt dahinter",
         "whoBody": "cutbg wird von einem unabhängigen Entwickler gebaut und gepflegt. Es ist ein kleines, fokussiertes Projekt — wenn ein Tool fehlt oder etwas nicht funktioniert, erreichst du mich am schnellsten über die {link}.",
         "contactLink": "Kontaktseite",
+        "openTitle": "Open Source",
+        "openBody": "Der Code von cutbg ist Open Source (AGPL-3.0) auf {github}. Du kannst genau nachlesen, was jedes Werkzeug tut, und in den Entwicklertools deines Browsers prüfen, dass deine Dateien nirgendwohin gesendet werden.",
         "ready": "Bereit, es auszuprobieren?"
       },
       "privacy": {

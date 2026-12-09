@@ -43,7 +43,8 @@
     "inBrowser": "No seu navegador",
     "free": "Grátis para sempre",
     "noWatermark": "Sem marca d'água",
-    "offline": "Confira você mesmo: ative o modo avião e adicione sua foto. Continua funcionando."
+    "offline": "Confira você mesmo: ative o modo avião e adicione sua foto. Continua funcionando.",
+    "openSource": "Código aberto"
   },
   "home": {
     "popularTitle": "Tamanhos populares",
@@ -1226,6 +1227,8 @@
         "whoTitle": "Quem fez",
         "whoBody": "O cutbg é criado e mantido por um desenvolvedor independente. É um projeto pequeno e focado — se faltar alguma ferramenta ou algo estiver quebrado, o jeito mais rápido de falar comigo é a {link}.",
         "contactLink": "página de contato",
+        "openTitle": "Código aberto",
+        "openBody": "O código do cutbg é aberto (AGPL-3.0) e está no {github}. Você pode ler exatamente o que cada ferramenta faz e conferir nas ferramentas de desenvolvedor do navegador que seus arquivos nunca são enviados para lugar nenhum.",
         "ready": "Pronto para experimentar?"
       },
       "privacy": {

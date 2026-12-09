@@ -157,7 +157,10 @@ onMounted(async () => {
         {{ t('dropzone.orDrag') }}<span class="hidden [@media(hover:hover)_and_(pointer:fine)]:inline">, {{ t('dropzone.orPaste', { key: pasteKey }) }}</span><template v-if="hint"> · {{ hint }}</template>
       </p>
       <!-- Главное обещание продукта стоит там, где человек отдаёт файл, а не в подвале. -->
-      <p v-if="!hasFile" class="mt-2 text-xs text-[color:var(--muted-2)]">{{ t('trust.inBrowser') }} · {{ t('trust.noUpload') }}</p>
+      <p v-if="!hasFile" class="mt-2 text-xs text-[color:var(--muted-2)]">
+        {{ t('trust.inBrowser') }} · {{ t('trust.noUpload') }} ·
+        <a href="https://github.com/bl3ndd/cutbg" target="_blank" rel="noopener" class="link-accent">{{ t('trust.openSource') }}</a>
+      </p>
       <!-- Не «верьте нам», а как проверить самому: страница уже загружена, сеть не нужна. -->
       <p v-if="!hasFile && offline" data-testid="airplane-check" class="mt-1 text-xs text-[color:var(--muted)]">✈︎ {{ t('trust.offline') }}</p>
     </div>

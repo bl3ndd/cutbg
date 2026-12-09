@@ -27,6 +27,11 @@ useHead(() => ({
         <template #link><NuxtLink :to="localePath('/contact')" class="text-[color:var(--accent)]">{{ t('ui.site.about.contactLink') }}</NuxtLink></template>
       </i18n-t>
 
+      <h2>{{ t('ui.site.about.openTitle') }}</h2>
+      <i18n-t keypath="ui.site.about.openBody" tag="p" scope="global">
+        <template #github><a href="https://github.com/bl3ndd/cutbg" target="_blank" rel="noopener" class="text-[color:var(--accent)]">GitHub</a></template>
+      </i18n-t>
+
       <p>{{ t('ui.site.about.ready') }} <NuxtLink :to="localePath('/')" class="text-[color:var(--accent)]">{{ t('ui.site.browseAll') }} →</NuxtLink></p>
     </div>
   </section>

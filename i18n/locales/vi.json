@@ -24,7 +24,8 @@
     "inBrowser": "Ngay trong trình duyệt",
     "free": "Miễn phí mãi mãi",
     "noWatermark": "Không hình mờ",
-    "offline": "Tự kiểm tra: bật chế độ máy bay rồi thêm ảnh. Vẫn chạy bình thường."
+    "offline": "Tự kiểm tra: bật chế độ máy bay rồi thêm ảnh. Vẫn chạy bình thường.",
+    "openSource": "Mã nguồn mở"
   },
   "home": {
     "popularTitle": "Kích thước phổ biến",
@@ -1064,6 +1065,8 @@
         "whoTitle": "Ai làm ra cutbg",
         "whoBody": "cutbg được xây dựng và duy trì bởi một nhà phát triển độc lập. Đây là một dự án nhỏ và tập trung — nếu thiếu công cụ nào hoặc có gì bị lỗi, cách nhanh nhất để liên hệ là qua {link}.",
         "contactLink": "trang liên hệ",
+        "openTitle": "Mã nguồn mở",
+        "openBody": "Mã của cutbg là mã nguồn mở (AGPL-3.0) trên {github}. Bạn có thể đọc chính xác từng công cụ làm gì và kiểm tra trong công cụ dành cho nhà phát triển của trình duyệt rằng tệp của bạn không bao giờ bị gửi đi đâu.",
         "ready": "Sẵn sàng thử chưa?"
       },
       "privacy": {

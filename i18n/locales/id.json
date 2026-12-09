@@ -24,7 +24,8 @@
     "inBrowser": "Di browser kamu",
     "free": "Gratis selamanya",
     "noWatermark": "Tanpa watermark",
-    "offline": "Cek sendiri: nyalakan mode pesawat, lalu tambahkan foto. Tetap berfungsi."
+    "offline": "Cek sendiri: nyalakan mode pesawat, lalu tambahkan foto. Tetap berfungsi.",
+    "openSource": "Sumber terbuka"
   },
   "home": {
     "popularTitle": "Ukuran populer",
@@ -1208,6 +1209,8 @@
         "whoTitle": "Siapa pembuatnya",
         "whoBody": "cutbg dibuat dan dikelola oleh seorang pengembang independen. Ini proyek kecil yang fokus — jika ada alat yang kurang atau sesuatu rusak, cara tercepat untuk menghubungi adalah melalui {link}.",
         "contactLink": "halaman kontak",
+        "openTitle": "Sumber terbuka",
+        "openBody": "Kode cutbg bersifat sumber terbuka (AGPL-3.0) di {github}. Anda bisa membaca persis apa yang dilakukan setiap alat dan memeriksa di developer tools browser bahwa file Anda tidak pernah dikirim ke mana pun.",
         "ready": "Siap mencobanya?"
       },
       "privacy": {

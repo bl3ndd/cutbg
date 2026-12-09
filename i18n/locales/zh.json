@@ -24,7 +24,8 @@
     "inBrowser": "在浏览器中运行",
     "free": "永久免费",
     "noWatermark": "无水印",
-    "offline": "自己验证：打开飞行模式，再添加照片，照样能用。"
+    "offline": "自己验证：打开飞行模式，再添加照片，照样能用。",
+    "openSource": "开源"
   },
   "home": {
     "popularTitle": "常用尺寸",
@@ -1100,6 +1101,8 @@
         "whoTitle": "谁做的",
         "whoBody": "cutbg 由一位独立开发者开发和维护。这是一个小而专注的项目——如果缺少某个工具或有东西坏了，最快的联系方式是{link}。",
         "contactLink": "联系页面",
+        "openTitle": "开源",
+        "openBody": "cutbg 的代码在 {github} 上以 AGPL-3.0 开源。你可以查看每个工具具体做了什么，也可以在浏览器的开发者工具中确认你的文件从未被发送到任何地方。",
         "ready": "准备好试试了吗？"
       },
       "privacy": {
