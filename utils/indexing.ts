@@ -67,6 +67,21 @@ export const EN_INDEXED_VARIANTS = new Set([
 ])
 const VARIANT = /^(compress-image-to-|resize-image-|convert\/)/
 
+// 10.12.2026: для Google — только эти 20 страниц (топ по живым посетителям Umami за 60 дней + /about).
+// Остальные ~200 из ядра Google обходил после ручного запроса и всё равно не брал («просканировано,
+// не проиндексировано» по всему сайту). Bing это не касается: sitemap и hreflang для него — по isIndexable.
+export const GOOGLE_INDEXED = new Set([
+  '', 'qr-code-generator', 'remove-background', 'th/remove-background', 'ja/remove-background', 'ja',
+  'compress-image', 'th/compress-image-to-2mb', 'th/compress-image-to-5mb', 'id/compress-image-to-1mb', 'id/compress-image',
+  'compress-image-to-20kb', 'resize-image', 'resize-image-4k', 'resize-image-4x6-cm', 'id/resize-image-4x6-cm',
+  'crop-image', 'blog/crop-photo-without-losing-quality', 'blog/1080-size-explained', 'about',
+])
+
+export function isGoogleIndexable(input: string): boolean {
+  const { locale, rest } = splitLocalePath(input)
+  return GOOGLE_INDEXED.has(locale === 'en' ? rest : rest ? `${locale}/${rest}` : locale)
+}
+
 export function isIndexable(input: string): boolean {
   const { locale, rest } = splitLocalePath(input)
   if (rest === 'share') return false

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { existsSync } from 'node:fs'
-import { INDEXED_LOCALES, LOCALIZED_INDEXABLE, isIndexable, splitLocalePath } from '../../utils/indexing'
+import { GOOGLE_INDEXED, INDEXED_LOCALES, LOCALIZED_INDEXABLE, isGoogleIndexable, isIndexable, splitLocalePath } from '../../utils/indexing'
 import { compressPresets, resizePresets } from '../../utils/presets'
 
 describe('isIndexable', () => {
@@ -57,5 +57,20 @@ describe('isIndexable', () => {
   it('accepts absolute URLs with query strings', () => {
     expect(splitLocalePath('https://www.cutbg.org/id/crop-image/?x=1#y')).toEqual({ locale: 'id', rest: 'crop-image' })
     expect(isIndexable('https://www.cutbg.org/de/crop-image')).toBe(false)
+  })
+})
+
+describe('isGoogleIndexable', () => {
+  it('opens exactly the 20 listed pages', () => {
+    expect(GOOGLE_INDEXED.size).toBe(20)
+    for (const p of ['/', '/th/remove-background', '/ja', '/ja/', '/id/compress-image', 'https://www.cutbg.org/about?x=1'])
+      expect(isGoogleIndexable(p), p).toBe(true)
+  })
+  it('closes everything else, including the old core', () => {
+    for (const p of ['/id', '/vi/compress-image', '/compress-pdf', '/compress-image-to-100kb', '/blog/clip-to-png', '/de/remove-background', '/share', '/donate'])
+      expect(isGoogleIndexable(p), p).toBe(false)
+  })
+  it('lists only pages that the wider core already serves', () => {
+    for (const p of GOOGLE_INDEXED) expect(isIndexable(`/${p}`), p).toBe(true)
   })
 })

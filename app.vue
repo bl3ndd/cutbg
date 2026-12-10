@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { getTool } from '~/utils/tools'
-import { isIndexable } from '~/utils/indexing'
+import { isGoogleIndexable } from '~/utils/indexing'
 import { ogImagePath } from '~/utils/og'
 
 // Канонический хост = как сейчас резолвится прод (apex 308→www).
@@ -50,10 +50,11 @@ const faq = useLocalizedFaq(slug)
 // noindex — только для Google (meta googlebot): у него крошечный бюджет обхода и 2 URL в индексе,
 // а Bing (= DuckDuckGo) спокойно держит все ~1500 страниц, и половина его показов идёт с
 // ja/pt/zh/de/es — см. bing-report от 29.10.2026. Bing и Яндекс meta googlebot игнорируют.
-const indexable = computed(() => isIndexable(route.path))
+// С 10.12.2026 для Google — только 20 страниц (GOOGLE_INDEXED); sitemap для Bing — по isIndexable.
+const indexable = computed(() => isGoogleIndexable(route.path))
 const i18nLinks = computed(() =>
   (localeHead.value.link || []).filter(
-    (l) => l.rel !== 'alternate' || (indexable.value && typeof l.href === 'string' && isIndexable(l.href)),
+    (l) => l.rel !== 'alternate' || (indexable.value && typeof l.href === 'string' && isGoogleIndexable(l.href)),
   ),
 )
 
